@@ -3,7 +3,7 @@
   "title": "Gestión del Riesgo",
   "subtitle": "Curso 14 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "El riesgo que nadie nombra llega sin avisar. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Gestión del Riesgo: qué es gestionarlo, sus tres áreas —ambiente seguro, protección financiera y patrimonial, actividades seguras—, las reglas básicas de una actividad segura, cómo se cuida lo que el grupo tiene y su buen nombre, y cómo se arma el mapa de riesgos del grupo.",
-  "contentVersion": "2026-10-04",
+  "contentVersion": "2026-11-23",
   "status": "active",
   "icon": "🛡️",
   "duration": "~33 min",
@@ -115,22 +115,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Antes de una salida al río, una dirigente dice: «primero anotemos qué puede pasar en el río y qué tan grave sería; después decidimos qué hacer». ¿Va bien?",
+            "text": "Para la salida al río, el Consejo acuerda dos cosas: nadie entra al agua más arriba de la rodilla, y va un adulto con botiquín y primeros auxilios. ¿En cuál de los cuatro momentos de la Política caen las dos decisiones?",
             "options": [
-              "Va bien: nombrar la amenaza y medir qué tan grave sería va primero, y decidir qué hacer viene después.",
-              "Va mal: nombrar la amenaza sobra, porque en el río ya se sabe qué puede pasar; basta con decidir qué hacer.",
-              "Va al revés: la gestión del riesgo empieza en el río, cuando algo pasa y hay que ver qué tan grave es."
+              "En seguir y controlar: una decisión evita que pase y la otra hace que, si pasa, dañe menos.",
+              "En manejar: una decisión evita que pase y la otra hace que, si pasa, dañe menos.",
+              "En evaluar los efectos: una decisión evita que pase y la otra hace que, si pasa, dañe menos."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Prevenir para que no pase, controlar y mitigar para que, si pasa, haga menos daño."
           },
           {
-            "text": "Un consejero opina que gestionar el riesgo «es tener un botiquín». ¿Qué le respondes con la Política?",
+            "text": "Al revisar el campamento del caso, el Consejo discute en qué momento de la gestión del riesgo falló el grupo. ¿Qué concluye la lección?",
             "options": [
-              "Que el botiquín ayuda a mitigar, pero el proceso empieza antes: identificar las amenazas y evaluar sus efectos.",
-              "Que así es: el botiquín es la mitigación, y la mitigación es lo principal que la Política le pide al grupo.",
-              "Que el botiquín queda fuera del riesgo: la Política habla de la plata y de los bienes, no de las lesiones."
+              "Falló antes de salir, al evaluar: las tres amenazas estaban nombradas, pero no medidas.",
+              "Falló antes de salir, al manejar: las tres amenazas estaban medidas, pero sin decisión.",
+              "Falló antes de salir, al identificar: ninguna de las tres amenazas estaba nombrada."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "el caso no falló en el campamento: falló antes, cuando nadie identificó ninguna de las tres amenazas."
           }
         ]
       },
@@ -195,22 +197,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "El grupo guarda el dinero de la rifa en la casa de un dirigente, sin recibo ni registro. ¿En qué área de riesgo cae?",
+            "text": "Una editorial publica sin permiso el cancionero que escribió el grupo, del que el grupo tiene los derechos intelectuales. ¿En cuál de las listas de bienes de la Política aparece ese derecho?",
             "options": [
-              "En la protección financiera y patrimonial: es el resguardo de un bien tangible del grupo, su dinero.",
-              "En las actividades seguras: la rifa es una actividad del grupo y su riesgo se mide como el de una salida.",
-              "En el ambiente seguro: todo lo que ocurre en la casa de un dirigente se revisa desde la protección."
+              "Como un bien tangible del grupo, dentro del área de protección financiera y patrimonial.",
+              "Como un bien intangible del grupo, dentro del área de protección financiera y patrimonial.",
+              "Como un bien intangible del grupo, dentro del área de actividades seguras del Movimiento."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Resguardar los bienes tangibles —dinero, inmuebles, muebles, mercancías, derechos intelectuales— y los intangibles —imagen, prestigio, credibilidad, posicionamiento—."
           },
           {
-            "text": "El Consejo arma el plan del año y deja la gestión del riesgo «para cuando haya un campamento». ¿Qué dice la Política?",
+            "text": "El Consejo de Grupo arma su plan del año y discute si la gestión del riesgo va dentro de ese plan o en otro documento. ¿Qué dice la lección?",
             "options": [
-              "Que las tres áreas deben estar incluidas en todos los planes y proyectos, no solo en los campamentos.",
-              "Que está bien: la gestión del riesgo se hace para las actividades con pernocta y no para el plan anual.",
-              "Que el riesgo se planea aparte, en un plan de seguridad del grupo, y no dentro del plan del año."
+              "Que vaya en un plan de seguridad propio del grupo, aprobado junto con el plan del año.",
+              "Que vaya en la ficha de cada salida, aprobada por el Consejo antes de cada actividad.",
+              "Que vaya dentro del mismo plan del año y de cada proyecto, como una parte más de ellos."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Transversal quiere decir que el riesgo no es un tema aparte: el plan del año del grupo (Curso 8) y cualquier proyecto (Curso 11) deberían traer su parte de riesgo."
           }
         ]
       },
@@ -269,22 +273,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Una familia avisa el viernes que la afiliación a salud de su hija está en trámite y pregunta si puede ir el sábado al campamento. ¿Qué dice el Reglamento Nacional?",
+            "text": "Antes del campamento, el Jefe de Grupo revisa los papeles de cada scout. ¿Qué exige el Art. 78 del Reglamento Nacional para que un asociado participe en las actividades de la Asociación?",
             "options": [
-              "Que no puede participar hasta tener su afiliación a la seguridad social vigente y activa.",
-              "Que puede ir si la familia firma una carta en la que asume los gastos médicos que se presenten.",
-              "Que no puede ir, y que el grupo aplaza el campamento hasta que todos estén al día."
+              "Un certificado médico de aptitud vigente; sin él, no participa en ninguna actividad.",
+              "Afiliación vigente y activa a la seguridad social; sin ella, no participa en ninguna actividad.",
+              "La póliza de accidentes de la Asociación vigente; sin ella, no participa en ninguna actividad."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Ningún asociado podrá participar de las actividades propuestas por la Asociación, en cualquiera de sus niveles, si no cuenta con afiliación vigente y activa al sistema de seguridad social."
           },
           {
-            "text": "Antes de una salida, un dirigente de la Tropa dice: «la seguridad no es asunto mío: para eso están el Consejo y el Jefe de Grupo». ¿Qué le recuerdas?",
+            "text": "La Tropa prepara su primer campamento y el dirigente busca en la biblioteca de la Asociación los protocolos nacionales. Además del de transporte y el de combustibles y equipos químicos, ¿qué otros dos encuentra, según la lección?",
             "options": [
-              "Que no puede delegarla: cuidar a quienes tiene a cargo y planear bien cada salida también es su deber de adulto.",
-              "Que tiene razón: el Estatuto le pide actividades seguras al Consejo, y cada dirigente cumple lo que este decida.",
-              "Que la seguridad le toca a la Región: ella aprueba las salidas de cada grupo y responde por lo que pase en ellas."
+              "El de primeros auxilios en campamento y el de contratación de alimentación.",
+              "El de aviso de accidentes de la póliza y el de contratación de alimentación.",
+              "El de aviso de accidentes de la póliza y el de primeros auxilios en campamento."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el de transporte (CNGR-022), el de contratación de alimentación (CNGR-091), el de combustibles y equipos químicos (CNGR-092) y el de aviso de accidentes de la póliza (CNGR-093)"
           }
         ]
       },
@@ -343,22 +349,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Después del accidente, un dirigente propone «no decir nada a nadie para que no se dañe la imagen del grupo». ¿Qué le respondes?",
+            "text": "Una familia se queja en público del manejo de las cuotas, aunque la caja cuadra. Una consejera dice que eso también es un riesgo. ¿En qué área lo pone la lección?",
             "options": [
-              "Que cuidar la imagen no es ocultar: lo que protege el prestigio es haber reportado y manejado bien lo que pasó.",
-              "Que es lo prudente: la imagen es un bien intangible del grupo, y proteger el patrimonio va antes que todo lo demás.",
-              "Que da igual: la imagen del grupo no entra en el riesgo, porque lo que se protege es el dinero y los bienes."
+              "En ambiente seguro, porque esa área cuida la confianza de las familias en el grupo.",
+              "En actividades seguras, porque las cuotas se cobran para las actividades del grupo.",
+              "En protección financiera y patrimonial, porque esa área guarda el prestigio con el dinero."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Por eso la Política pone la imagen y el prestigio en la misma área que el dinero."
           },
           {
-            "text": "Una consejera dice que la queja pública de una familia por el manejo de las cuotas «también es un riesgo del patrimonio, aunque no se haya perdido un peso». ¿Tiene razón?",
+            "text": "Para que una mala cuenta no le cueste el prestigio al grupo, el Consejo repasa las herramientas del dinero que la lección trae del Curso 10. ¿Cuáles son?",
             "options": [
-              "Tiene razón: una cuenta que causa desconfianza ya golpea el prestigio del grupo, aunque la caja cuadre.",
-              "Tiene razón a medias: la queja es un riesgo, pero lo gestiona solo el Tesorero, que maneja las cuotas.",
-              "No tiene razón: mientras no se haya perdido un peso, una queja no es un riesgo que el grupo deba gestionar."
+              "Presupuesto, rendición de cuentas en 30 días y patrimonio dividido por ramas.",
+              "Presupuesto, rendición de cuentas en 30 días y patrimonio indivisible del grupo.",
+              "Presupuesto, rendición de cuentas en 60 días y patrimonio dividido por ramas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Presupuesto, rendición de cuentas en 30 días y patrimonio indivisible (Curso 10)."
           }
         ]
       },
@@ -409,22 +417,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "En el mapa de un campamento quedan tres amenazas: una tormenta eléctrica en la caminata a la cumbre (probabilidad media, magnitud alta), ampollas por botas nuevas (alta, baja) y que se pierda la vajilla (media, baja). ¿Cuál atiendes primero?",
+            "text": "El mapa del año del grupo tiene tres amenazas: que una familia reclame en público por las cuentas del bazar (probabilidad media, magnitud alta), que se pierdan piezas del equipo de cocina prestado (alta, media) y que se moje la leña de la bodega (alta, baja). Según el criterio del curso, ¿cuál va primero?",
             "options": [
-              "La de la tormenta eléctrica: su magnitud es alta y su probabilidad no es baja, así que va primero.",
-              "La de las ampollas: es la más probable de las tres, y lo más probable siempre se atiende primero.",
-              "La de la vajilla: es un bien del grupo, y el patrimonio se protege antes que las actividades."
+              "Primero la de las cuentas del bazar: su magnitud es alta, aunque su probabilidad sea media.",
+              "Primero la del equipo de cocina: su probabilidad es alta, aunque su magnitud sea media.",
+              "Primero la de la leña de la bodega: su probabilidad es alta, aunque su magnitud sea baja."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "si ninguna es alta en las dos, pesa más la magnitud (es el criterio de este curso, no una norma): lo que haría más daño va antes que lo que solo es frecuente."
           },
           {
-            "text": "Un consejero dice que el mapa de riesgos «lo hace la Nación, y los grupos no tienen que hacer uno». ¿Qué le respondes?",
+            "text": "Una dirigente de Tropa ya usa la matriz de la Ficha de actividad del Curso 14 de Programa de Jóvenes. Según la lección, ¿qué le agrega el mapa del grupo a lo que ella ya anota?",
             "options": [
-              "Que la Nación hace el suyo, y la Política pide el riesgo en todos los planes: un mapa propio ayuda a cumplirlo.",
-              "Que en parte sí: el mapa de riesgos es tarea del Comisionado Nacional, y el grupo aplica ese mismo mapa.",
-              "Que el grupo debe hacer uno por cada rama, y que la rama que no lo tenga no puede reunirse hasta tenerlo al día."
+              "La columna de la rama y un responsable, porque el mapa del grupo mira el año entero.",
+              "La columna de la rama y una fecha límite, porque el mapa del grupo mira el año entero.",
+              "La columna del área y un responsable, porque el mapa del grupo mira el año entero."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El mapa del grupo mira otra cosa: el año entero y las tres áreas —la plata, los bienes, el buen nombre, no solo la salida—; por eso lleva la columna del área y un responsable."
           }
         ]
       },
@@ -475,22 +485,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Un grupo de otra Región tiene su mapa de riesgos, revisa la seguridad social de todos y lleva su inventario al día, pero en una caminata nadie sabía qué hacer si alguien se perdía. ¿Cuál de las cinco le falla?",
+            "text": "Al terminar las cinco preguntas, la lección compara tu cuenta con la del grupo del campamento. ¿Qué cuatro preguntas nombra como las que le fallaron a ese grupo?",
             "options": [
-              "La 3: nadie velaba por un protocolo de seguridad para esa actividad, que cubriera qué hacer.",
-              "La 1: si su mapa de riesgos estuviera bien hecho, perderse ya estaría resuelto sin más protocolo.",
-              "La 2: revisar la seguridad social antes de salir no alcanza, si no se revisa otra vez en la caminata."
+              "La 1, la 2, la 3 y la 5: el mapa, la salud vigente, los protocolos y lo publicado.",
+              "La 1, la 3, la 4 y la 5: el mapa, los protocolos, el inventario y lo publicado.",
+              "La 1, la 2, la 4 y la 5: el mapa, la salud vigente, el inventario y lo publicado."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "al grupo del campamento le fallaron al menos cuatro: la 1 (nadie había nombrado ninguna amenaza), la 2 (el scout salió sin salud vigente), la 4 (las carpas no estaban en ningún inventario) y la 5"
           },
           {
-            "text": "Un consejero escribe su compromiso: «Voy a proponer que se revise la seguridad social de cada participante antes de salir». Según esta revisión, ¿qué le falta?",
+            "text": "Un consejero escribe su compromiso: «Antes de las vacaciones de junio voy a proponer que se revise la seguridad social de cada participante antes de salir». Según la revisión de la lección, ¿qué le falta?",
             "options": [
-              "Le falta a quién se lo va a proponer y para cuándo: sin órgano ni fecha, nadie lo recibe ni lo revisa.",
-              "Le falta tener primero el mapa completo: un compromiso se escribe cuando las cinco preguntas ya dan «sí».",
-              "Le falta cubrir las tres áreas: revisar la salud es poco, y un compromiso tiene que abarcar todo el riesgo."
+              "Le falta decir a qué órgano o cargo lo propone; lo demás que pide la revisión ya está.",
+              "Le falta decir quién lo revisará en cada rama; lo demás que pide la revisión ya está.",
+              "Le falta decir con qué recursos lo hará; lo demás que pide la revisión ya está."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Escoge un «no» o un «no sé» y conviértelo en un compromiso: qué vas a proponer, a qué órgano o cargo y para cuándo."
           }
         ]
       },

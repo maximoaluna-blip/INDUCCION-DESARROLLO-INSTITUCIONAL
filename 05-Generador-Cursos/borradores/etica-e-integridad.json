@@ -3,7 +3,7 @@
   "title": "Ética e integridad: cuando lo personal entra en la decisión",
   "subtitle": "Curso 19 de la Línea Desarrollo Institucional · Nivel 4 — Transversales",
   "description": "La integridad no es no tener intereses: es ponerlos sobre la mesa antes de decidir. En este curso vas a distinguir una inhabilidad, una incompatibilidad y un conflicto de interés, reconocer qué impide llegar a un cargo y qué impide sumar otro, decidir si un regalo o una ventaja se puede recibir, y declarar un conflicto ante quien debe decidirlo.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "icon": "🧭",
   "duration": "~35 min",
   "level": 4,
@@ -112,22 +112,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "A mitad de su periodo, a una consejera regional la nombran también comisionada regional de la Rama Manada. ¿Cómo se resuelve?",
+            "text": "A mitad de su periodo, a una consejera regional la nombran también comisionada regional de la Rama Manada, y ella quiere conservar las dos funciones. ¿Qué figura es y cómo se resuelve?",
             "options": [
-              "Puede tener solo uno: o sigue en el Consejo o asume la comisión.",
-              "Puede tener los dos, y no vota en el Consejo los temas que toquen a la Manada.",
-              "Puede tener solo uno, salvo que el Consejo Regional apruebe los dos."
+              "Es una incompatibilidad: sigue con las dos y no vota lo que toque a la Manada.",
+              "Es una incompatibilidad: se queda con una de las dos funciones y deja la otra.",
+              "Es una incompatibilidad: deja las dos funciones hasta el siguiente periodo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Ya en el cargo, no puedes sumar otra función que choque con él: por ejemplo, ser a la vez dirigente de rama y consejero de tu nivel. Se resuelve escogiendo uno de los dos."
           },
           {
-            "text": "Al hijo del Jefe Scout Regional lo postulan al Consejo Regional para el mismo periodo de su papá. ¿Qué figura es?",
+            "text": "Al hijo del Jefe Scout Regional lo postulan al Consejo Regional en la elección de este año, mientras su papá sigue en la Jefatura. ¿Qué figura es y qué pasa con la postulación?",
             "options": [
-              "Una inhabilidad.",
-              "Un conflicto de interés.",
-              "Una incompatibilidad."
+              "Es una inhabilidad: puede ser elegido si declara el vínculo antes de la votación.",
+              "Es una inhabilidad: no podrá ser elegido a ese Consejo ni en este periodo ni en el siguiente.",
+              "Es una inhabilidad: no puede ser elegido a ese Consejo para el periodo que coincide."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Algo previo impide llegar al cargo o firmar un contrato: una sanción en firme, una condena, un vínculo familiar con la Jefatura de ese nivel. No se arregla declarándola: impide el nombramiento."
           }
         ]
       },
@@ -188,22 +190,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Llega a tu grupo un dirigente que los últimos dos años estuvo en un equipo regional, no en otro grupo. ¿Qué le toca al Jefe de Grupo antes de recibirlo?",
+            "text": "Llega a tu grupo una dirigente que en los últimos seis años pasó por tres grupos y un equipo regional. Como Jefe de Grupo, ¿qué haces antes de recibirla?",
             "options": [
-              "Pedirle los paz y salvos de esos años, solicitar sus antecedentes a la Región y consultar las bases de datos.",
-              "Consultar las bases de datos y pedir antecedentes a la Región; el paz y salvo lo da un grupo, y él no viene de uno.",
-              "Pedirle paz y salvos, antecedentes y consulta de bases de datos, y además el aval del Consejo Regional para recibirlo."
+              "Le pides los paz y salvos de los últimos tres años, pides sus antecedentes al nivel de origen y consultas las bases de datos.",
+              "Le pides los paz y salvos de los últimos seis años, pides sus antecedentes al nivel de origen y consultas las bases de datos.",
+              "Le pides los paz y salvos de los últimos dos años, pides sus antecedentes al nivel de origen y consultas las bases de datos."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Quien recibe a un adulto que viene de otro grupo o estamento le pide los paz y salvos de los últimos tres años (Art. 65), solicita sus antecedentes al nivel de origen"
           },
           {
-            "text": "Una Jefa Scout Regional renunció en septiembre. Al año siguiente, la Región elige consejeros en abril y en octubre, y ella quiere postularse. ¿Desde cuál de esas elecciones puede ser elegida?",
+            "text": "Una Jefa Scout Regional renunció a la Jefatura el 1 de septiembre. La Región tiene elecciones de consejeros el 1 de diciembre de ese año y el 1 de abril y el 1 de octubre del siguiente. ¿Cuál es la primera en la que puede ser elegida consejera regional?",
             "options": [
-              "Desde la de abril: para entonces ya lleva más de seis meses fuera de la Jefatura.",
-              "Desde la de octubre: en abril sigue corriendo el periodo para el que la nombraron Jefa.",
-              "Desde ninguna: quien integró la Jefatura no entra al Consejo de ese mismo periodo."
+              "La del 1 de diciembre, cuando lleva tres meses fuera de la Jefatura.",
+              "La del 1 de abril, cuando lleva siete meses fuera de la Jefatura.",
+              "La del 1 de octubre, cuando lleva trece meses fuera de la Jefatura."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Quien estuvo en la Jefatura Nacional o Regional necesita seis meses fuera del cargo para ser elegido al Consejo Scout Nacional o a un Consejo Regional (Art. 76)."
           }
         ]
       },
@@ -274,22 +278,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Un miembro de la Comisión Nacional de Vigilancia y Control, contador de profesión, ofrece llevar la contabilidad de la Oficina Nacional cobrando sus honorarios. ¿Puede?",
+            "text": "La Oficina Nacional busca un contador con honorarios. Se ofrecen tres voluntarios contadores, ninguno con otro cargo pagado: una integrante de la Corte de Honor Nacional, un Jefe de Grupo y una dirigente de Clan. ¿Qué dice el Reglamento?",
             "options": [
-              "Le está prohibido: los miembros de la Comisión no pueden tener vínculo contractual pagado con la Asociación.",
-              "Le está prohibido solo si no declara el conflicto de interés; si lo declara, otro miembro de la Comisión revisa esas cuentas.",
-              "Le está permitido: lo que el Reglamento prohíbe es tener más de un cargo pagado, y este sería el único."
+              "Se lo prohíbe al Jefe de Grupo, que dirige un grupo; a las otras dos su cargo no se lo impide.",
+              "Se lo prohíbe a los tres: un cargo voluntario no se puede sumar con un contrato pagado.",
+              "Se lo prohíbe a la integrante de la Corte de Honor; a los otros dos su cargo no se lo impide."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Los miembros del Consejo Scout Nacional, de la Corte de Honor y de la Comisión de Vigilancia no pueden tener vínculo laboral o contractual pagado con la Asociación (Art. 73), y nadie puede tener más de un cargo remunerado (Art. 74)."
           },
           {
-            "text": "Una consejera de grupo quiere que una pariente suya entre como consejera principal del mismo Consejo, sin cargo directivo. ¿Cuál de estas tres puede?",
+            "text": "Una vocal del Consejo de Grupo quiere proponer a una pariente como vocal principal del mismo Consejo. Ninguna de las dos sería presidenta ni tesorera, y la pariente no tiene familia en la Jefatura. ¿Cuál de estas puede ser elegida?",
             "options": [
-              "Su cuñada, la esposa de su hermano.",
               "Su suegra, la mamá de su esposo.",
-              "Su nieta, que ya es mayor de edad."
+              "Su hija adoptiva, ya mayor de edad.",
+              "Su prima, la hija de su tía Rosa."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Como núcleo familiar se entienden parientes hasta el segundo grado de consanguinidad (padres, hijos, abuelos o nietos), primero de afinidad (cónyuge o compañero/a permanente, suegros) o primero civil (hijos adoptivos o padres adoptantes)."
           }
         ]
       },
@@ -348,22 +354,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Mientras el Consejo Regional evalúa su cotización, un proveedor de carpas le ofrece a un consejero un fin de semana gratis en su finca. ¿Qué corresponde?",
+            "text": "Mientras el Consejo Regional evalúa su cotización, un proveedor de carpas le ofrece un fin de semana gratis en su finca al Jefe de Tropa que le dará su opinión al Consejo. Él no es consejero ni tiene cargo pagado. ¿Qué corresponde?",
             "options": [
-              "Rechazarlo: es una ventaja que le llega por su cargo, y un consejero no puede recibirla.",
-              "Rechazarlo y renunciar al Consejo: haber recibido esa oferta ya lo inhabilita para el cargo.",
-              "Declararlo en la sesión y no votar la cotización de las carpas; así puede aceptar la invitación."
+              "Aceptarla tras declararlo: la prohibición de recibir dádivas es solo para consejeros y personal pagado.",
+              "Rechazarla y dejar la Tropa: haber recibido esa oferta ya es una inhabilidad para su cargo.",
+              "Rechazarla: aprovechar el cargo para un beneficio indebido es falta muy grave para todo miembro."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Aprovechar la investidura para obtener o tratar de obtener beneficios indebidos para sí o para otros es una falta muy grave, tenga el cargo que tenga"
           },
           {
-            "text": "Al terminar un campamento, las familias de la Manada le regalan a la Jefa de Manada una taza firmada por los lobatos. ¿Qué corresponde?",
+            "text": "Al terminar un campamento, las familias de la Manada le regalan a la Jefa de Manada, que es voluntaria y no es consejera, una taza firmada por los lobatos. ¿Qué corresponde y en qué se apoya?",
             "options": [
-              "Recibirla: es un detalle simbólico, y nadie espera de ella una decisión a cambio.",
-              "Recibirla solo si la deja en la sede, para todo el equipo de la Manada.",
-              "Agradecerla y devolverla: un dirigente no recibe nada por el servicio que presta."
+              "Devolverla: el Código de Honor no admite regalos a un dirigente, ni siquiera simbólicos.",
+              "Recibirla: es un detalle simbólico, el criterio que orienta el Código de Conducta de la OMMS.",
+              "Recibirla: es un detalle simbólico, el criterio que fija para todos el Reglamento Nacional."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Como orientación —el Código de Conducta de la OMMS se escribió para quienes tienen cargos en la Organización Mundial—, pide que ningún regalo se pueda interpretar como un intento de influir en una decisión"
           }
         ]
       },
@@ -426,22 +434,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Una comisionada regional tiene que escoger la imprenta del evento, y una de las cotizaciones es de su propia imprenta. ¿Quién decide sobre ese conflicto?",
+            "text": "Una comisionada regional tiene que escoger la imprenta del evento, y una de las cotizaciones es de su propia imprenta. Ella lo declara. ¿Quién decide sobre ese conflicto?",
             "options": [
-              "Su superior jerárquico, y ella no participa en esa escogencia.",
-              "El equipo de la comisión que ella coordina, y ella no participa en esa escogencia.",
-              "La Asamblea Regional, y ella no participa en esa escogencia."
+              "El superior jerárquico de ella, antes de escoger, y ella no participa en esa escogencia.",
+              "El Consejo Regional, antes de escoger, y ella no participa en esa escogencia.",
+              "El equipo de su comisión, antes de escoger, y ella no participa en esa escogencia."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "En un Consejo o un estamento, el mismo órgano, sin ti. En un cargo operativo —comisionado, coordinador, jefatura—, tu superior jerárquico, no tú."
           },
           {
-            "text": "En una sesión del Consejo de Grupo, un consejero declara que una de las cotizaciones de transporte es de su hermano. ¿Quién decide cómo se maneja ese conflicto?",
+            "text": "En una sesión del Consejo de Grupo, un consejero declara que una de las cotizaciones de transporte es de su hermano. ¿Qué hace él mientras el Consejo trata ese punto?",
             "options": [
-              "El mismo Consejo de Grupo, sin ese consejero.",
-              "El Jefe de Grupo, sin ese consejero.",
-              "La Corte de Honor Nacional, a la que el Consejo le envía la declaración."
+              "No participa ni en la discusión ni en la votación, y el Jefe de Grupo decide ese punto.",
+              "No participa en la votación de ese punto, pero sí en la discusión, para aclarar dudas.",
+              "No participa ni en la discusión ni en la votación, y el resto del Consejo decide ese punto."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Quien tiene el conflicto no participa ni en la discusión ni en la decisión sobre ese tema (Art. 83)."
           }
         ]
       },
@@ -497,22 +507,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Te ofrecen ser comisionado regional y no sabes si una sanción que te impuso la Corte hace unos años te inhabilita. ¿Qué haces?",
+            "text": "Al repasar las cuatro situaciones de la Región de Leonor, ¿cómo se clasifica la de la comisionada cuya imprenta cotizó los afiches, y qué le faltó?",
             "options": [
-              "Aceptar solo después de consultarlo: puede ser una inhabilidad, y la norma no dice cuánto dura.",
-              "Aceptar y pedirle a tu superior que decida, en cada caso, si debes apartarte.",
-              "Aceptar y contárselo a quien te nombró en la primera reunión, para que quede en el acta."
+              "Un conflicto de interés: le faltó retirar su cotización antes de la decisión.",
+              "Un conflicto de interés: le faltó declararlo y apartarse de esa decisión.",
+              "Una incompatibilidad: le faltó escoger entre su imprenta y la comisión."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La imprenta de la comisionada era un conflicto de interés (declarar y apartarse); la esposa del Jefe Scout Regional, una inhabilidad para el Consejo de ese periodo"
           },
           {
-            "text": "Un adulto responde «no sé» a «¿sé quién decide en mi cargo cuando declaro un conflicto?». ¿Qué compromiso sale bien?",
+            "text": "Un consejero de grupo responde «no sé» a «¿Sé quién decide en mi cargo cuando declaro un conflicto?». ¿Cuál de estos compromisos queda completo, como lo pide la revisión?",
             "options": [
-              "Averiguar, antes de su próxima decisión, si en su caso decide su Consejo o su superior jerárquico.",
-              "Preguntarle a la Corte de Honor, este mes, si puede ser ella la que decida sus futuros conflictos.",
-              "Releer esta semana los Arts. 82 y 83 y decidir él mismo, en su próximo conflicto, si se aparta."
+              "Preguntarle al Presidente del Consejo de Grupo, antes de la próxima sesión, quién decide sus conflictos.",
+              "Preguntar quién decide sus conflictos antes de la próxima sesión del Consejo, y anotar la respuesta.",
+              "Preguntarle al Presidente del Consejo de Grupo quién decide sus conflictos, y anotar la respuesta."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Escoge un «no» o un «no sé» y conviértelo en un compromiso: qué vas a revisar o preguntar, a qué cargo o instancia y para cuándo."
           }
         ]
       },

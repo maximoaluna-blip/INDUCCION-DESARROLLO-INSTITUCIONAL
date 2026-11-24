@@ -3,7 +3,7 @@
   "title": "Los 8 Ámbitos de Gestión",
   "subtitle": "Curso 4 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Recorrido panorámico de los 8 ámbitos de gestión que la PNDI 2017 identifica como el contenido operativo del Desarrollo Institucional. Una micro-historia por ámbito (no 8 definiciones). Al final, el adulto sabe ubicar cualquier decisión cotidiana del grupo en el ámbito que le corresponde.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-11-23",
   "icon": "🧭",
   "duration": "~35 min",
   "level": 1,
@@ -138,22 +138,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Un consejo de grupo revisa su malla de trabajo anual y encuentra que solo tiene actividades para 5 de los 8 ámbitos de gestión. Un dirigente dice: 'No hay problema, lo demás no nos aplica.' ¿Qué le respondes según esta lección?",
+            "text": "El grupo abrió una cantina en la sede, que funciona como su unidad de negocio. En el consejo discuten en qué ámbito de la PNDI ubicarla. ¿Qué dice la lección?",
             "options": [
-              "Tiene razón: cada grupo elige libremente cuántos ámbitos trabajar según su tamaño y su realidad.",
-              "Los 8 ámbitos cubren TODO sin huecos: esos 3 están descuidados, no es que no apliquen.",
-              "No hay problema: esos ámbitos los cubre directamente la región y no le tocan al grupo."
+              "Que la cantina es de Administración, que entre sus sub-ámbitos tiene las unidades de negocio.",
+              "Que la cantina es de Gestión de Recursos Económicos, que entre sus sub-ámbitos tiene las unidades de negocio.",
+              "Que la cantina es de Gestión del Riesgo, que entre sus sub-ámbitos tiene las unidades de negocio."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Por ejemplo, Administración incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio, obligaciones legales con el Estado, servicios generales de planta física."
           },
           {
-            "text": "Un dirigente nuevo propone en consejo abrir un convenio con la junta de acción comunal del barrio para conseguir un espacio fijo de reuniones. ¿Qué ámbitos del DI atraviesa esa propuesta además de Comunicaciones y Relaciones Interinstitucionales?",
+            "text": "En un taller, el consejo ubica dos decisiones del año: la primera no entra en ninguno de los 8 ámbitos y la segunda entra en tres a la vez. Según la lección, ¿qué concluyen?",
             "options": [
-              "También Relaciones Internacionales, porque un convenio con una junta del barrio proyecta la imagen del Movimiento.",
-              "También Administración (logística del local) y Gobernanza (el consejo decide y documenta).",
-              "Solo Gestión de Recursos Económicos, porque el convenio tiene implicaciones de costos."
+              "Que la primera le toca a la región y no al grupo, y que la segunda es una decisión institucionalmente compleja.",
+              "Que la primera casi seguro trae un error de diseño, y que la segunda es una decisión institucionalmente compleja.",
+              "Que la primera pide sumar un ámbito propio del grupo, y que la segunda es una decisión institucionalmente compleja."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Cuando una decisión no entra en ningún ámbito, casi seguro hay algún error de diseño"
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -239,22 +241,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "El intendente del grupo 'Coraje', además de las carpas y equipos, empieza a llevar registro de a quién le pagan honorarios ocasionales y qué contratos de arriendo tiene vigentes con el salón comunal. Fuera de 'activos', ¿en qué otros dos sub-ámbitos de Administración está trabajando?",
+            "text": "El tesorero pregunta cómo cumple el grupo sus obligaciones tributarias y laborales con el Estado, que la lección pone entre los sub-ámbitos de Administración. ¿Qué le respondes según la lección?",
             "options": [
-              "Pasivos y obligaciones (los contratos vigentes) y obligaciones legales con el Estado.",
-              "Gestión de Recursos Económicos, porque todo lo que involucra plata cae siempre en ese ámbito.",
-              "Ninguno más — todo eso sigue siendo simplemente activos fijos y variables."
+              "Que casi siempre las cumple a través de su propia personería jurídica, la del grupo.",
+              "Que casi siempre las cumple a través de la personería jurídica de su Región.",
+              "Que casi siempre las cumple a través de la personería del colegio que lo acoge."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "obligaciones legales con el Estado (laborales, tributarias y las demás que le toquen; en un grupo, casi siempre a través de la personería de su Región)"
           },
           {
-            "text": "Una región acompaña a un grupo nuevo y le sugiere diversificar sus fuentes de ingresos más allá de la cuota familiar y definir una meta propia de margen para tener colchón financiero. ¿En qué ámbito del DI está acompañando la región a ese grupo?",
+            "text": "Un grupo quiere postular, como Sumapaz, a un fondo municipal para financiar su huerta. ¿Qué herramienta de Gestión de Recursos Económicos le señala la lección para esa postulación?",
             "options": [
-              "Gobernanza — porque diversificar los ingresos exigiría nuevas reglas de decisión en el consejo.",
-              "Gestión de Recursos Económicos — fuentes de fondos y sostenibilidad financiera.",
-              "Administración — porque termina implicando el manejo de los activos del grupo."
+              "El ciclo de proyectos de la OMMS, en sus 4 fases, que entra cuando el grupo postula a fondos externos.",
+              "El ciclo de proyectos de la OMMS, en sus 7 fases, que entra cuando el grupo postula a fondos externos.",
+              "El ciclo de proyectos de la OMMS, en sus 11 fases, que entra cuando el grupo postula a fondos externos."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Aquí entra también el ciclo de proyectos (11 fases del Project Cycle de WOSM) cuando el grupo postula a fondos externos, como hizo Sumapaz con el fondo municipal."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -340,22 +344,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Una región decide renovar su imagen de marca para una campaña de crecimiento: actualizar el logo, definir una narrativa pública, organizar la presencia en redes sociales y firmar acuerdos con medios locales. ¿En qué ámbito de la PNDI se ubica este trabajo?",
+            "text": "El grupo coordina con su Región el calendario de actividades del año y le reporta cómo avanza. ¿En cuál de los cuatro sub-ámbitos del ámbito 4 ubica la lección ese vínculo?",
             "options": [
-              "Crecimiento y Sistema de Información — porque busca aumentar membresía.",
-              "Comunicaciones y Relaciones Interinstitucionales — sub-ámbitos imagen institucional, marca y relaciones públicas.",
-              "Relaciones Internacionales — porque la marca y la narrativa pública se mostrarán en redes de alcance global."
+              "En el sub-ámbito interinstitucional, uno de los cuatro de Comunicaciones según la lección.",
+              "En el sub-ámbito de comunicaciones internas, uno de los cuatro de Comunicaciones según la lección.",
+              "En el sub-ámbito de relaciones públicas, uno de los cuatro de Comunicaciones según la lección."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "relaciones públicas (eventos, alianzas con instituciones locales), e interinstitucionales (vínculo con la región, la nación, otras organizaciones)"
           },
           {
-            "text": "Un comisionado regional le dice a un grupo pequeño: 'Este año tienen que crecer mínimo 2%, es la meta del Plan Regional Interamericano.' ¿Qué le corriges?",
+            "text": "Un comisionado le dice a un grupo pequeño: «La meta de crecimiento del Plan Regional 2022–2025 les pedía a ustedes crecer 2 % cada año». ¿Qué le precisas según la lección?",
             "options": [
-              "Nada, tiene razón: todo grupo scout del país tiene que crecer un 2% cada año, sin excepción alguna.",
-              "La meta era regional y de todo el período 2022-2025: al menos 17 países creciendo 2% en total.",
-              "Tiene razón, aunque la meta en realidad es de 2% mensual y no anual."
+              "Que la meta pedía que al menos 17 regiones scout de Colombia crecieran 2 % en todo el período.",
+              "Que la meta pedía que al menos 17 grupos de cada región crecieran 2 % en todo el período.",
+              "Que la meta pedía que al menos 17 países de la región crecieran 2 % en todo el período."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "esperaba que al menos 17 países de la región reporten un crecimiento de membresía de al menos 2 % en todo el período (no por año)"
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -423,22 +429,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Un comisionado regional debe diseñar la auditoría anual de Gestión del Riesgo de los grupos. Quiere asegurar que la revisión cubra TODAS las áreas transversales que define la doctrina vigente. ¿Qué tres áreas debe revisar?",
+            "text": "El grupo 'Llanos' ya cubre dos de las tres áreas transversales de riesgo: aplica A Salvo del Peligro y tiene su protocolo de salidas. Según la lección, ¿cuál es la tercera área que debe revisar?",
             "options": [
-              "Ambiente seguro (A Salvo del Peligro), protección financiera-patrimonial y actividades seguras.",
-              "Gobernanza, administración y finanzas — los tres pilares operativos del grupo.",
-              "Salud física de los chicos, salud mental de los dirigentes y salud social del entorno."
+              "La protección de los datos personales, que cuida la información de las familias del grupo.",
+              "La protección financiera y patrimonial, que cuida la plata y los bienes del grupo.",
+              "La protección de la salud de los dirigentes, que cuida el bienestar del equipo adulto."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "las 3 áreas transversales de riesgo en el escultismo según la doctrina vigente son ambiente seguro (A Salvo del Peligro, prevención de abuso), protección financiera y patrimonial (cuidar la plata y los bienes del grupo)"
           },
           {
-            "text": "En la asamblea de cierre, un grupo entrega pines de antigüedad a dirigentes que cumplen 5, 10 y 15 años, y otorga el reconocimiento del año a un papá voluntario destacado. ¿En qué ámbito de la PNDI se ubica esta práctica?",
+            "text": "En la asamblea, un grupo entrega pines por 5, 10 y 15 años de servicio y reconoce al aporte voluntario del año. Un consejero dice que con eso el ámbito 8 ya está completo. Según la lección, ¿qué más incluye ese ámbito?",
             "options": [
-              "Crecimiento y Sistema de Información.",
-              "Comunicaciones y Relaciones Interinstitucionales — sub-ámbito relaciones públicas.",
-              "Control y Reconocimiento — sub-ámbito estímulos y reconocimientos."
+              "Que el ámbito 8 también incluye a los órganos de control, que vigilan lo que se desvía.",
+              "Que el ámbito 8 también incluye la protección del patrimonio, que vigila los bienes del grupo.",
+              "Que el ámbito 8 también incluye el registro de la membresía, que vigila quién entra y sale."
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "los órganos de control (que viste en el Curso 3) y todo el sistema de estímulos y reconocimientos del escultismo"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -518,22 +526,24 @@
         "title": "Mini-quiz Lección 6 — Cierre del curso",
         "questions": [
           {
-            "text": "Los 8 ámbitos de la PNDI 2017 y las 5 subcategorías operativas de la DNDI hoy…",
+            "text": "Un comisionado entra a la biblioteca de la DNDI en scout.org.co buscando los 8 ámbitos de la PNDI y no los encuentra como tales. ¿Qué le explicas según la lección?",
             "options": [
-              "Son exactamente lo mismo, solo que enunciados con nombres distintos en cada uno de los documentos.",
-              "Conviven: la PNDI define el universo (8 ámbitos) y la DNDI sus 5 prioridades del cuatrienio.",
-              "Se contradicen entre sí, y la DNDI debería reorganizarse para coincidir con la PNDI."
+              "Que conviven: la PNDI fija el universo en 8 ámbitos y la DNDI ordena hoy 5 prioridades, entre ellas Gobernanza.",
+              "Que conviven: la PNDI fija el universo en 8 ámbitos y la DNDI ordena hoy 5 prioridades, entre ellas Administración.",
+              "Que conviven: la PNDI fija el universo en 8 ámbitos y la DNDI ordena hoy 5 prioridades, entre ellas Proyectos."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "la Dirección Nacional de Desarrollo Institucional no organiza sus documentos en 8 ámbitos, sino en 5 subcategorías : A Salvo del Peligro, Calidad, Crecimiento, Gestión del Riesgo y Proyectos"
           },
           {
-            "text": "Camila es tesorera y sabe que en su grupo la Gestión de Recursos Económicos va muy bien, pero Comunicaciones está totalmente descuidada — nadie contesta el WhatsApp de padres a tiempo. A ella le apasiona el diseño gráfico y tiene tiempo libre los sábados. Aplicando los tres criterios de esta lección, ¿qué ámbito debería priorizar?",
+            "text": "Camila es tesorera. En su grupo la Gestión de Recursos Económicos va bien y Comunicaciones está descuidada, y a ella le apasiona el diseño gráfico. Ya aplicó dos de los tres criterios de la lección. ¿Qué debe preguntarse con el tercero?",
             "options": [
-              "Recursos Económicos, porque es justamente donde ya tiene experiencia como tesorera del grupo.",
-              "Comunicaciones — es el ámbito más débil y conecta con su habilidad de diseño.",
-              "Ninguno: debe esperar a que la región le asigne formalmente un ámbito de trabajo."
+              "Si en Comunicaciones puede hacer un aporte concreto en los próximos 3 a 6 meses.",
+              "Si en Comunicaciones puede hacer un aporte concreto en los próximos 6 a 12 meses.",
+              "Si en Comunicaciones puede hacer un aporte concreto en el próximo año scout entero."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "¿En cuál puedo hacer un aporte concreto en los próximos 3-6 meses?"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

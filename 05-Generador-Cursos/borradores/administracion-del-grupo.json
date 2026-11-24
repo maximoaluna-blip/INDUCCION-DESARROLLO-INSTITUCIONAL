@@ -3,7 +3,7 @@
   "title": "Administración del Grupo",
   "subtitle": "Curso 9 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Lo que no está escrito, el grupo no lo tiene. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Administración: los bienes y equipos del grupo, las personas que le sirven, sus obligaciones legales y sus datos, y el lugar donde se reúne. Con casos del día a día y las reglas que los ordenan.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "status": "active",
   "icon": "🗂️",
   "duration": "~30 min",
@@ -137,22 +137,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "La sede del grupo tiene goteras desde hace meses y nadie las arregla, porque «eso no es programa». ¿En qué sub-ámbito de Administración cae ese problema?",
+            "text": "Un colegio vecino le quedó debiendo al grupo lo que acordaron pagarle por atender la logística de su feria. Según el mapa de la lección, ¿en qué sub-ámbito cae esa plata que le deben al grupo?",
             "options": [
-              "En servicios generales de la planta física: mantener las instalaciones del grupo es administración.",
-              "En ninguno: el mantenimiento de la sede es asunto de la Región, no de la administración del grupo.",
-              "En recursos financieros: el problema de fondo es que no hay plata para arreglar las goteras de la sede."
+              "En pasivos y obligaciones: ahí va lo que le deben al grupo, junto con lo que el grupo debe.",
+              "En activos fijos y variables: ahí va lo que le deben al grupo, junto con sus bienes e inventarios.",
+              "En obligaciones legales: ahí va lo que le deben al grupo, junto con lo que la ley le exige."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Los bienes, lo que le deben al grupo y sus inventarios."
           },
           {
-            "text": "El grupo lleva seis meses sin pagarle a la ferretería del barrio la madera que le fió para arreglar la sede. ¿En qué sub-ámbito lo ubicas?",
+            "text": "En el Consejo reparten los siete sub-ámbitos, y a un consejero le toca el de recursos humanos. Según la lección, ¿a qué personas del grupo se refiere ese sub-ámbito?",
             "options": [
-              "En pasivos y obligaciones: es algo que el grupo debe, y atenderlo a tiempo también es administrar.",
-              "En planta física: la madera fue para arreglar la sede, así que esa deuda es parte del mantenimiento.",
-              "En ninguno: lo que se le fía a un vecino del barrio es un favor entre conocidos, no un asunto del grupo."
+              "A las personas a las que el grupo les paga por su trabajo, como un vigilante o un consultor.",
+              "A las personas que le sirven al grupo como voluntarias, como un dirigente o un consejero.",
+              "A las personas que el grupo nombra en un cargo, como un tesorero o un secretario del Consejo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Las personas a las que el grupo les paga por su trabajo."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -207,22 +209,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Un scout de 13 años quiere llevarse a su casa la estufa del grupo para practicar durante las vacaciones. ¿Qué dice el Reglamento Nacional?",
+            "text": "Un dirigente firmó un documento al recibir en custodia la estufa del grupo, y la devolvió dañada. Meses después se retira del grupo. Según la lección, ¿dónde queda consignado ese daño?",
             "options": [
-              "Que puede llevarla solo con la aceptación expresa de su representante legal para esa custodia.",
-              "Que puede llevarla sin más trámite, porque es un miembro del grupo y la estufa también es suya.",
-              "Que no puede llevarla nunca, porque ningún bien del grupo puede salir de la sede sin el Consejo."
+              "En el acta del Consejo de Grupo, que deja la deuda formal a cargo de quien firmó la custodia.",
+              "En el inventario del Intendente, que deja la deuda formal a cargo de quien firmó la custodia.",
+              "En la constancia de paz y salvo, que deja la deuda formal a cargo de quien firmó la custodia."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Cuando un equipo se entrega en préstamo o custodia con un documento firmado, su pérdida o daño es una deuda formal, y queda consignada en la constancia de paz y salvo"
           },
           {
-            "text": "El Consejo vota vender un terreno que le donaron al grupo: cinco a favor, cuatro en contra. El Presidente da la venta por aprobada y se dispone a firmarla. ¿Qué le recuerdas?",
+            "text": "El grupo quiere vender un terreno que le donaron, y el Consejo se reúne a votarlo. Según la lección, ¿qué hace falta para que la venta quede bien hecha?",
             "options": [
-              "Que no basta la mitad más uno: pide mayoría calificada, y la venta se firma por medio de la Región.",
-              "Que está bien: con la mitad más uno, el Consejo puede aprobar cualquier decisión, también esta venta.",
-              "Que no basta con el Consejo: la venta la decide el Jefe de Grupo, que responde por los bienes del grupo."
+              "Que se apruebe por mayoría calificada y que se firme por medio del representante legal de la Región.",
+              "Que se apruebe por la mitad más uno y que se firme por medio del representante legal de la Región.",
+              "Que se apruebe por la mitad más uno y que la firme el Jefe de Grupo con el nombre de la Asociación."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Para venderlos hace falta la aprobación del Consejo o de la Asamblea, según corresponda, por mayoría calificada"
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -281,22 +285,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Nadie puede abrir y cuidar la sede entre semana. Un consejero propone pagarle a alguien; otro se opone: «En scouts todos somos voluntarios: aquí no se le paga a nadie». ¿Quién tiene razón?",
+            "text": "Nadie puede abrir y cuidar la sede entre semana, y el grupo piensa pagarle a una persona por hacerlo. Según la lección, ¿cómo se hace bien?",
             "options": [
-              "Se le puede pagar: lo decide el Consejo, el contrato va por la Región y se cumple lo que exige la ley.",
-              "El que se opone: en un grupo scout todos son voluntarios, así que nadie puede recibir un pago fijo.",
-              "Se le puede pagar, pero como «colaboración» y sin contrato: así sigue siendo voluntario ante la ley."
+              "Lo decide y lo nombra el Jefe de Grupo, el contrato va por la Región y se cumple lo que exige la ley.",
+              "Lo decide y lo nombra el Consejo de Grupo, el contrato va por la Región y se cumple lo que exige la ley.",
+              "Lo decide y lo nombra la Asamblea de Grupo, el contrato va por la Región y se cumple lo que exige la ley."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si el grupo necesita a alguien pagado, lo decide y lo nombra el Consejo (Reglamento de Grupos, 5.6.21) y el contrato se firma por la vía de la Región"
           },
           {
-            "text": "Una mamá, técnica en administración, se ofrece a llevar los listados, las citaciones y las inscripciones del grupo. El Jefe de Grupo le dice: «Listo, empiezas el lunes; yo te autorizo». ¿Qué falta para que ese apoyo quede bien puesto?",
+            "text": "Una mamá, técnica en administración, se ofrece a llevar los listados, las citaciones y las inscripciones del grupo. Según la lección, ¿cómo queda bien puesto ese apoyo?",
             "options": [
-              "Que el Consejo la nombre Auxiliar administrativa de Grupo: ese cargo lo nombra el Consejo, no la Jefatura.",
-              "Que el Consejo le firme un contrato de trabajo, porque llevar listados e inscripciones es labor de oficina.",
-              "Nada más: si lo hace gratis y el Jefe de Grupo ya la autorizó, ese apoyo queda bien puesto así."
+              "Como Auxiliar administrativa de Grupo, un cargo que nombra el Jefe de Grupo y que pide formación técnica.",
+              "Como Auxiliar administrativa de Grupo, un cargo que nombra la Asamblea de Grupo y que pide formación técnica.",
+              "Como Auxiliar administrativa de Grupo, un cargo que nombra el Consejo de Grupo y que pide formación técnica."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "el Manual prevé el cargo de Auxiliar administrativo de Grupo, que nombra el Consejo y para el que el Manual pide formación técnica o profesional en temas administrativos"
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -343,22 +349,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Un consejero nuevo no entiende: para vender un terreno, contratar a alguien o arrendar una bodega, siempre hay que pasar por la Región. «¿Por qué, si son cosas tan distintas?». ¿Qué le explicas?",
+            "text": "Para el campamento, el grupo consiguió un bus, y la empresa pide un contrato firmado. En el Consejo discuten quién lo firma. Según la lección, ¿por dónde pasa ese contrato?",
             "options": [
-              "Que el grupo, por regla general, no tiene personería propia: actúa con la de su Región, y sus contratos pasan por ella.",
-              "Que la Región le revisa las cuentas al grupo, y por eso tiene que autorizarle cada gasto, por pequeño que sea este.",
-              "Que es una costumbre para tener enterada a la Región, pero si el Consejo lo aprueba, el grupo puede firmar por su cuenta."
+              "Por el Jefe de Grupo, que firma porque el grupo actúa con el nombre de la Asociación en que está inscrito.",
+              "Por el representante legal de la Región, que firma porque el grupo actúa con la personería de su Región.",
+              "Por el Tesorero de Grupo, que firma porque el grupo actúa con el presupuesto que le aprobó su Consejo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "sus contratos con terceros pasan por el representante legal de la región (Reglamento Nacional, Art. 231). También el arriendo de una bodega, el acuerdo por el salón de un colegio o el bus del campamento"
           },
           {
-            "text": "Una dirigente quiere publicar en la página del grupo las fotos del campamento, con las caras de los niños. ¿Qué debe revisar primero?",
+            "text": "Una dirigente quiere publicar en la página del grupo las fotos del campamento, con las caras de los niños, y busca la autorización de datos personales e imagen. Según la lección, ¿cuándo la entrega cada familia?",
             "options": [
-              "Que haya autorización para el tratamiento de los datos personales y la imagen de esos niños.",
-              "Que no salga el nombre de ningún niño: sin el nombre, una foto no cuenta como dato personal.",
-              "Que haya autorización del Jefe de Grupo, que es quien decide qué se publica sobre los jóvenes."
+              "Al culminar el proceso de afiliación del niño, y la entrega a la Asociación por el medio que esta determine.",
+              "Al firmar el permiso de salida de cada campamento, y la entrega a la Asociación por el medio que esta determine.",
+              "Al inscribir al niño en cada evento del año, y la entrega a la Asociación por el medio que esta determine."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Al firmar los documentos de solicitud de ingreso y culminado el proceso de afiliación, deberá entregar a la Asociación, por el medio que ésta determine, la autorización para el tratamiento de los datos personales y derechos de imagen"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -413,22 +421,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Un consejero propone que el grupo monte un negocio permanente de compraventa de celulares usados «porque deja buena plata». ¿Cómo lo mides?",
+            "text": "La tienda de pañoletas del grupo dejó buenos excedentes este año, y los dirigentes que la atienden los sábados piden quedarse con una parte. Según la lección, ¿qué se les responde?",
             "options": [
-              "No es el negocio que la PNDI pide impulsar: no tiene que ver con lo scout, aunque deje plata.",
-              "No es problema, siempre que lo que deje se reparta entre los dirigentes que lo atiendan.",
-              "Sí encaja: cualquier negocio que deje plata para las actividades del grupo es un negocio del grupo."
+              "Que sí pueden quedarse con una parte de lo que deja la tienda, si así lo aprueba el Consejo de Grupo.",
+              "Que sí pueden quedarse con una parte de lo que deja la tienda, si así lo aprueba la Asamblea de Grupo.",
+              "Que no pueden quedarse con una parte de lo que deja la tienda, aunque así lo apruebe el Consejo de Grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "el Reglamento de Grupos exige que todo lo que entre se use en escultismo, y que nadie pueda repartírselo (10.2)"
           },
           {
-            "text": "El grupo vende pañoletas y camisetas del grupo en la sede, y lo que queda se usa en el campamento de la Tropa. Un consejero duda: «un grupo scout no debería hacer negocios». ¿Qué le dices?",
+            "text": "Un consejero propone inscribir la tienda de pañoletas del grupo como una «unidad de negocio» de la Asociación, con presupuesto propio. Según la lección, ¿qué le respondes?",
             "options": [
-              "Que encaja: la venta de artículos scouts está prevista, y lo que deja vuelve al programa de jóvenes.",
-              "Que tiene razón: un grupo scout no hace negocios, y se sostiene solo con cuotas y con donaciones.",
-              "Que no encaja: solo la Nación puede vender artículos scouts, porque tiene las unidades de negocio."
+              "Que las unidades de negocio formales dependen de la Región, y la tienda sigue siendo un negocio del grupo.",
+              "Que las unidades de negocio formales dependen de la Nación, y la tienda sigue siendo un negocio del grupo.",
+              "Que las unidades de negocio formales dependen del Consejo de Grupo, y la tienda puede ser una de ellas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Las «unidades de negocio» formales de la Asociación son otra cosa: dependen de la Nación"
           }
         ],
         "nextLabel": "Continuar a Lección 7 →"
@@ -475,22 +485,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Otro grupo tiene un inventario impecable de sus carpas, pero las presta a las familias de palabra. Una se pierde y la familia dice que «nunca la recibió». ¿Qué le faltó?",
+            "text": "Un grupo ya presta sus carpas con un documento firmado, pero a veces quien firma es el propio scout de 14 años que se la lleva. Según la revisión de la lección, ¿qué le falta a ese préstamo?",
             "options": [
-              "Le faltó dejar el préstamo por escrito y firmado, para que la pérdida fuera una deuda formal.",
-              "Le faltó un mejor inventario, porque con él habría sabido exactamente qué familia tenía la carpa.",
-              "Le faltó cobrar un depósito en efectivo, que es lo que exige el Reglamento para prestar equipos."
+              "La aceptación expresa del representante legal del scout, para que él pueda quedar como custodio.",
+              "La aceptación expresa del Jefe de Tropa del scout, para que él pueda quedar como custodio.",
+              "La aceptación expresa del Intendente del Consejo, para que el scout pueda quedar como custodio."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "¿Cada préstamo de un equipo queda firmado, y ningún menor queda como custodio sin la aceptación de su representante legal?"
           },
           {
-            "text": "¿Cuál de estos compromisos sale bien de la revisión administrativa?",
+            "text": "Un grupo hace la revisión y responde «sí» a todas las preguntas, menos a la 3, que responde «no sé». El Jefe de Grupo escoge ese «no sé» para su compromiso. ¿Cuál de estos compromisos le corresponde?",
             "options": [
-              "Proponerle al Consejo de noviembre revisar quién tiene las fichas médicas, y en diciembre ver si se hizo.",
-              "Proponerle al Consejo de noviembre que el Presidente firme a su nombre el contrato del bus, y en diciembre ver si se hizo.",
-              "Proponerle al grupo que este año sea más ordenado con sus cosas, para que no se vuelva a perder nada."
+              "Proponerle al Consejo de Grupo, en la reunión de noviembre, revisar la autorización de datos e imagen.",
+              "Proponerle al Consejo de Grupo, en la reunión de noviembre, revisar si quien recibe un pago está en regla.",
+              "Proponerle al Consejo de Grupo, en la reunión de noviembre, revisar los contratos del grupo con terceros."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "¿Quien trabaja en el grupo es voluntario, o si recibe un pago, lo decidió el Consejo y está en regla?"
           }
         ],
         "nextLabel": "Ir al certificado →"

@@ -3,7 +3,7 @@
   "title": "Planes mundial y regional: del mundo a tu grupo",
   "subtitle": "Curso 20 de la Línea Desarrollo Institucional · Nivel 4 — Transversales",
   "description": "Un plan del mundo no se copia ni se ignora: se lee, y se baja por su camino. En este curso vas a distinguir la Estrategia para el Movimiento Scout 2024–2033, el Plan Trienal Mundial 2024–2027 y el Plan Trienal Regional Interamericano 2025–2028; reconocer sus impactos y prioridades; explicar qué le pide cada plan a la Asociación y ubicar a qué prioridad nacional aporta una acción de tu plan.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "icon": "🌎",
   "duration": "~33 min",
   "level": 4,
@@ -108,22 +108,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Una consejera quiere saber en qué áreas de trabajo concretas se ocupará el Movimiento en este tramo, no el rumbo de fondo. ¿Qué documento abre?",
+            "text": "Una consejera quiere citar en el plan del grupo el documento que fija el rumbo del Movimiento por nueve años, y anotar qué órgano lo aprobó. ¿Qué escribe?",
             "options": [
-              "El Plan Trienal Mundial 2024–2027.",
-              "El Plan Trienal Regional Interamericano 2025–2028.",
-              "La Estrategia mundial 2024–2033."
+              "La Estrategia para el Movimiento Scout 2024–2033, aprobada por el Comité Scout Mundial.",
+              "La Estrategia para el Movimiento Scout 2024–2033, aprobada por la Conferencia Scout Mundial.",
+              "La Estrategia para el Movimiento Scout 2024–2033, aprobada por el Comité Scout Interamericano."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El rumbo del Movimiento por nueve años: una visión, tres declaraciones de impacto y siete prioridades. La aprobó la Conferencia Scout Mundial."
           },
           {
-            "text": "¿Cuál de estas frases describe bien cómo se relacionan los tres documentos?",
+            "text": "Un dirigente de tu Región scout abre el Plan Trienal Regional Interamericano 2025–2028 para ver qué apoyo le llegará. Según la lección, ¿a quién dice ese plan que apoyará la Región Interamericana?",
             "options": [
-              "La Estrategia fija el rumbo por nueve años; el Plan Trienal Mundial la parte en tramos; el Regional dice cómo apoyará la Región a los países.",
-              "La Estrategia fija el rumbo por nueve años; el Plan Trienal Mundial la parte en tramos; el Regional la reparte entre los países de América.",
-              "La Estrategia fija el rumbo por nueve años; el Plan Trienal Mundial la parte en tramos; el Regional dice qué objetivos debe incluir cada país."
+              "A las Regiones scout de cada país, como la tuya, para que avancen en la Estrategia.",
+              "A los grupos scout de cada país de América, como el tuyo, para que avancen en la Estrategia.",
+              "A las organizaciones nacionales, como la Asociación, para que avancen en la Estrategia."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Cómo apoyará la Región Interamericana a las organizaciones nacionales para avanzar en la Estrategia. Prioriza nueve objetivos."
           }
         ]
       },
@@ -188,22 +190,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "El Plan Regional Interamericano 2025–2028 se propone ayudar a los países a cumplir sus obligaciones de A Salvo del Peligro. ¿A qué prioridad de la Estrategia aporta?",
+            "text": "En el borrador del próximo plan nacional, un objetivo dice: «Aporta a la prioridad Valorar el voluntariado». Una consejera quiere ubicarla en la tabla de la Estrategia. ¿Dónde va?",
             "options": [
-              "La prioridad «Garantizar la seguridad y valorar el bienestar».",
-              "La prioridad «Fortalecer la diversidad y la inclusión».",
-              "La prioridad «Innovar la educación»."
+              "En las prioridades para la organización, junto a «Una organización influyente».",
+              "En las prioridades para el Movimiento, junto a «Innovar la educación».",
+              "En las declaraciones de impacto, junto a «Un mundo pacífico e inclusivo»."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Innovar la educación · Fortalecer la diversidad y la inclusión · Garantizar la seguridad y valorar el bienestar · Valorar el voluntariado."
           },
           {
-            "text": "Un objetivo del borrador del próximo plan nacional dice: «Aporta a: un mundo modelado por jóvenes». Una consejera pregunta en qué se va a concentrar el trabajo para lograrlo. ¿Qué le falta al objetivo?",
+            "text": "Un Clan organiza con jóvenes de otras comunidades un foro para convivir sin discriminación. En el informe, el grupo escribe que eso aporta a «un mundo pacífico e inclusivo». ¿Qué pieza de la Estrategia está nombrando?",
             "options": [
-              "Nombrar la prioridad: esa frase dice el cambio que se busca en el mundo, no en qué se concentra el trabajo.",
-              "Nombrar el impacto: esa frase dice en qué se concentra el trabajo, no el cambio que se busca en el mundo.",
-              "Nombrar el área de trabajo: esa frase es una prioridad, y las áreas del trienal son las que dicen qué se hace."
+              "Una declaración de impacto, de las tres que tiene la Estrategia.",
+              "Una prioridad para el Movimiento, de las cuatro que tiene la Estrategia.",
+              "Una prioridad para la organización, de las tres que tiene la Estrategia."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "El cambio en el mundo: un mundo pacífico e inclusivo; un mundo modelado por jóvenes; un mundo sostenible."
           }
         ]
       },
@@ -264,22 +268,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Al preparar el próximo plan nacional, el Consejo Scout Nacional repasa qué espera de la Asociación el Plan Trienal Mundial 2024–2027. ¿Qué dice ese plan?",
+            "text": "En el Consejo Scout Nacional, una consejera propone copiar tal cual los objetivos de arriba en el próximo plan nacional. Otro consejero le contesta con la idea de que las organizaciones nacionales dan vida al plan adaptando sus objetivos a los contextos locales. ¿De dónde sale esa idea?",
             "options": [
-              "Que las organizaciones nacionales adapten a su contexto los objetivos globales.",
-              "Que participen en sus eventos y capacitaciones, aunque no incluyan sus objetivos.",
-              "Que incluyan en su plan nacional las 11 áreas de trabajo del trienal."
+              "Del Plan Trienal Regional Interamericano 2025–2028, que la plantea para las organizaciones nacionales.",
+              "Del Plan Trienal Mundial 2024–2027, que la plantea para las organizaciones nacionales.",
+              "Del Reglamento Nacional, en su artículo 26, que la plantea para el Consejo Scout Nacional."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Las organizaciones nacionales dan vida al plan «al adaptar los objetivos globales a los contextos locales» (Plan Trienal Mundial, p. 13)."
           },
           {
-            "text": "¿Y qué espera de la Asociación el Plan Trienal Regional Interamericano 2025–2028?",
+            "text": "La Región Interamericana anuncia talleres de una de las líneas de acción del Plan Regional 2025–2028. En el Consejo Scout Nacional preguntan si a la Asociación le toca ejecutar esa línea en el país. ¿Qué dice el Plan Regional?",
             "options": [
-              "Que participe en sus eventos y capacitaciones, aunque no incluya sus objetivos.",
-              "Que adapte sus nueve objetivos al país y los ponga en el plan nacional.",
-              "Que ejecute en el país las líneas de acción del plan regional."
+              "Que la línea la ejecuta el nivel regional como aporte, y que se espera que la Asociación participe en sus talleres.",
+              "Que la línea la ejecuta cada organización nacional con apoyo regional, y que se espera que la Asociación participe en sus talleres.",
+              "Que la línea la ejecuta cada organización nacional y la reporta a la Región, y que se espera que la Asociación participe en sus talleres."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "«No están concebidas como actividades que deban ejecutar directamente las OSN, sino como aportaciones desde el nivel regional» (Plan Regional, p. 7)."
           }
         ]
       },
@@ -336,22 +342,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Un Consejo de Grupo arma su plan del año y quiere anotar a qué aporta cada acción. ¿Qué mira?",
+            "text": "Un Consejo de Grupo arma el plan del año y quiere anotar a qué aporta cada acción. Según la cadena de la lección, ¿qué prioridades mira?",
             "options": [
-              "Mirando las prioridades del plan nacional y del de su Región scout, y escogiendo a cuál aporta cada acción.",
-              "Mirando las siete prioridades de la Estrategia mundial 2024–2033, y escogiendo a cuál aporta cada acción.",
-              "Mirando los objetivos del Plan Trienal Regional Interamericano, y escogiendo a cuál aporta cada acción."
+              "Las prioridades del plan nacional y las de la Estrategia mundial 2024–2033, para anotar a cuál aporta cada acción.",
+              "Las prioridades del plan nacional y las del Plan Trienal Regional Interamericano, para anotar a cuál aporta cada acción.",
+              "Las prioridades del plan nacional y las del plan de su Región scout, para anotar a cuál aporta cada acción."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El grupo planea su año mirando las prioridades de la Asociación y de su Región (Curso 8)."
           },
           {
-            "text": "Un consejero busca en el Plan Estratégico 2023–2026 de la Asociación las siete prioridades de la Estrategia mundial, y no las encuentra. ¿Qué pasó?",
+            "text": "Un consejero busca en el Plan Estratégico 2023–2026 de la Asociación las siete prioridades de la Estrategia mundial, y no las encuentra. ¿Qué explica la lección?",
             "options": [
-              "Que el plan nacional es anterior a la Estrategia y se apoya en las prioridades mundiales de entonces.",
-              "Que el plan nacional las fundió en sus propias prioridades, adaptándolas al contexto del país, como pide el Plan Mundial.",
-              "Que el plan nacional sí las recoge todas, pero repartidas en sus once prioridades y con otros nombres."
+              "Que se construyó antes de la Estrategia, y por eso se apoya en las prioridades mundiales que regían entonces.",
+              "Que se construyó después de la Estrategia, y por eso adaptó sus siete prioridades a las once del país.",
+              "Que se construyó a la par de la Estrategia, y por eso recoge sus prioridades con los nombres del borrador."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Hay un desfase que conviene saber: el Plan Estratégico 2023–2026 de la Asociación se construyó antes de la Estrategia 2024–2033."
           }
         ]
       },
@@ -410,22 +418,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "En una reunión alguien dice: «Las 11 áreas del Plan Trienal Mundial son las mismas 11 prioridades de nuestro plan nacional». ¿Qué le respondes?",
+            "text": "En una sesión alguien cita «las 11 prioridades» y nadie pregunta de qué documento son. Si de verdad son once prioridades, y no áreas de trabajo ni objetivos, ¿de qué documento hablan?",
             "options": [
-              "Que no son las mismas: coinciden en el número, y el plan nacional es anterior al trienal.",
-              "Que sí son las mismas: el plan nacional adaptó al país, una por una, cada área del trienal.",
-              "Que son las mismas en parte: el plan nacional tomó siete de la Estrategia y sumó cuatro."
+              "Del Plan Trienal Mundial 2024–2027, que organiza su trabajo en 11 prioridades.",
+              "Del Plan Estratégico 2023–2026 de la Asociación, que organiza su trabajo en 11 prioridades.",
+              "De la Estrategia mundial 2024–2033, que organiza su trabajo en 11 prioridades."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El Plan Estratégico de la Asociación tiene 11 prioridades; el Plan Trienal Mundial, 11 áreas de trabajo; la Estrategia, 7 prioridades; el Plan Regional prioriza 9 objetivos."
           },
           {
-            "text": "¿Qué trabajo le trae a la Asociación medir el avance del Plan Trienal Mundial 2024–2027?",
+            "text": "Un consejero pregunta con qué datos se medirá el avance del Plan Trienal Mundial 2024–2027. Según la lección, ¿qué le respondes?",
             "options": [
-              "Un trabajo extra menor: los indicadores salen de datos que ya existen, y solo si no alcanzan hay encuestas.",
-              "Un trabajo extra grande: cada organización nacional reporta cada año, una por una, el avance de las 11 áreas de trabajo.",
-              "Un informe al cierre: cada organización nacional reporta a la Región, una sola vez, el avance del trienio."
+              "Con fuentes que ya existen, como los informes anuales de cada grupo, y con encuestas solo si esos datos no alcanzan.",
+              "Con fuentes que ya existen, como los planes operativos de cada Región scout, y con encuestas solo si esos datos no alcanzan.",
+              "Con fuentes que ya existen, como el GSAT y las evaluaciones de A Salvo del Peligro, y con encuestas solo si esos datos no alcanzan."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El Plan Trienal Mundial usa indicadores tomados de fuentes que ya existen —la plataforma de servicios, el portal de datos de las organizaciones nacionales, el GSAT, el censo de miembros y las evaluaciones de A Salvo del Peligro—"
           }
         ]
       },
@@ -481,22 +491,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "El informe anual de la Jefatura Scout Regional cita tres documentos como guía: la Estrategia 2024–2033, el Plan Trienal Mundial 2021–2024 y el Plan Estratégico 2023–2026 de la Asociación. ¿Cuál de las tres citas hay que cambiar?",
+            "text": "Vuelve a la discusión del caso: la consejera quería que cada grupo copiara los objetivos del Plan Regional Interamericano. ¿Qué le contestaría el propio Plan Regional, según la lección?",
             "options": [
-              "La del Plan Trienal Mundial: ese tramo ya venció, y el vigente es el de 2024–2027, que lo reemplazó.",
-              "La del Plan Estratégico de la Asociación: dejó de regir cuando se aprobó la Estrategia 2024–2033.",
-              "La de la Estrategia: en América la reemplaza el Plan Trienal Regional Interamericano 2025–2028."
+              "Que sus objetivos no tienen que ir ni siquiera en el plan nacional de la Asociación, y menos en el de cada grupo.",
+              "Que sus objetivos tienen que ir en el plan nacional de la Asociación, y que de ahí cada grupo escoge los suyos.",
+              "Que sus objetivos tienen que ir en el plan de cada Región scout, y que de ahí cada grupo escoge los suyos."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "a la consejera, que el Plan Regional ni siquiera le pide a la Asociación copiar sus objetivos, menos a cada grupo"
           },
           {
-            "text": "Un Jefe de Grupo responde «no sé» a la pregunta 2 de la revisión. ¿Cuál de estos compromisos responde a ese «no sé»?",
+            "text": "Un Jefe de Grupo hace la revisión de la lección y responde «no sé» a la pregunta sobre a qué prioridades aporta el plan de su grupo. ¿Cuál de estos compromisos responde a esa pregunta tal como la formula la lección?",
             "options": [
-              "Revisar con el Consejo de Grupo, antes de aprobar el plan del año, a cuál prioridad del plan nacional apunta cada acción.",
-              "Revisar con el Consejo de Grupo, antes de aprobar el plan del año, a cuál prioridad de la Estrategia mundial apunta cada acción.",
-              "Revisar con el Consejo de Grupo, antes de aprobar el plan del año, qué talleres de la Región Interamericana puede aprovechar."
+              "Revisar con el Consejo de Grupo, antes de que se apruebe el plan del año, a qué prioridad de la Estrategia mundial apunta cada acción.",
+              "Revisar con el Consejo de Grupo, antes de que se apruebe el plan del año, a qué prioridad del Plan Regional Interamericano apunta cada acción.",
+              "Revisar con el Consejo de Grupo, antes de que se apruebe el plan del año, a qué prioridad de la Asociación apunta cada acción."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "¿El plan de mi grupo o mi Región dice a qué prioridades de la Asociación aporta?"
           }
         ]
       },

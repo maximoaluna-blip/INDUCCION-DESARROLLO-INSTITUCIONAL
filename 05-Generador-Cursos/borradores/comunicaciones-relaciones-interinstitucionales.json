@@ -3,7 +3,7 @@
   "title": "Comunicaciones y Relaciones Interinstitucionales",
   "subtitle": "Curso 12 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Lo que el grupo dice en público, lo dice en nombre de los Scouts. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Comunicaciones y Relaciones Interinstitucionales, y su ámbito internacional: cómo se informa el grupo hacia adentro y hacia afuera, qué se publica y qué no, quién habla por el grupo, y cómo se cuidan sus alianzas aquí y en el mundo.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "status": "active",
   "icon": "📣",
   "duration": "~34 min",
@@ -123,22 +123,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Un grupo le pide a la junta de acción comunal de su barrio un espacio fijo en su salón, y acuerdan por escrito los horarios y el cuidado del lugar. ¿En qué sub-ámbito cae?",
+            "text": "Este mes el grupo publicó en su página las fotos de su salida al páramo y les mandó a las familias el calendario del semestre. ¿En qué sub-ámbitos de la Política cae cada cosa?",
             "options": [
-              "En las relaciones interinstitucionales: es un acuerdo con otra entidad, que hay que crear y seguir.",
-              "En las comunicaciones externas: es información que el grupo le da a un público de fuera del grupo.",
-              "En las relaciones públicas: la junta es un vecino del grupo, y con ella se cuida una buena relación."
+              "Las fotos, en las relaciones públicas; el calendario, en las comunicaciones externas.",
+              "Las fotos, en las comunicaciones externas; el calendario, en las comunicaciones internas.",
+              "Las fotos, en las relaciones públicas; el calendario, en las comunicaciones internas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Información a los públicos de fuera —la comunidad, los medios, el Estado— de lo que corresponda de manera oficial. Ej.: las fotos de la salida."
           },
           {
-            "text": "El Jefe de Grupo le manda a las familias un mensaje con el costo y la fecha del campamento. Un consejero dice que eso es «relaciones públicas». ¿Qué le respondes?",
+            "text": "El grupo fue a saludar al nuevo presidente de la junta de acción comunal, su vecina, y meses después acordó por escrito con la junta los horarios del salón. ¿En qué sub-ámbitos caen?",
             "options": [
-              "Que es comunicación interna: es información a las personas relacionadas con el grupo sobre lo que pasa en él.",
-              "Que es relaciones públicas: las familias están fuera del grupo, así que un mensaje a ellas va hacia afuera.",
-              "Que es comunicación externa: el mensaje sale del chat de dirigentes y llega a personas de fuera de él."
+              "La visita, en las relaciones públicas; el acuerdo del salón, en las relaciones interinstitucionales.",
+              "La visita, en las comunicaciones internas; el acuerdo del salón, en las relaciones interinstitucionales.",
+              "La visita, en las relaciones interinstitucionales; el acuerdo del salón, en las mismas interinstitucionales."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Mantener relaciones favorables con los de fuera. Ej.: el saludo al nuevo rector."
           }
         ]
       },
@@ -205,22 +207,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Una consejera ve que la Tropa hace pocas salidas y quiere que programe más. ¿Qué le aconsejas?",
+            "text": "Una consejera ve que la Tropa hace pocas salidas y lo plantea en el Consejo, que está de acuerdo en pedir más. ¿Por dónde lo lleva el Consejo?",
             "options": [
-              "Que se lo plantee al Jefe de Grupo: él conduce el programa y es el puente con los Jefes de Rama.",
-              "Que lo publique en el chat de familias: así el Jefe de Tropa ve la presión y programa más salidas.",
-              "Que se lo pida a la Región: allí se fija cuántas salidas hace cada Tropa en el año."
+              "Se lo plantea al Jefe de Tropa y al Jefe de Grupo a la vez, que conducen juntos el programa de la rama.",
+              "Se lo plantea al Jefe de Tropa, que conduce el programa de su rama y es quien planea sus salidas.",
+              "Se lo plantea al Jefe de Grupo, que conduce el programa y hace de puente con los dirigentes de las ramas."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si el Consejo tiene algo que decir sobre el programa de una rama, se lo dice al Jefe de Grupo, que es quien conduce el programa"
           },
           {
-            "text": "Las familias se enteran de las salidas por rumores en un chat que nadie del grupo administra. ¿Qué le corresponde al Consejo?",
+            "text": "Las familias se enteran de las salidas por rumores en un chat que nadie del grupo administra. En el Consejo preguntan a quién le da el Manual de Cargos la tarea de cuidar ese espacio. ¿Qué dice la lección?",
             "options": [
-              "Que el Consejo garantice un espacio fijo de comunicación con las familias, con alguien que responda por él.",
-              "Que el Consejo les pida a los jefes de las ramas entrar a ese chat y responder las dudas cuando tengan tiempo.",
-              "Que el Consejo prohíba a las familias crear chats, y que se enteren en las reuniones con el Jefe de Grupo."
+              "Le toca al Canciller de Grupo: el Manual le da garantizar los espacios de comunicación con los padres de familia y los dirigentes.",
+              "Le toca a cada consejero de grupo: el Manual le da garantizar los espacios de comunicación con los padres de familia y los dirigentes.",
+              "Le toca al Canciller de Grupo: el Manual le da fomentar la participación de las familias en las actividades y el desarrollo del grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Garantizar los espacios de comunicación con los padres de familia y los dirigentes."
           }
         ]
       },
@@ -279,22 +283,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Un dirigente diseña para la página del grupo una versión «más moderna» de la flor de lis de la Asociación, con otros colores. ¿Qué le dices?",
+            "text": "El Consejo quiere un emblema propio del grupo y, de paso, poner en la página una flor de lis «más moderna», con otros colores. ¿Qué le respondes?",
             "options": [
-              "Que no lo cambie: la flor de lis se usa tal como la fijan los manuales que aprueba el Consejo Scout Nacional.",
-              "Que no lo publique todavía: ese cambio primero lo tiene que aprobar el Consejo de Grupo en su acta.",
-              "Que lo use si la página del grupo es gratuita: la protección del emblema es para lo comercial."
+              "El emblema propio, con autorización previa del Consejo Scout Regional; la flor de lis, solo con esa misma autorización.",
+              "El emblema propio, con autorización previa del Consejo Scout Regional; la flor de lis de la Asociación, sin alterarla.",
+              "El emblema propio, con autorización previa del Jefe Scout Nacional; la flor de lis de la Asociación, sin alterarla."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "un emblema propio del grupo no está prohibido, pero lo autoriza el Jefe Scout Nacional; y el emblema de la Asociación no se altera."
           },
           {
-            "text": "Una emisora del barrio llama al grupo a preguntar por una publicación polémica, y contesta un dirigente que pasaba por la sede. ¿Qué corresponde?",
+            "text": "Una emisora del barrio llama a la sede a preguntar por una publicación polémica del grupo, y contesta un dirigente que pasaba. ¿Qué corresponde?",
             "options": [
-              "Que tome el mensaje y lo pase: por el grupo hablan el Presidente del Consejo y el Jefe de Grupo.",
-              "Que conteste lo que sepa: un dirigente que conoce el caso puede hablar por el grupo con la emisora.",
-              "Que la pase al consejero más antiguo: por el grupo habla quien más años lleva en él."
+              "Tomar el mensaje y pasarlo al Presidente del Consejo, que representa al grupo ante las entidades, o al Jefe de Grupo, vocero de sus decisiones.",
+              "Tomar el mensaje y pasarlo al Secretario del Consejo, que representa al grupo ante las entidades, o al Jefe de Grupo, vocero de sus decisiones.",
+              "Tomar el mensaje y pasarlo al Secretario del Consejo, que representa al grupo ante las entidades, o al Tesorero de Grupo, vocero de sus decisiones."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Ante las entidades de todo tipo representa al grupo el Presidente del Consejo (Reglamento de Grupos, 5.8.2; Manual de Cargos, ficha 2.1.2), y el Jefe de Grupo es el vocero de las decisiones del grupo"
           }
         ]
       },
@@ -347,22 +353,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "El colegio que presta la sede al grupo le pide a la Tropa que ayude a organizar la feria de ciencias del colegio. Un dirigente dice: «no somos sus empleados». ¿Qué dice el Reglamento de Grupos?",
+            "text": "Un dirigente nuevo pregunta si el grupo tiene algo que ver con los programas del colegio que es su entidad auspiciadora, como su feria de ciencias. ¿Qué dice el Reglamento de Grupos?",
             "options": [
-              "Que contribuir en los programas de la entidad auspiciadora, si ella lo solicita, es un propósito del grupo.",
-              "Que contribuir en sus programas es un servicio que el grupo presta solo si la entidad lo paga, como en un contrato.",
-              "Que el grupo se aparta de su programa si participa en actividades de otra entidad, y debe evitarlo."
+              "Que contribuir en los programas de la entidad auspiciadora es un propósito del grupo, cuando el Consejo lo ofrezca como servicio.",
+              "Que contribuir en los programas de la entidad auspiciadora es un propósito del grupo, cuando haya un convenio escrito con ella.",
+              "Que contribuir en los programas de la entidad auspiciadora es un propósito del grupo, cuando ella se lo solicite al grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "pone entre los propósitos del grupo contribuir en los programas de esa entidad cuando ella se lo solicite (1.3.10)."
           },
           {
-            "text": "Hace dos años el grupo acordó por escrito con la alcaldía usar un parque a cambio de jornadas de limpieza. Nadie volvió a mirar el acuerdo, y ahora la alcaldía no lo renueva porque «el grupo no cumplió». ¿Qué faltó?",
+            "text": "Hace dos años el grupo acordó por escrito con la alcaldía usar un parque a cambio de jornadas de limpieza. Ahora la alcaldía no lo renueva porque «el grupo no cumplió». ¿Qué faltó, según la lección?",
             "options": [
-              "Que alguien del Consejo respondiera por el acuerdo y revisara que el grupo cumpliera su parte.",
-              "Que el acuerdo dijera más cosas por escrito: si el convenio está bien redactado, ya se cumple.",
-              "Que la alcaldía respondiera por las jornadas: el seguimiento le toca a quien pone el parque."
+              "Que el Auxiliar administrativo respondiera por el acuerdo y revisara que el grupo cumpliera: eso es el seguimiento.",
+              "Que alguien del Consejo respondiera por el acuerdo y revisara que el grupo cumpliera: eso es el seguimiento.",
+              "Que el Auxiliar administrativo respondiera por el acuerdo y lo redactara con más detalle: eso es su desarrollo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La Política dice «creación, desarrollo y seguimiento»: un acuerdo que nadie revisa se muere solo. Alguien del Consejo responde por cada alianza."
           }
         ]
       },
@@ -425,22 +433,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Un consejero propone que el grupo «se afilie a la OMMS» para poder ir a los eventos internacionales. ¿Qué le explicas?",
+            "text": "Un consejero propone que el grupo «se afilie a la OMMS» para que sus Rovers puedan ir a un moot en otro país. ¿Qué le explicas?",
             "options": [
-              "Que el grupo ya pertenece: la Asociación es miembro de la OMMS y representa al movimiento en Colombia.",
-              "Que es buena idea: cada grupo que quiera ir a eventos internacionales se afilia a la OMMS por su propia cuenta.",
-              "Que lo tramite la Región: cada Región se afilia a la OMMS y así lleva a sus grupos a los eventos del mundo."
+              "Que no hace falta: la Asociación es el miembro de la OMMS, y a través de ella el grupo ya pertenece al escultismo mundial.",
+              "Que no hace falta: la Región Scout es el miembro de la OMMS, y a través de ella el grupo ya pertenece al escultismo mundial.",
+              "Que no hace falta: la Región Interamericana es el miembro de la OMMS, y a través de ella el grupo ya pertenece al escultismo mundial."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Asociación Scouts de Colombia es miembro de la OMMS y, como tal, representa al movimiento en Colombia (Estatuto, Art. 1). Un grupo no se afilia por separado: pertenece a través de ella."
           },
           {
-            "text": "Un dirigente cree que la Región decide quiénes van en la delegación de Colombia a una conferencia de la OMMS. ¿Quién lo decide, según el Estatuto?",
+            "text": "Se acerca una conferencia mundial de la OMMS y un dirigente cree que a la delegación de Colombia la escoge su Región. ¿Quién designa a los que participan y la lideran, según el Estatuto?",
             "options": [
-              "El Consejo Scout Nacional, que designa a quienes participan en las delegaciones a eventos de gobernanza.",
-              "El Consejo Scout Regional, que escoge entre sus miembros a quienes representan a la Región en el exterior.",
-              "El Jefe de Grupo, que propone a los adultos de su grupo que ya tengan experiencia internacional."
+              "El Comisionado Internacional, que también aprueba la política internacional de la Asociación.",
+              "El Comisionado Internacional, que también dirige y coordina la acción internacional de la Asociación.",
+              "El Consejo Scout Nacional, que también aprueba la política internacional de la Asociación."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Aprueba la política internacional de la Asociación y designa a quienes participan y lideran las delegaciones en los eventos de gobernanza o conferencias internacionales (Estatuto, Art. 55.1)."
           }
         ]
       },
@@ -491,22 +501,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Otro grupo hace la revisión y en la 3 responde «sí»: «las familias firmaron la autorización de imagen al afiliarse, así que podemos publicar las fotos con nombres completos». ¿Esa respuesta es correcta?",
+            "text": "Otro grupo hace la revisión y responde «sí» a la 3: «lo que publicamos lo organiza el Consejo, y las familias firmaron la autorización». Publicaron fotos de los lobatos con sus nombres completos. ¿Qué le responden con la lección?",
             "options": [
-              "Es incorrecta: la autorización no quita la pregunta de oro, y un nombre completo puede exponer al menor.",
-              "Es correcta: con la autorización firmada al afiliarse, el grupo ya queda libre de publicar fotos y nombres.",
-              "Es incorrecta: la autorización de imagen cubre las fotos tomadas en la sede, no las de un campamento."
+              "Que es un «no»: aunque lo organice el Consejo, quien publica debe saber que no se muestran las fotos de los lobatos en campamento.",
+              "Que es un «sí»: como lo organiza el Consejo y hay autorización, quien publica puede mostrar los nombres completos de los lobatos.",
+              "Que es un «no»: aunque lo organice el Consejo, quien publica debe saber que no se muestran los nombres completos de los lobatos."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "al grupo del campamento le fallaron al menos cuatro: la 2 (la queja contra la Región terminó en la página), la 3 (los nombres completos de los lobatos)"
           },
           {
-            "text": "Un consejero hizo la revisión y le salió «no sé» en la 5: nadie sabe quién le hace seguimiento al acuerdo con el colegio. ¿Qué compromiso responde a ese «no sé»?",
+            "text": "Un consejero hizo la revisión y le salió «no sé» en la 5: nadie sabe quién responde por el acuerdo con el colegio. Va a convertirlo en compromiso. ¿Qué tiene que decir ese compromiso, según la lección?",
             "options": [
-              "Proponer al Consejo de marzo que un consejero responda por el acuerdo con el colegio, y revisarlo en junio.",
-              "Proponer al Consejo que alguien responda por las alianzas del grupo más adelante, cuando haya tiempo para ello.",
-              "Proponer al Consejo de marzo que el grupo firme un acuerdo nuevo con el colegio, y revisarlo en junio."
+              "Qué va a proponer, a qué órgano o cargo se lo va a proponer, y para cuándo.",
+              "Qué va a proponer, quién del grupo se va a encargar de hacerlo, y para cuándo.",
+              "Qué va a proponer, quién del grupo se va a encargar de hacerlo, y con qué recursos."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "conviértelo en un compromiso: qué vas a proponer, a qué órgano o cargo y para cuándo."
           }
         ]
       },

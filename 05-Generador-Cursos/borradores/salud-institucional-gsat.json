@@ -3,7 +3,7 @@
   "title": "Salud institucional: el GSAT y la mejora continua",
   "subtitle": "Curso 18 de la Línea Desarrollo Institucional · Nivel 4 — Transversales",
   "description": "Una evaluación que no cambia nada no es una evaluación: es una lista. En este curso vas a conocer el GSAT, el estándar de calidad de la Organización Mundial con el que se evalúa la Asociación; sus diez dimensiones; cómo lo usa la Asociación; qué puede tomar de él un grupo o una Región; y cómo se pasa de una evaluación a un plan de acción.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-11-23",
   "icon": "🩺",
   "duration": "~34 min",
   "level": 4,
@@ -112,22 +112,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "En la auditoría, el equipo nacional asegura que sí tiene una política de denuncias, pero ese día no logra mostrarla y promete enviarla la semana siguiente. ¿Con qué se califica ese criterio?",
+            "text": "En la auditoría del GSAT, el equipo nacional no logra mostrar ese día su política de denuncias y promete enviarla la semana siguiente. Según la lección, ¿cómo se califica ese criterio?",
             "options": [
-              "Con lo que se demostró en la auditoría: la política que llegue la semana siguiente no cambia esa calificación.",
-              "Con la política que llegue después, si el equipo la envía antes de que el auditor cierre y firme su informe final.",
-              "Con la palabra del equipo, porque el estándar es una referencia de buena práctica y no una inspección."
+              "En la escala de 1 a 5, con lo que se demostró ese día: lo que llegue la semana siguiente no cuenta.",
+              "En la escala de 0 a 3, con lo que se demostró ese día: lo que llegue la semana siguiente no cuenta.",
+              "En la escala de 1 a 5, con lo que llegue la semana siguiente: el auditor lo suma antes de cerrar."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Cada uno se califica de 0 a 3 en una auditoría, y cuenta lo que se demuestra en ella: lo que se entrega después no se tiene en cuenta (§1.5)."
           },
           {
-            "text": "En la auditoría, la Asociación no logra demostrar uno de los 20 criterios esenciales. ¿Qué pasa con ese criterio?",
+            "text": "En la auditoría, el auditor registra un criterio incumplido de la Asociación como «no conformidad mayor». Según la lección, ¿por qué recibe ese nombre y qué pasa con él?",
             "options": [
-              "Queda como no conformidad mayor y pasa a ser prioridad en la evaluación de seguimiento.",
-              "Queda como no conformidad mayor, pero un puntaje total alto la compensa en el resultado.",
-              "Queda como no conformidad mayor, y se cierra enviando después los documentos que faltaron."
+              "Porque es uno de los 10 criterios esenciales, uno por dimensión, y pasa a ser prioridad en el seguimiento.",
+              "Porque es de una de las cinco dimensiones clave, y pasa a ser prioridad en la evaluación de seguimiento.",
+              "Porque es uno de los 20 criterios esenciales, y pasa a ser prioridad en la evaluación de seguimiento."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Son el mínimo de una organización que funciona bien. Si no se cumplen, son «no conformidades mayores» y pasan a ser prioridad en la evaluación de seguimiento (§1.3)."
           }
         ]
       },
@@ -224,22 +226,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "La Asociación revisa si su código de ética cubre la política de obsequios y la conducta de dirigentes y voluntarios frente a la discriminación y el acoso. ¿En qué dimensión del GSAT cae?",
+            "text": "La Asociación revisa cómo se comunica hacia afuera: su imagen pública y su relación con medios y aliados. Según la lección, ¿en qué dimensión del GSAT cae, y es de las cinco clave?",
             "options": [
-              "En la gestión de la integridad, la dimensión 4.",
-              "En el marco de gobernanza, que es la dimensión 2.",
-              "En la estabilidad financiera, la dimensión 7."
+              "En Comunicación, apoyo e imagen pública, la dimensión 5, que no es una de las cinco clave.",
+              "En Comunicación, apoyo e imagen pública, la dimensión 5, que sí es una de las cinco clave.",
+              "En Comunicación, apoyo e imagen pública, la dimensión 4, que sí es una de las cinco clave."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "las dimensiones 6 y 8 «constituyen la actividad principal del Movimiento Scout», y la 2, la 3 y la 7 «son áreas de gestión fundamentales de cualquier organización»"
           },
           {
-            "text": "La Asociación solo puede reforzar dos dimensiones este año, y quiere que una sea del corazón del Movimiento y la otra de la gestión fundamental. ¿Qué par cumple?",
+            "text": "La Asociación solo puede reforzar dos dimensiones este año: una del corazón del Movimiento y otra de las de gestión fundamental. Según la lección, ¿qué par cumple?",
             "options": [
-              "Programa de Jóvenes y Estabilidad financiera.",
-              "Adultos en el Movimiento y Crecimiento de la membresía.",
-              "Gestión de la integridad y Marco estratégico."
+              "Para el corazón, la 9, Crecimiento; para la gestión, la 3, Marco estratégico.",
+              "Para el corazón, la 6, Adultos en el Movimiento; para la gestión, la 3, Marco estratégico.",
+              "Para el corazón, la 9, Crecimiento; para la gestión, la 10, Mejora continua."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "dos dimensiones son el corazón del Movimiento —los jóvenes y los adultos— y tres son la gestión que lo sostiene: quién decide, hacia dónde va y con qué recursos."
           }
         ]
       },
@@ -306,22 +310,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Un Consejo Regional nota que sus grupos no saben por dónde empezar a revisarse, y quiere ayuda del nivel nacional. ¿Qué camino tiene?",
+            "text": "En una reunión regional preguntan quién lleva en la Asociación el sistema de calidad que sigue el GSAT, y con quién se coordina. Según la lección, ¿qué les respondes?",
             "options": [
-              "Pedírsela a la Comisión Nacional de Calidad: el Reglamento le encarga acompañar a regiones y grupos en su autoevaluación.",
-              "Pedirle a la Dirección de Control Interno que les haga a los grupos de la Región la auditoría del GSAT.",
-              "Esperar a que la herramienta para grupos esté en SiScout: mientras tanto, nadie en el nivel nacional tiene ese encargo."
+              "La Dirección de Control Interno lo lidera, en coordinación con la Comisión Nacional de Calidad.",
+              "La Dirección de Control Interno lo lidera, en coordinación con la Comisión Nacional de Vigilancia y Control.",
+              "La Comisión Nacional de Calidad lo lidera, en coordinación con la Dirección de Control Interno."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "En la Asociación, el GSAT alimenta el Plan Estratégico, lo lleva una Comisión Nacional de Calidad y se conecta con el control interno; para los grupos, todavía es una meta."
           },
           {
-            "text": "En la auditoría interna de 2024, la Asociación saca 82 %, pero queda una no conformidad mayor. Frente a la meta del Plan Estratégico 2023–2026, ¿cómo le fue?",
+            "text": "En la auditoría interna de 2024, la Asociación saca 82 %, pero le queda una no conformidad mayor. Frente a la meta del Plan Estratégico 2023–2026, ¿cómo le fue?",
             "options": [
-              "No cumplió la meta: pedía al menos 70 % y, además, ninguna no conformidad mayor.",
-              "Cumplió la meta: pedía al menos 70 %, y la no conformidad pasa luego al seguimiento.",
-              "Aún no se sabe: la meta se cumple cuando el plan de acción llegue al 80 %."
+              "La meta pedía al menos 70 % y ninguna no conformidad mayor: no la cumplió.",
+              "La meta pedía al menos 70 %, y la no conformidad pasa al plan de acción: sí la cumplió.",
+              "La meta pedía al menos 80 %, y la no conformidad pasa al plan de acción: sí la cumplió."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Lograr en 2024 al menos 70 % en la auditoría interna del GSAT, sin no conformidades mayores"
           }
         ]
       },
@@ -382,22 +388,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Un Consejo de Grupo va a usar la dimensión de mejora continua del GSAT para revisar su año. ¿Cuál de estos usos convertiría su revisión en un falso «GSAT del grupo»?",
+            "text": "Un Consejo de Grupo va a usar la dimensión de mejora continua del GSAT como espejo para revisar su año, sin compararse con otros grupos. Según la lección, ¿cómo la usa?",
             "options": [
-              "Ponerle un puntaje al grupo y compararlo en la reunión regional con el de los demás grupos.",
-              "Conversar solo esa dimensión este año y dejar las otras nueve dimensiones para el año siguiente.",
-              "Pedirle a la Comisión Nacional de Calidad que acompañe la conversación del Consejo."
+              "Toma las preguntas de esa dimensión, las califica de 1 a 5 en el Consejo y anota lo que le falta.",
+              "Toma las preguntas de esa dimensión, las conversa en el Consejo sin calificarlas y anota lo que le falta.",
+              "Toma las preguntas de esa dimensión, les pone una nota en el Consejo y anota lo que le falta."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Te sugerimos tomar las preguntas de una dimensión —por ejemplo, la de mejora continua— y conversarlas en el Consejo sin calificar ni comparar."
           },
           {
-            "text": "Un grupo quiere revisar cómo protege a sus niños y jóvenes. ¿Qué autoevaluación hecha para grupos tiene hoy?",
+            "text": "Un grupo quiere revisar cómo cuida a sus niños y jóvenes, y pregunta qué autoevaluación tiene para eso. Según la lección, ¿qué le respondes?",
             "options": [
-              "La autoevaluación de A Salvo del Peligro, el semáforo, que enseña el Curso 6 de Políticas Transversales.",
-              "Ninguna hecha para grupos: mientras no la haya en SiScout, usa como espejo la dimensión de integridad.",
-              "La que aplica la Comisión Nacional de Calidad cuando una Región le pide acompañamiento para sus grupos."
+              "La autoevaluación de A Salvo del Peligro, el semáforo, que enseña la línea de Desarrollo Institucional.",
+              "La autoevaluación de A Salvo del Peligro, la lista de chequeo, que enseña la línea de Desarrollo Institucional.",
+              "La autoevaluación de A Salvo del Peligro, el semáforo, que enseña la línea de Políticas Transversales."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Para revisar cómo cuida a niños y jóvenes, el grupo tiene la autoevaluación de A Salvo del Peligro, el semáforo, que enseña el Curso 6 de Políticas Transversales."
           }
         ]
       },
@@ -460,22 +468,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Al planear el año, una comisión regional decide evaluar todas sus actividades «por si acaso», y en diciembre no ha evaluado ninguna a fondo. ¿Qué pide la mejora continua del GSAT?",
+            "text": "El año pasado, una comisión regional quiso evaluar todas sus actividades y en diciembre no había evaluado ninguna a fondo. Según la mejora continua del GSAT que trae la lección, ¿cómo escoge este año qué evaluar?",
             "options": [
-              "Evaluar a fondo las actividades y proyectos escogidos desde la planeación, y dejar escrito lo que se aprenda de ellos.",
-              "Evaluar todas las actividades del año, aunque sea con una pregunta corta para cada una, y archivar las respuestas.",
-              "Evaluar al cierre del año solo la gestión del Consejo, en vez de las actividades: esa evaluación ya las recoge todas."
+              "Escoge desde la planeación del año qué actividades y proyectos evaluar, y deja escrito lo que aprenda.",
+              "Escoge al cierre de cada trimestre qué actividades y proyectos evaluar, y deja escrito lo que aprenda.",
+              "Escoge al terminar cada actividad si vale la pena evaluarla, y deja escrito lo que aprenda de ella."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "el Consejo evalúa cada año su propio funcionamiento, y se evalúan las actividades y proyectos que se escogieron desde la planeación."
           },
           {
-            "text": "Una Región evaluó en 2025, dejó escrito el resultado, hizo un plan con responsables y lo cumplió. En 2026 volvió a evaluar desde cero, sin mirar lo que había aprendido. ¿Cuál de los cuatro pasos de esta lección se saltó?",
+            "text": "Una Región evalúa cada campamento con un instrumento, archiva lo aprendido, lo vuelve un plan con responsables y lo usa al preparar el siguiente. Nunca ha medido la satisfacción de voluntarios y jóvenes. Según la lección, ¿en cuál de los cuatro pasos está lo que le falta?",
             "options": [
-              "Volver a usarlo: lo aprendido en 2025 tenía que ser el punto de partida de 2026.",
-              "Registrar: dejar escrito el resultado no basta si no se archiva también el plan.",
-              "Actuar: un plan con responsables no basta si no lo aprueba el Consejo Scout Nacional."
+              "En el primero, evaluar: medir la satisfacción de voluntarios y jóvenes es parte de evaluar con un instrumento.",
+              "En el tercero, actuar: medir la satisfacción de voluntarios y jóvenes es parte de actuar sobre lo evaluado.",
+              "En el cuarto, volver a usarlo: medir la satisfacción de voluntarios y jóvenes es parte de volver a usarlo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Las lecciones de una actividad se usan al preparar la siguiente, y la satisfacción de voluntarios y jóvenes se mide cada cierto tiempo."
           }
         ]
       },
@@ -531,22 +541,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Un grupo convierte cada evaluación en un plan con responsables y fechas, y lo revisa en la siguiente. Pero en cuatro años nunca ha preguntado a jóvenes ni adultos qué tan satisfechos están. ¿Cuál de las seis responde «no»?",
+            "text": "Un grupo hizo su última encuesta de satisfacción a adultos y jóvenes hace dos años, y este año no ha hecho ninguna. Según la lección, ¿cómo responde la pregunta 4 de la revisión?",
             "options": [
-              "La 4: no se ha medido en los últimos tres años qué tan satisfechos están adultos y jóvenes.",
-              "La 5: un plan con responsables no alcanza si no incluye lo que piensan los jóvenes del grupo.",
-              "La 3: si no se pregunta a nadie, lo que se aprende de cada actividad no queda por escrito."
+              "La pregunta 4 pide haberlo hecho en el último año, así que hoy el grupo la responde con un «no».",
+              "La pregunta 4 pide haberlo hecho en los últimos tres años, así que hoy el grupo la responde con un «sí».",
+              "La pregunta 4 pide haberlo hecho cada semestre, así que hoy el grupo la responde con un «no»."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "¿Se ha preguntado a los adultos y a los jóvenes qué tan satisfechos están, en los últimos tres años?"
           },
           {
-            "text": "Una consejera responde «no sé» a «¿queda escrito lo que se aprende de cada actividad?». ¿Qué compromiso responde a esa pregunta?",
+            "text": "Una consejera escoge el «no sé» que dio a la pregunta 3 para convertirlo en compromiso. Según la lección, ¿qué debe decir su compromiso y dónde lo escribe?",
             "options": [
-              "Proponer en el próximo Consejo averiguar dónde queda lo que dejaron las actividades y, si no hay nada, una hoja breve.",
-              "Proponer en el próximo Consejo una encuesta corta a jóvenes y adultos sobre qué tan satisfechos están con el grupo.",
-              "Proponer en el próximo Consejo que cada evaluación termine en un plan con responsables, fechas y una revisión final."
+              "Qué va a proponer, a qué órgano o cargo y para cuándo; lo escribe en el recuadro «Compromiso Personal».",
+              "Qué va a proponer, a qué órgano o cargo y para cuándo; lo escribe en la reflexión final de la lección.",
+              "Qué va a hacer, con quién lo hará y cuál será la señal; lo escribe en la reflexión final de la lección."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "El compromiso completo —qué vas a proponer, a qué órgano o cargo y para cuándo— escríbelo en el recuadro «Compromiso Personal» del certificado"
           }
         ]
       },

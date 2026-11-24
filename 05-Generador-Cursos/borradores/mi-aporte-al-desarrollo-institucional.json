@@ -3,7 +3,7 @@
   "title": "Mi Aporte al Desarrollo Institucional",
   "subtitle": "Curso 6 de la Línea Desarrollo Institucional · Cierre del Nivel 1 — Fundamentación",
   "description": "Curso de cierre del Nivel 1. Convierte todo lo aprendido en un plan personal de aporte al DI, listo para firmar y compartir con el consejo. Lee automáticamente tu catálogo de buenas prácticas del Curso 5 y tu brújula personal del Curso 2, te propone metas-tipo por cada uno de los 8 ámbitos con recursos y plazos, y termina con un PDF firmable.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-11-23",
   "icon": "🗺️",
   "duration": "30 minutos",
   "level": 1,
@@ -115,22 +115,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Un dirigente mira su catálogo del Curso 5 y ve que “Recursos Económicos” quedó en 🔴 NO. Le dice a otro dirigente: “Ese ámbito no aplica para nosotros, mejor lo dejamos de lado.” ¿Qué le responderías según esta lección?",
+            "text": "Un dirigente mira su catálogo del Curso 5: «Recursos Económicos» quedó en NO y «Administración» en SÍ con 3 atributos. Propone sacar del plan Recursos Económicos y solo documentar Administración. Según la lección, ¿qué le responderías?",
             "options": [
-              "“Tiene razón — si el catálogo dice NO, ese ámbito no le aplica a un grupo del tamaño del nuestro y conviene sacarlo del plan de trabajo.”",
-              "“Al contrario — un ámbito en NO es justo una brecha a construir; es candidato para una meta ‘crear primera práctica’, no para descartarlo.”",
-              "“Solo aplica si lo pide el Contador Regional; mientras tanto se puede ignorar.”"
+              "Que Recursos Económicos es una brecha a construir, no un ámbito que no aplica, y que Administración, con 3 atributos, ya es una fortaleza para documentar y compartir.",
+              "Que Recursos Económicos es una brecha a construir, no un ámbito que no aplica, y que Administración, con 3 atributos, es una oportunidad de madurez para fortalecer atributos.",
+              "Que Recursos Económicos es una brecha a construir, no un ámbito que no aplica, y que Administración, con 3 atributos, se conversa con el consejo antes de ponerle una meta."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Ámbitos en PARCIAL o en SÍ con 1-3 atributos: son las oportunidades de madurez. Hay materia prima. El curso te propondrá metas tipo “fortalecer atributos” para subir el número cumplido."
           },
           {
-            "text": "Si la mayoría de tus 8 ámbitos están en NO o PARCIAL (situación típica), este curso recomienda…",
+            "text": "En el catálogo de un grupo, 6 de los 8 ámbitos quedaron en NO o PARCIAL, y la consejera que lo revisó propone trabajarlos todos este año «para no demorarse». Según la lección, ¿qué recomienda el curso?",
             "options": [
-              "Intentar mejorar los 8 ámbitos al mismo tiempo, para no demorarse tantos años.",
-              "Elegir máximo 5 ámbitos prioritarios para los próximos 12 meses.",
-              "Dejarlo así, porque el grupo está más o menos en el promedio de la región."
+              "Elegir como máximo 5 de esos ámbitos para los próximos 12 meses, porque la mejora sostenida supera a la mejora dispersa.",
+              "Elegir como máximo 3 de esos ámbitos para los próximos 12 meses, porque la mejora sostenida supera a la mejora dispersa.",
+              "Elegir como máximo 3 de esos ámbitos para los próximos 6 meses, porque la mejora sostenida supera a la mejora dispersa."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Elige máximo 5 para los próximos 12 meses. La mejora sostenida supera a la mejora dispersa."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -409,22 +411,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Tu grupo tiene el ámbito “Comunicaciones” en estado SÍ, con los 5 atributos cumplidos. ¿Qué tipología de meta te propondría este curso para ese ámbito?",
+            "text": "En el catálogo de tu grupo, «Comunicaciones» quedó en SÍ con 4 de los 5 atributos cumplidos. ¿Qué tipología de meta te propone este curso para ese ámbito?",
             "options": [
-              "“Crear primera práctica — toda meta debe partir de cero.”",
-              "“Documentar y compartir — la práctica ya funciona; el paso siguiente es escribirla y hacerla replicable.”",
-              "“Ninguna — si el ámbito ya está en SÍ con sus cinco atributos, no hace falta ponerle ninguna meta.”"
+              "La de fortalecer atributos: completar el que le falta, por ejemplo escribir el procedimiento que solo vive en la cabeza de alguien.",
+              "La de documentar y compartir: escribir la práctica y hacerla replicable, para que sobreviva al equipo actual y sirva a otros grupos.",
+              "La de fortalecer atributos: completar el que le falta y, ya con los cinco, escribir la práctica para compartirla con otros grupos."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Cuando el ámbito está en SÍ con 4-5 atributos cumplidos. La práctica ya funciona — el siguiente paso es escribirla y hacerla replicable, para que sobreviva al equipo actual y sirva a otros grupos."
           },
           {
-            "text": "Si en tu catálogo del Curso 5 marcaste el ámbito <strong>Gestión del Riesgo</strong> en estado <strong>NO</strong>, ¿qué meta-tipo sería más sensata para empezar (3 meses)?",
+            "text": "Tu grupo marcó «Gestión del Riesgo» en NO, y vas a adoptar la meta-tipo de crear primera práctica, a 3 meses. ¿Qué práctica te propone el curso para empezar?",
             "options": [
-              "GR-doc — escribir el mapa de riesgos y los protocolos del grupo, completos, para poder compartirlos.",
-              "GR-crear — establecer un protocolo básico y obligatorio en cada salida del grupo.",
-              "Ninguna meta de Gestión del Riesgo — primero habría que resolver los otros ámbitos."
+              "Un protocolo mínimo en todas las salidas: lista de participantes, autorización firmada, hoja de salud y contactos de emergencia.",
+              "Un protocolo mínimo en todas las salidas: lista de participantes, autorización firmada, botiquín revisado y contactos de emergencia.",
+              "Un protocolo mínimo en las salidas con pernocta: lista de participantes, autorización firmada, botiquín revisado y contactos de emergencia."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Implementar protocolo mínimo en TODAS las salidas: lista de participantes, autorización firmada, hoja de salud, contactos de emergencia. Sin atajos."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -490,22 +494,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Un jefe de grupo intenta marcar 10 metas porque considera que todas son importantes. La presidenta del consejo le sugiere quedarse con menos. ¿Qué argumento sostiene este curso para limitar el plan?",
+            "text": "Un jefe de grupo marca 10 metas en el plan-builder porque todas le parecen importantes, y la presidenta del consejo le sugiere quedarse con menos. Según la lección, ¿qué le propone el curso?",
             "options": [
-              "Que 10 metas equivalen a 5 metas, y que lo único que cambia es la velocidad de ejecución.",
-              "Que la diferencia entre 5 y 10 no es “el doble de logros” sino “la mitad del foco”.",
-              "Que el plan-builder, técnicamente, no acepta más de 5 metas por plan."
+              "Quedarse con 8 como máximo, una por ámbito, y dejar las demás metas-tipo para el año entrante: más metas no es más logro, sino menos foco.",
+              "Quedarse con 8 como máximo, una por ámbito, y pasar las demás metas-tipo al consejo de grupo: más metas no es más logro, sino menos foco.",
+              "Quedarse con 5 como máximo, bien escogidas, y dejar las demás metas-tipo para el año entrante: más metas no es más logro, sino menos foco."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Quédate con 5 máximo. Las otras 19 metas estarán esperándote el año entrante."
           },
           {
-            "text": "Por cada meta adoptada, el plan-builder pide definir cinco cosas: adopción/ajuste, plazo (3/6/12 meses), primer paso esta semana, persona con quien hablar primero, y…",
+            "text": "En el plan-builder, una dirigente tiene «Gobernanza» en NO y «Administración» en PARCIAL, y quiere darles a las dos el mismo plazo de 12 meses. Según la referencia general de plazos de la lección, ¿qué le sugiere el plan?",
             "options": [
-              "El nombre del asesor personal que debe aprobar la meta.",
-              "Señal de cumplimiento — qué será evidencia de que se cumplió.",
-              "La fecha exacta de la próxima Asamblea de Grupo."
+              "Gobernanza, para crear, a 6 meses, y Administración, para fortalecer, a 3 meses: cada tipología tiene su plazo de referencia.",
+              "Gobernanza, para crear, a 3 meses, y Administración, para fortalecer, a 6 meses: cada tipología tiene su plazo de referencia.",
+              "Gobernanza, para crear, a 6 meses, y Administración, para fortalecer, a 12 meses: cada tipología tiene su plazo de referencia."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Plazo sugerido como referencia general, con algunas excepciones según el ámbito: para Crear, metas de 3 meses; para Fortalecer, metas de 6 meses"
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -559,22 +565,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Tu brújula personal del Curso 2 sirve principalmente para…",
+            "text": "Una dirigente duda entre dos metas de ámbitos que en su catálogo están ambos en PARCIAL, y además entre una de ellas y la campaña de inscripciones que su grupo quiere hacer. Según la lección, ¿qué criterio decide?",
             "options": [
-              "Memorizar el principio institucional que más te guste de los siete que existen.",
-              "Tener un criterio claro para decidir cuando haya un dilema entre metas.",
-              "Demostrar en el examen final que te conoces los 7 principios."
+              "Su brújula personal, el principio del DI que eligió en el Curso 2: ese criterio decide entre las dos metas y frente a la campaña.",
+              "Su catálogo de buenas prácticas, el ámbito con menos atributos del Curso 5: ese criterio decide entre las dos metas y frente a la campaña.",
+              "Su conversación con el consejo, el acuerdo que logren en la próxima reunión: ese criterio decide entre las dos metas y frente a la campaña."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "cuando tengas un dilema entre dos metas, o entre una meta y otra prioridad del grupo, ese principio decide."
           },
           {
-            "text": "Si en el Curso 5 marcaste el ámbito de <strong>Gobernanza</strong> en estado PARCIAL, este curso te sugiere empezar en el Nivel 2 con…",
+            "text": "En tu catálogo del Curso 5, «Recursos Económicos» quedó en NO, «Gobernanza» en PARCIAL y «Comunicaciones» en SÍ con sus 5 atributos. ¿Qué cursos te sugiere este curso para empezar?",
             "options": [
-              "Curso 13 — Crecimiento y Sistema de Información.",
-              "Curso 7 — Gobernanza Práctica.",
-              "Curso 14 — Gestión del Riesgo."
+              "Los del Nivel 3 sobre Recursos Económicos y Comunicaciones, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.",
+              "Los del Nivel 3 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.",
+              "Los del Nivel 2 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "El Nivel 2 de esta línea tiene 8 cursos, uno por ámbito de gestión. Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL)"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -642,22 +650,24 @@
         "title": "Mini-quiz Lección 6 — Cierre del curso y del Nivel 1",
         "questions": [
           {
-            "text": "¿Por qué este curso te pide generar y firmar un PDF, en lugar de solo guardar tus metas en la pantalla?",
+            "text": "Una dirigente descarga su plan en PDF y, como su Presidente del Consejo está de acuerdo, le pide que lo firme. Un compañero dice que con esa firma el plan queda aprobado. Según la lección, ¿en calidad de qué firma él?",
             "options": [
-              "“Porque es un requisito técnico para que el sistema pueda calcular tu certificado final.”",
-              "“Porque volverlo un documento firmable lo convierte en un compromiso público.”",
-              "“Porque el PDF reemplaza la necesidad de hablar con tu consejo de grupo sobre el plan.”"
+              "Firma como aprobador: a ella no le genera obligación contractual, pero sí un compromiso público dentro del equipo.",
+              "Firma como testigo: a ella no le genera obligación contractual, pero sí un compromiso público dentro del equipo.",
+              "Firma como aprobador: a ella le genera un compromiso formal ante el consejo, que podrá revisar su avance."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "puedes pedirle que firme el plan como testigo. No te genera obligación contractual, pero sí compromiso público dentro del equipo."
           },
           {
-            "text": "Una buena práctica final que sugiere este curso para fortalecer el cumplimiento del plan es…",
+            "text": "Un dirigente terminó y descargó su plan con 4 metas. Según la lección, ¿qué buena práctica le ayuda a cumplirlo?",
             "options": [
-              "Guardarlo solo para uno mismo, sin que nadie más del grupo llegue a saberlo.",
-              "Llevarlo al consejo de grupo para hacerlo público dentro del equipo.",
-              "Compartirlo solo si el consejo lo pide explícitamente — de lo contrario, esperar."
+              "Llevarlo a una reunión del consejo para que le asignen recursos del grupo, y poner una alerta para revisarlo dentro de 6 meses.",
+              "Llevarlo a una reunión del consejo para que le asignen recursos del grupo, y poner una alerta para revisarlo dentro de 3 meses.",
+              "Llevarlo a una reunión del consejo para que todo el equipo lo conozca, y poner una alerta para revisarlo dentro de 3 meses."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "No para que sea aprobado (es tu plan personal), sino para hacerlo público dentro del equipo. Cuando otros lo conocen, se vuelve más fácil de cumplir"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

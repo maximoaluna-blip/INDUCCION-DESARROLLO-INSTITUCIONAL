@@ -3,7 +3,7 @@
   "title": "Finanzas Sanas: Presupuesto y Tesorería",
   "subtitle": "Curso 10 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "La plata del grupo no es de nadie: por eso todos tienen que poder verla. En este curso vas a recorrer las reglas que cuidan el dinero de un grupo scout: de quién es, quién decide, quién la maneja y quién la vigila; cómo se fijan las cuotas y el presupuesto; cómo puede entrar la plata y cómo no; y cómo se rinden cuentas y qué pasa cuando no se rinden.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "status": "active",
   "icon": "💰",
   "duration": "~32 min",
@@ -113,22 +113,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "Una familia que durante años pagó cuotas y donó carpas se retira del grupo y pide «que le devuelvan su parte». ¿Qué le responde el Consejo?",
+            "text": "Una familia que durante años pagó cuotas y donó carpas se retira del grupo y pide «que le devuelvan su parte». Según la lección, ¿qué le responde el Consejo?",
             "options": [
-              "Que no hay parte que devolver: el patrimonio es indivisible y las cuotas fueron gasto, no aporte.",
-              "Que sí la hay: se le devuelve lo proporcional a las cuotas que pagó durante sus años en el grupo.",
-              "Que no hay parte en dinero, pero sí puede llevarse de vuelta las carpas que el grupo recibió de ella."
+              "Que no hay parte que devolver: la cuota tiene carácter de aporte, y lo aportado queda en el patrimonio del grupo.",
+              "Que no hay parte que devolver: la cuota tiene carácter de gasto, y lo gastado no da derecho sobre el patrimonio.",
+              "Que no hay parte que devolver: la cuota tiene carácter de ahorro común, y lo ahorrado queda en el fondo del grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Y tu cuota no es un ahorro: es un gasto, no un aporte que puedas reclamar. Por eso, al retirarse, ningún afiliado tiene derecho sobre el patrimonio del grupo"
           },
           {
-            "text": "Un bazar deja un buen excedente y un consejero propone repartir una parte entre los dirigentes «que tanto trabajaron». ¿Qué dice la regla?",
+            "text": "Un bazar deja un buen excedente. Un consejero propone repartir una parte entre los dirigentes «que tanto trabajaron», y otros proponen destinos distintos. Según la regla de la lección, ¿qué se hace con ese excedente?",
             "options": [
-              "Que no se puede: lo que sobra sigue siendo del grupo y solo puede volver a sus actividades scouts.",
-              "Que no se puede en plata, pero sí en especie: uniformes o insignias para los dirigentes que trabajaron.",
-              "Que se puede, siempre que la Asamblea lo apruebe y el reparto quede registrado en el acta del día."
+              "Pasarlo a la Región, que lo reparta entre los grupos con menos recursos, para actividades scouts de esos grupos.",
+              "Darlo a la parroquia que prestó el salón del bazar, para que lo use en sus obras con los niños del barrio.",
+              "Sumarlo al patrimonio del grupo, que lo use en sus propias actividades scouts, para los Scouts de ese grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Lo que el grupo obtiene se usa exclusivamente en actividades scouts del propio grupo."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -189,22 +191,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "En un grupo pequeño, el mismo adulto aprueba los gastos, hace los pagos y revisa sus propias cuentas. «Es de confianza», dicen todos. ¿Cuál es el problema?",
+            "text": "En un grupo pequeño, el mismo adulto aprueba los gastos, hace los pagos y revisa él mismo las cuentas de cada mes. El Consejo decide repartir esas tareas mensuales como dice la lección. ¿Qué reparto queda bien?",
             "options": [
-              "Que nadie verifica: decide, paga y se revisa la misma persona, y nadie más puede ver si algo falla.",
-              "Que las tres cosas debería hacerlas el Presidente, que es quien responde ante la Región por el grupo.",
-              "Que no hay problema de fondo: en un grupo pequeño es lo normal, y la confianza hace las veces del control."
+              "El Tesorero hace los pagos, el Contador revisa los soportes, y el Consejo de Grupo aprueba o imprueba las cuentas de cada mes.",
+              "El Tesorero hace los pagos, el Contador revisa los soportes, y el Jefe de Grupo aprueba o imprueba las cuentas de cada mes.",
+              "El Tesorero hace los pagos, el Contador revisa los soportes, y la Asamblea de Grupo aprueba o imprueba las cuentas de cada mes."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "responsabilidad del Consejo, que vela por su correcta utilización según el presupuesto aprobado por la Asamblea (Reglamento de Grupos, 10.20). Y aprueba o imprueba, cada mes, las cuentas del grupo"
           },
           {
-            "text": "El Contador revisa los libros y encuentra tres pagos sin soporte. El Tesorero le dice: «Tranquilo, yo sé en qué se gastó». ¿Qué hace el Contador?",
+            "text": "La tesorera recibe las cuotas en su cuenta personal «mientras tanto», y el Consejo quiere corregirlo. Según la regla que da la lección, ¿cómo debe quedar la cuenta del grupo?",
             "options": [
-              "Avisa a tiempo al Consejo: su papel es vigilar, y un pago sin soporte no se da por bueno por confianza.",
-              "Avisa al Consejo, pero al cerrar el año, para no entorpecer mientras tanto el trabajo del Tesorero.",
-              "Los da por buenos: si el Tesorero explica en qué se gastó, la palabra de alguien de confianza basta."
+              "A nombre del grupo, mediante el NIT propio que el grupo tramita ante la DIAN como entidad sin ánimo de lucro.",
+              "A nombre del grupo, mediante la personería jurídica delegada de la Región o de la Nación, según corresponda.",
+              "A nombre del grupo, mediante la personería jurídica de la entidad patrocinadora que lo acoge en su sede."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "en lo posible, las cuentas bancarias del grupo van a nombre del grupo, mediante la personería jurídica delegada de la Región o de la Nación"
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -282,22 +286,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "A mitad de año se daña el techo de la sede y el Consejo decide cobrar a cada familia una cuota adicional para arreglarlo. ¿Qué dice el Reglamento?",
+            "text": "A mitad de año se daña el techo de la sede y no hay con qué arreglarlo. Se propone cobrar a cada familia una cuota adicional solo para eso. Según la lección, ¿quién la decide y qué debe cuidar su valor?",
             "options": [
-              "Que eso no le toca al Consejo: es una cuota extraordinaria, y esa la decreta solo la Asamblea.",
-              "Que eso no le toca al Consejo: una cuota adicional la autoriza la Región, a pedido del Consejo.",
-              "Que puede cobrarla, porque las cuotas del grupo las fija el Consejo por resolución para el año."
+              "La decide el Consejo de Grupo por resolución, y su valor debe tener en cuenta las condiciones económicas de las familias.",
+              "La decide el Consejo de Grupo por resolución, y su valor debe ser el mismo para todas las familias, sin distinguir casos.",
+              "La decide la Asamblea de Grupo en su reunión, y su valor debe tener en cuenta las condiciones económicas de las familias."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "el Consejo fija la cuota del año, lo extraordinario lo decide la Asamblea, el Consejo sigue cada mes la ejecución"
           },
           {
-            "text": "Es agosto. El Tesorero le informa al Consejo: «Tenemos $2.000.000 en la cuenta, vamos bien». Nadie pregunta nada más. ¿Qué le falta a ese informe?",
+            "text": "Es agosto. El Tesorero le informa al Consejo: «Tenemos $2.000.000 en la cuenta, vamos bien», y nadie pregunta más. Según la lección, ¿qué le falta a ese informe para que el Consejo sepa cómo va el año?",
             "options": [
-              "Le falta lo que importa: cuánto se lleva gastado frente a lo presupuestado, no solo cuánto hay en la cuenta.",
-              "No le falta nada de fondo: si el saldo es positivo en agosto, la ejecución del presupuesto va bien.",
-              "Le falta la firma del Fiscal del grupo, que refrenda las cuentas antes de que el Consejo las apruebe."
+              "Comparar lo gastado hasta hoy con lo que se presupuestó para el año, y mostrarlo así cada mes al Consejo.",
+              "Comparar lo gastado hasta hoy con lo que se gastó a esta altura del año pasado, y mostrarlo así cada mes al Consejo.",
+              "Comparar lo gastado hasta hoy con lo que se ha recaudado en cuotas este año, y mostrarlo así cada mes al Consejo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "el Tesorero no solo informa cuánto hay en la cuenta, sino cómo va el gasto frente a lo presupuestado"
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -364,22 +370,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Los Rovers quieren salir con alcancías a un semáforo para pagar su viaje. Dicen que es «rápido y a nadie le hace daño». ¿Qué les responde el Consejo?",
+            "text": "Los Rovers quieren salir con alcancías a un semáforo para pagar su viaje, y le piden al Consejo que lo apruebe con anticipación. Según la lección, ¿qué les responde el Consejo?",
             "options": [
-              "Que no, ni ahí ni en otro sitio: pedir limosna no es trabajo, y el grupo se financia trabajando.",
-              "Que no en un semáforo, que es peligroso; pero sí en la puerta de la iglesia, con permiso del párroco.",
-              "Que sí, siempre que el Consejo lo apruebe antes y la plata llegue completa al Tesorero del grupo scout."
+              "Que eso se puede con su aprobación previa: en la calle se pide plata solo si la causa es scout y queda registrada.",
+              "Que eso no se puede ni con su aprobación previa: en la calle no se pide plata, sea cual sea la causa que lo motive.",
+              "Que eso se puede con su aprobación previa: en la calle se pide plata solo si a cada aporte se le entrega recibo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Ni el grupo ni ninguno de sus miembros pide plata en la calle —limosnas, alcancías, retenes—, sea cual sea la causa"
           },
           {
-            "text": "Una ferretería del barrio, conocida y sin líos, ofrece donar la madera para arreglar la sede. Un consejero se opone: «un scout se financia trabajando, no recibiendo regalos». ¿Qué decide el Consejo?",
+            "text": "Un dirigente habló con una ferretería del barrio, conocida y sin líos, y consiguió que done la madera para arreglar la sede. Se lo cuenta al Consejo cuando la entrega ya está acordada. ¿Qué dice la lección?",
             "options": [
-              "Aceptarla: una donación legítima que no compromete al grupo se puede recibir; lo prohibido es pedir en la calle.",
-              "Rechazarla: si un scout se financia con su trabajo, el grupo no puede recibir regalos de ningún donante.",
-              "Aceptarla, pero a nombre del consejero que la consiguió, para que sea él quien responda por esa madera."
+              "Aceptarla, porque no compromete la independencia de la Asociación; y el dirigente debió pedir antes el visto bueno del Consejo.",
+              "Aceptarla, porque no compromete la independencia de la Asociación; y el dirigente no necesitaba visto bueno, por ser en especie.",
+              "Aceptarla, porque viene de un negocio conocido del barrio; y el dirigente no necesitaba visto bueno, por ser en especie."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Ningún miembro puede hacer gestiones para obtener fondos, servicios o donaciones sin la aprobación previa del Consejo (10.16)."
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -443,22 +451,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "El Jefe de Tropa dirigió una excursión, cobró a las familias y pagó el bus. Dos meses después no ha entregado cuentas: «Todo salió bien, ¿para qué?». ¿Qué le recuerdas?",
+            "text": "El Jefe de Tropa dirigió una excursión: cobró a las familias, pagó el bus y le sobraron $40.000. Seis semanas después no ha presentado cuentas: «Todo salió bien, ¿para qué?». Según la lección, ¿qué debía hacer?",
             "options": [
-              "Que no: que saliera bien no lo exime; tenía 30 días para mostrarle al Consejo cobros, pagos y recibos.",
-              "Que no: debía rendirlas, pero ante las familias que pagaron, que son las dueñas de esa plata del viaje.",
-              "Que tiene razón: si la actividad salió bien y nadie se quejó, no hace falta presentar cuentas."
+              "Rendirlas con soportes dentro de los 15 días siguientes a la excursión, y entregarle al Tesorero lo que sobró.",
+              "Rendirlas con soportes dentro de los 15 días siguientes a la excursión, y guardar lo que sobró para la próxima salida.",
+              "Rendirlas con soportes dentro de los 30 días siguientes a la excursión, y entregarle al Tesorero lo que sobró."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Las cuentas deberán rendirse dentro de los treinta (30) días comunes siguientes a la realización de la actividad."
           },
           {
-            "text": "La Región congela las cuentas de un grupo que lleva dos años sin presentar presupuesto ni balance. El Consejo protesta: «Nadie se robó nada: esto es un castigo injusto». ¿Qué le explicas?",
+            "text": "En la Asamblea, el Contador advierte que el grupo lleva dos años sin presentar presupuesto ni balance, aunque las cuentas cuadran y no falta un peso. Un consejero pregunta qué puede pasar. Según la lección, ¿qué le respondes?",
             "options": [
-              "Que no es un castigo por robo: es la medida para un grupo que no lleva sus cuentas, hasta que las ordene.",
-              "Que no es un castigo: la Región congela las cuentas de todo grupo que cambia de Consejo, hasta revisarlas.",
-              "Que tiene razón: sin una denuncia de robo, la Región no puede tocar las cuentas de ningún grupo scout."
+              "Que el Consejo Regional lo llame a rendir cuentas, y congele cuentas y fondos solo si se comprueba que falta plata.",
+              "Que el Consejo Regional intervenga de inmediato y congele cuentas y fondos, aunque no falte plata, hasta que se ordenen.",
+              "Que el Consejo Regional lo amoneste por escrito, y congele cuentas y fondos solo si al año siguiente sigue igual."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el Consejo Regional o Nacional interviene de inmediato: congela las cuentas y fondos y suspende las actividades financieras hasta que se pongan en orden (10.24)."
           }
         ],
         "nextLabel": "Continuar a Lección 7 →"
@@ -511,22 +521,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Otro grupo: la plata está en una cuenta a nombre del grupo, pero solo el Tesorero lleva las cuentas, en un cuaderno que guarda en su casa. Se muda de ciudad sin avisar. ¿Qué le faltó a ese grupo?",
+            "text": "Otro grupo tiene la plata en una cuenta a nombre del grupo, pero solo el Tesorero lleva las cuentas, en un cuaderno que guarda en su casa, y nadie más las ve. Se muda sin avisar. ¿Qué pregunta del chequeo, tal como la formula la lección, lo habría destapado?",
             "options": [
-              "Le faltó que otros pudieran ver la plata: el Consejo revisando las cuentas cada mes y el Contador, los soportes.",
-              "No le faltó nada de fondo: la plata estaba en una cuenta a nombre del grupo, y con eso las finanzas están sanas.",
-              "Le faltó un Tesorero más confiable: el error fue escoger a alguien que podía irse, y la próxima vez hay que elegir."
+              "La del informe mensual: si el Tesorero le muestra cada mes a la Asamblea cómo va el gasto frente al presupuesto, y ella aprueba esas cuentas.",
+              "La del informe mensual: si el Tesorero le muestra cada mes al Jefe de Grupo cómo va el gasto frente al presupuesto, y él aprueba esas cuentas.",
+              "La del informe mensual: si el Tesorero le muestra cada mes al Consejo cómo va el gasto frente al presupuesto, y este aprueba esas cuentas."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "¿El Tesorero le muestra cada mes al Consejo cómo va el gasto frente al presupuesto, y el Consejo aprueba esas cuentas?"
           },
           {
-            "text": "¿Cuál de estos compromisos sale bien del chequeo de salud financiera?",
+            "text": "Una consejera hizo el chequeo de su grupo: cuatro «sí», un «no» y un «no sé». Ahora va a escribir su compromiso. Según la lección, ¿de dónde lo saca y qué debe decir?",
             "options": [
-              "Proponer al Consejo de noviembre pasar la cuenta a nombre del grupo, y revisar en diciembre si se hizo.",
-              "Proponer al Consejo de noviembre que el Contador maneje también la caja, y revisar en diciembre si se hizo.",
-              "Proponer que el grupo cuide más su plata este año y que todos sean mucho más transparentes con ella."
+              "Del «no» o del «no sé», cualquiera de los dos: dice qué va a proponer, a qué órgano y para cuándo.",
+              "Del «no», no del «no sé», que primero se averigua: dice qué va a proponer, a qué órgano y para cuándo.",
+              "De uno de los «sí», para reforzar lo que funciona: dice qué va a proponer, a qué órgano y para cuándo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Escoge un «no» o un «no sé» y conviértelo en un compromiso: qué vas a proponer, a qué órgano y para cuándo."
           }
         ],
         "nextLabel": "Ir al certificado →"

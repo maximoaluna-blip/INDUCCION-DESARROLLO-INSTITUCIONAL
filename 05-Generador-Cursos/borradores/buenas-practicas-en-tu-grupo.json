@@ -3,7 +3,7 @@
   "title": "Buenas Prácticas en Tu Grupo",
   "subtitle": "Curso 5 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Lo que tu grupo ya hace bien es la materia prima del Desarrollo Institucional. En ~30 minutos vas a entender qué es una buena práctica según el Cap. 10 de la PNDI 2017, conocer los 5 atributos que la diferencian de una rutina, recorrer los 8 ámbitos de gestión buscándolas en tu propio grupo y salir con un catálogo personal de buenas prácticas listo para alimentar el plan del Curso 6.",
-  "contentVersion": "2026-09-21",
+  "contentVersion": "2026-11-23",
   "icon": "🌟",
   "duration": "30 minutos",
   "level": 1,
@@ -152,22 +152,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "En el Grupo “Aurora”, don Carlos —el tesorero— lleva 12 años manejando las finanzas con un cuaderno de notas que solo él entiende. Las cuentas están al día y nunca han tenido problemas. Don Carlos avisó que se retira el año entrante. ¿Lo que hace don Carlos cumple la definición de buena práctica?",
+            "text": "En el Grupo «Aurora», don Carlos lleva 12 años llevando las cuentas en un cuaderno que solo él entiende. Sabe bien por qué lo hace así y cada mes comprueba que todo cuadre. Se retira el año entrante. ¿Cómo clasifica la lección lo que hace?",
             "options": [
-              "Sí, porque lleva 12 años funcionando sin ningún problema para el grupo ni para las familias.",
-              "No, porque no es repetible sin la persona: cuando don Carlos se vaya, se va con él.",
-              "No, porque una rutina de 12 años ya no está conectada con ninguno de los 8 ámbitos de gestión."
+              "Como un acto heroico: depende de una sola persona y se pierde cuando ella se va.",
+              "Como una rutina: depende de una sola persona y se pierde cuando ella se va.",
+              "Como una rutina: se repite igual cada año y así se ha hecho siempre en el grupo."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Si depende de una sola persona y se pierde cuando se va, no es práctica institucional — es un voluntarismo personal."
           },
           {
-            "text": "En el Grupo “Ríos” dos dirigentes hacen cosas distintas para comunicar con las familias. <strong>Marta</strong> envía mensajes espontáneos cuando se acuerda, sin método ni periodicidad. <strong>Lucía</strong> armó una plantilla de boletín mensual con secciones fijas (qué pasó, próximas fechas, recordatorios) que cualquier consejero podría reproducir, y la viene publicando sin falta hace 14 meses. ¿Cuál de las dos cumple mejor las tres condiciones de una buena práctica?",
+            "text": "El Grupo «Ríos» hace cada año la misma rifa para el ámbito de recursos económicos, con una plantilla que cualquier dirigente puede seguir. Pero no tiene en cuenta que el barrio atraviesa una crisis y las familias ya no pueden comprar boletas. ¿Cuál de las tres condiciones de la lección no cumple?",
             "options": [
-              "La de Marta — la comunicación espontánea resulta más cercana y democrática, y con eso ya basta.",
-              "La de Lucía — tiene método sostenido y otro consejero podría continuarla.",
-              "Las dos son buenas prácticas — lo único que cambia es el estilo de cada quien."
+              "La de estar conectada con un ámbito: la rifa no atiende al entorno del grupo.",
+              "La de estar sostenida por fundamentos: la rifa no atiende al entorno del grupo.",
+              "La de ser repetible sin la persona: la rifa no atiende al entorno del grupo."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "refleja los 4 fundamentos del DI vistos en el Curso 2: es democrática, atiende al entorno, integra ámbitos, busca resultados con impacto."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -268,22 +270,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "En el Grupo “Bosque”, una mamá hace un boletín hermoso para las familias cada mes. Lleva 4 años haciéndolo sin falta. Es bellísimo. Pero solo ella sabe cómo, no usa plantilla, y nadie más sabría hacerlo si ella se va. ¿Qué atributo de buena práctica le falta principalmente?",
+            "text": "El protocolo de salidas del Grupo «Llanos» ya está en una hoja de chequeo de una página, y el grupo vecino lo copió con ajustes mínimos. Ahora el consejo regional, de 80 personas, quiere saber si la misma idea le sirve a su escala. ¿Qué atributo están comprobando ahora?",
             "options": [
-              "Efectiva — no hay ninguna evidencia de que el boletín logre el resultado que busca.",
-              "Replicable — depende de una sola persona y no está documentada para que otro la continúe.",
-              "Innovadora — un boletín mensual para las familias no representa ninguna idea nueva en el grupo."
+              "El de ser replicable: que la idea sirva igual en otro nivel, adaptada a su escala.",
+              "El de ser aplicable: que la idea sirva igual en otro nivel, adaptada a su escala.",
+              "El de ser sostenible: que la idea sirva igual en otro nivel, adaptada a su escala."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "sirve no solo al grupo que la inventó, sino que puede ser útil en cualquier grupo o nivel del Movimiento — adaptada a su escala."
           },
           {
-            "text": "El Grupo “Cumbre” documentó un protocolo de bienvenida a familias nuevas: es innovador (antes no existía nada), lo aplican hace 8 meses con buenos resultados, y cualquier consejero puede seguirlo porque está en una plantilla de una página. Pero depende de que el jefe de grupo la imprima y la reparta cada vez — si él no está, nadie más se acuerda de hacerlo. ¿Qué le falta a esta práctica para completar el filtro de los 5 atributos?",
+            "text": "Una dirigente pasó la práctica de su grupo por el filtro de la lección: cumple 3 de los 5 atributos. Se desanima porque cree que su grupo va muy atrasado. ¿Qué le respondes según la lección?",
             "options": [
-              "Ser innovadora — todavía no aporta nada nuevo.",
-              "Ser sostenible — depende de que una persona puntual la impulse cada vez, así que no se sostiene sola en el tiempo con los recursos que ya tiene el grupo.",
-              "Ser efectiva — lleva apenas 8 meses aplicándose, así que todavía no hay manera de comprobar si el protocolo logra de verdad el resultado que buscaba."
+              "Que todavía no es buena práctica, y que eso es lo común: la mayoría empiezan con 2 o 3 atributos.",
+              "Que ya es una buena práctica, y que eso es lo común: la mayoría empiezan con 2 o 3 atributos.",
+              "Que ya es una buena práctica, y que eso es lo común: la mayoría empiezan con 3 o 4 atributos."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "La mayoría empiezan cumpliendo 2 o 3 atributos. Lo que hace el grupo institucionalmente sano es el trabajo deliberado de completar los 5."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -369,22 +373,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "El consejo de tu grupo “Bosque” se reúne cada mes y la agenda siempre es la misma: qué falta, qué se dañó, qué no se ha hecho. Nunca han parado a nombrar algo que ya hacen bien. Según el ciclo de gestión de buenas prácticas, ¿qué paso le está faltando a este consejo?",
+            "text": "En su reunión, el consejo del Grupo «Bosque» acaba de identificar que su manera de recibir a las familias nuevas funciona bien, aunque es informal. Según el ciclo de la lección, ¿qué paso sigue?",
             "options": [
-              "Revisar — deberían evaluar si sus prácticas siguen funcionando.",
-              "Identificar — antes de mejorar o revisar cualquier cosa, hace falta primero reconocer y nombrar lo que el grupo ya hace bien.",
-              "Compartir — deberían llevar lo que ya hacen a la región y a los grupos vecinos antes de seguir revisando su agenda."
+              "Aplicarla en cada reunión, que es el paso que sigue a identificar en el ciclo.",
+              "Documentarla en una página, que es el paso que sigue a identificar en el ciclo.",
+              "Revisarla con el consejo, que es el paso que sigue a identificar en el ciclo."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "El primer paso es siempre identificar lo que ya está pasando — incluso si es informal. Luego se documenta."
           },
           {
-            "text": "El Grupo “Faro” documentó su protocolo de seguridad en salidas hace 5 años, lo guardó en una carpeta, y nunca lo ha vuelto a mirar. Las condiciones cambiaron (salen a sitios distintos, hay dirigentes nuevos), pero el protocolo sigue exactamente igual. Según la idea de que las buenas prácticas son “dinámicas”, ¿qué le está fallando a esta práctica?",
+            "text": "El Grupo «Faro» documentó su protocolo de salidas hace 5 años y nunca lo volvió a mirar; hoy salen a sitios distintos y hay dirigentes nuevos. El protocolo cumple 4 de los 5 atributos y quieren llevarlo a otros grupos de la región. ¿Qué les recomiendas según el ciclo?",
             "options": [
-              "Nada — una vez documentada, una buena práctica ya no necesita volver a tocarse nunca más.",
-              "Le falta el paso de revisar y mejorar — sin ese ciclo se vuelve rígida.",
-              "Le falta compartirla con la región — es lo único que le falta para estar completa."
+              "Revisarlo cada semestre o año, mejorarlo, y compartirlo cuando cumpla los 5 atributos.",
+              "Revisarlo cada semestre o año, mejorarlo, y compartirlo ya que cumple 4 de los 5 atributos.",
+              "Revisarlo cada dos o tres años, mejorarlo, y compartirlo ya que cumple 4 de los 5 atributos."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Luego se revisa. Y solo cuando ya cumple los 5 atributos, está madura para compartir."
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -482,22 +488,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Si en un ámbito marcaste “Parcial” y la práctica cumple solo 2 de los 5 atributos, ¿qué significa?",
+            "text": "Al llenar el catálogo marcas «Parcial» en Gestión del Riesgo. Según las tres preguntas que la lección plantea por cada ámbito, ¿qué más te pide el catálogo para ese ámbito?",
             "options": [
-              "Tu grupo no tiene nada sólido en ese ámbito — lo mejor sería empezar de cero.",
-              "Tu grupo tiene algo bueno que vale la pena cuidar, pero le falta madurez.",
-              "La práctica debe descartarse, porque no llega a cumplir los 5 atributos exigidos."
+              "Describir la práctica en una página y marcar cuántos de los 5 atributos cumple.",
+              "Describir la práctica en una frase y marcar cuántos de los 5 atributos cumple.",
+              "Describir la práctica en una página y marcar cuántos de los 4 fundamentos cumple."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Si sí o parcial: ¿cuál es? (en una frase, con tus palabras)"
           },
           {
-            "text": "¿Cuál es el propósito principal del catálogo que acabas de llenar?",
+            "text": "Al recorrer los ámbitos, un dirigente nuevo no sabe si su grupo tiene alguna práctica en Relaciones Internacionales. Quiere que el catálogo muestre al grupo tal como está, sin inflarlo ni castigarlo. Según las preguntas de la lección, ¿qué hace en ese ámbito?",
             "options": [
-              "Calificar a tu grupo con una nota global que refleje qué tan sana está su institucionalidad.",
-              "Tener una foto honesta de las prácticas que ya existen, las parciales y las ausentes.",
-              "Compararse con los otros grupos de la región para saber quién va mejor."
+              "Marca «No» y lo deja sin descripción: así el catálogo es una foto honesta, no una nota.",
+              "Marca «No» y lo describe en una frase: así el catálogo es una foto honesta, no una nota.",
+              "Marca «No sé» y lo deja sin descripción: así el catálogo es una foto honesta, no una nota."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "¿Existe una práctica en este ámbito? (Sí · Parcial · No · No sé)"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -577,22 +585,24 @@
         "title": "Mini-quiz Lección 6 — Cierre del curso",
         "questions": [
           {
-            "text": "El Grupo “Aurora” tiene finanzas impecables, cumple todos los trámites de SiScout a tiempo y nunca ha tenido un hallazgo del contador de grupo. Pero las reuniones del consejo casi no tienen quórum, las decisiones las toma solo el jefe de grupo sin consultar a nadie, y las familias sienten que no les informan nada. Según la definición de “Institución Saludable” de la PNDI 2017, ¿este grupo lo es?",
+            "text": "En tu catálogo, Gobernanza quedó en Sí con 3 de los 5 atributos. Según cómo se lee el catálogo, ¿qué es ese ámbito y qué meta te sugerirá el Curso 6?",
             "options": [
-              "Sí — con las finanzas en orden y sin hallazgos, ya cumple lo esencial.",
-              "No — cumplir procesos en un solo ámbito no basta; faltan democracia y comunicación.",
-              "No, porque la salud institucional se mide por el crecimiento en número de miembros del grupo."
+              "Una fortaleza documentable: el Curso 6 te sugerirá la meta de fortalecer atributos.",
+              "Una oportunidad de madurez: el Curso 6 te sugerirá la meta de fortalecer atributos.",
+              "Una fortaleza documentable: el Curso 6 te sugerirá la meta de documentar y compartir."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Ámbitos en SÍ con 1-3 atributos, o en PARCIAL: son las oportunidades de madurez. Hay materia prima — falta fortalecerla."
           },
           {
-            "text": "Si en tu catálogo un ámbito quedó marcado como “Parcial con 2 atributos cumplidos”, ¿qué tipo de meta vas a recibir en el Curso 6?",
+            "text": "El Grupo «Aurora» tiene finanzas impecables y nunca un hallazgo del contador de grupo, pero las decisiones las toma solo el jefe de grupo y las familias no se enteran de nada. ¿Con qué definición de la PNDI 2017 le explicas al consejo por qué no es un grupo sano?",
             "options": [
-              "Una meta para descartar la práctica y empezar otra desde cero.",
-              "Una meta para fortalecer la práctica existente y completar los atributos faltantes (subir de 2 hacia 4-5).",
-              "Una meta para compartir inmediatamente la práctica con la región y con los grupos vecinos más cercanos."
+              "Sana es la que cumple sus 8 ámbitos en forma democrática, transparente y responsable.",
+              "Sana es la que cumple sus 8 ámbitos con transparencia y con un crecimiento sostenido.",
+              "Sana es la que ejecuta buenas prácticas en forma democrática, transparente y responsable."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "a través de la ejecución de buenas prácticas de manera consciente, sistemática y sostenida, en forma democrática, transparente y responsable"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

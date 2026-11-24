@@ -3,7 +3,7 @@
   "title": "Bienvenida al Desarrollo Institucional",
   "subtitle": "Curso 1 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Si crees que el Desarrollo Institucional es asunto de comisionados nacionales, este curso es para ti. En 25 minutos vas a entender por qué te aplica, vas a desarmar los 5 mitos más comunes, vas a ubicar los órganos de la ASC y, sobre todo, vas a salir con un primer compromiso chico, concreto y tuyo. Sin tecnicismos. Sin papeleo. Solo claridad sobre lo que ya estás haciendo y lo que sigue.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-11-23",
   "icon": "🏛️",
   "duration": "25 minutos",
   "level": 1,
@@ -142,22 +142,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "El papá de un lobato te dice: “A mí no me interesa el Desarrollo Institucional, yo solo vengo a ayudar en las actividades de la manada.” Según lo que viste en esta lección, ¿qué le respondes?",
+            "text": "En el consejo, el papá de un lobato toma el acta de cada reunión y la archiva, y la tesorera abrió la cuenta del grupo en el banco con doble registro. Los dos dicen que «no hacen Desarrollo Institucional». ¿Qué les respondes según la lección?",
             "options": [
-              "Tienes razón, el DI es solo cosa de los comisionados y del consejo de grupo",
-              "Ayudar de forma constante y confiable ya es una forma de Desarrollo Institucional",
-              "DI es la documentación contable que exige el Estado, así que a él no le aplica tampoco"
+              "Que ambos lo hacen: la cuenta de la tesorera es administración y el acta del consejo es gobernanza.",
+              "Que ambos lo hacen: la cuenta de la tesorera es recursos económicos y el acta del consejo es gobernanza.",
+              "Que ambos lo hacen: la cuenta de la tesorera es recursos económicos y el acta del consejo es administración."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Abre la cuenta del grupo en el banco y firma con doble registro. Eso es administración."
           },
           {
-            "text": "Una mamá del grupo organiza un bazar para juntar fondos para el campamento de invierno. Según esta lección, ¿está haciendo Desarrollo Institucional?",
+            "text": "Una mamá que no tiene cargo en el grupo organiza una rifa para financiar el viaje de la tropa, y dice que eso «no es Desarrollo Institucional, es solo una ayuda». Según los ejemplos de la lección, ¿qué le dices?",
             "options": [
-              "No, ella no es comisionada ni dirigente formal",
-              "Solo si el bazar está incluido en el plan operativo anual del grupo",
-              "Sí, está aportando al ámbito de Gestión de Recursos Económicos del grupo"
+              "Que sí lo es, aunque no tenga cargo: organizar esa rifa es administración.",
+              "Que sí lo es, aunque no tenga cargo: organizar esa rifa es gobernanza.",
+              "Que sí lo es, aunque no tenga cargo: esa rifa es gestión de recursos económicos."
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Organiza la rifa para financiar el viaje de la tropa. Eso es gestión de recursos económicos."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -242,22 +244,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Un dirigente nuevo te dice: “yo solo quiero estar con los chicos, no me metas en cosas administrativas.” ¿Cuál es la mejor respuesta según esta lección?",
+            "text": "Un dirigente nuevo te dice: «El Desarrollo Institucional es trabajo de los comisionados, no mío; yo estoy en un grupo.» ¿Qué le respondes con lo que dice la lección sobre la PNDI?",
             "options": [
-              "“Tienes razón, para eso ya hay otras personas en el grupo. Tú concéntrate solo en los chicos.”",
-              "“Para que los chicos estén bien necesitamos que el grupo funcione; tu aporte cuenta.”",
-              "“Mejor no participes en el consejo entonces, y dedícate únicamente a tu rama.”"
+              "Que la PNDI fija cinco niveles de aplicación, del Mundial al Local, y su grupo está en uno de ellos.",
+              "Que la PNDI fija tres niveles de aplicación, Nacional, Regional y Grupo, y su grupo está en uno de ellos.",
+              "Que la PNDI fija cuatro niveles de aplicación, Nacional, Regional, Grupo y Rama, y su grupo está en uno."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "La PNDI explícita 3 niveles de aplicación: Nacional, Regional y Grupo. Si tú haces parte de un grupo, esto te aplica."
           },
           {
-            "text": "En el consejo de tu grupo todos están de acuerdo en que hay que actualizar las normas de funcionamiento del Grupo… pero nadie levanta la mano para hacerlo porque “seguro alguien ya lo está haciendo”. Pasan tres meses y sigue sin hacerse. Según el cuento de Todo el mundo, Alguien, Cualquiera y Nadie, ¿qué está pasando?",
+            "text": "En el consejo todos están de acuerdo en actualizar las normas de funcionamiento del Grupo, pero nadie levanta la mano porque «seguro alguien ya lo está haciendo». Pasan tres meses. ¿Con qué cierra la lección el cuento de Todo el mundo, Alguien, Cualquiera y Nadie?",
             "options": [
-              "El grupo necesita contratar a un experto externo para que se encargue de hacerlo por ellos",
-              "Cuando una responsabilidad es “de todos”, en la práctica termina sin ser de nadie",
-              "Es normal: eso es tarea exclusiva del comisionado regional, no del consejo de grupo"
+              "Cuando la responsabilidad es de todos, nadie la asume: el servicio empieza por quien preside.",
+              "Cuando la responsabilidad es de todos, nadie la asume: el servicio empieza por el consejo.",
+              "Cuando la responsabilidad es de todos, nadie la asume: el servicio empieza por uno mismo."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Cuando la responsabilidad es de todos, nadie la asume. El servicio empieza por uno mismo."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -360,22 +364,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "El plan anual de actividades y el presupuesto del grupo los <strong>prepara</strong> el Consejo de Grupo. ¿Quién los <strong>aprueba</strong>?",
+            "text": "Tu región acaba de obtener personería jurídica propia. Mientras no la tenía, el control fiscal-contable lo ejercía el Contador Regional. Según la lección, ¿quién ejerce ahora ese control y quién lo elige?",
             "options": [
-              "El jefe de grupo, como cabeza visible del equipo de Jefatura",
-              "La misma sesión ordinaria del Consejo de Grupo, dejándolo registrado en acta",
-              "La Asamblea de Grupo, sobre la propuesta presentada por el Consejo de Grupo"
+              "El Revisor Fiscal, que para ese control elige la asamblea de la región.",
+              "El Contador Regional, que para ese control elige la asamblea de la región.",
+              "El Contador Regional, que para ese control designa el Consejo Regional."
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "el Contador Regional como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea)"
           },
           {
-            "text": "Un dirigente te dice: “Lo que dice el Estatuto ya quedó viejo, ahora lo que manda es la Política Nacional de Desarrollo Institucional de 2017.” ¿Qué le respondes según esta lección?",
+            "text": "En el consejo, un dirigente asegura que la Política Nacional de Desarrollo Institucional de 2017 reemplazó al Estatuto y que por eso hoy manda ella. ¿Qué le aclaras según la lección?",
             "options": [
-              "Tiene razón: la PNDI 2017 es hoy la norma constitucional vigente y vino a reemplazar al Estatuto Nacional",
-              "No exactamente: el Estatuto Nacional 2025 es la norma vigente; la PNDI 2017 no lo reemplaza",
-              "Ninguno de los dos aplica ya — lo único que rige hoy es el Plan Estratégico 2023–2026 de la ASC"
+              "Que la norma constitucional de la ASC es la PNDI 2017; el Estatuto Nacional 2025 es su desarrollo.",
+              "Que la norma constitucional de la ASC es el Estatuto Nacional 2025; la PNDI 2017 es el marco doctrinal.",
+              "Que la norma constitucional de la ASC es el Plan Estratégico 2023–2026; la PNDI 2017 es su marco."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Estatuto Nacional 2025 — la norma constitucional de la ASC. Vigente, reemplaza estatutos anteriores."
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -457,22 +463,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "En la historia del Grupo A, lo que falló fue principalmente…",
+            "text": "En un grupo, el libro contable funciona bien mientras lo lleva la tesorera actual; cuando ella viaja, nadie sabe cómo seguirlo. De los 5 atributos de una buena práctica que nombra la lección, ¿cuál le falta?",
             "options": [
-              "Que el tesorero renunció a mitad de año por razones personales",
-              "Que el grupo no tenía orden contable y mezclaba lo personal con lo institucional",
-              "Que el nuevo tesorero no estaba capacitado para asumir el cargo que recibía"
+              "Le falta ser efectiva: lograr el resultado que buscaba y poder comprobarlo.",
+              "Le falta ser aplicable: servir no solo a quien la inventó, también a otros.",
+              "Le falta ser sostenible: mantenerse en el tiempo sin depender de una persona."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Sostenible — se mantiene en el tiempo con los recursos del grupo, sin depender de una sola persona."
           },
           {
-            "text": "En un grupo, los chicos están felices en las reuniones, así que el consejo decide posponer indefinidamente organizar los permisos y actualizar el protocolo de salidas: “ya después vemos eso, lo importante es que los pelados la están pasando bien”. Según esta lección, ¿qué le dirías a ese consejo?",
+            "text": "Un dirigente va a llevar la tropa al cerro el domingo. Ya tiene el permiso firmado de cada familia y los contactos de los padres. De lo que le faltó al Grupo B de la lección, ¿qué le falta todavía a él?",
             "options": [
-              "Tienen razón — mientras los chicos estén contentos y activos, lo institucional bien puede esperar",
-              "Ese papeleo no cambia nada en la práctica; son temas totalmente aparte del bienestar de los chicos",
-              "Justo para que los chicos sigan felices y seguros, ese papeleo evita historias como esas"
+              "La lista de participantes, que tampoco tenía el Grupo B cuando el scout se cayó.",
+              "La hoja de salud de cada uno, que tampoco tenía el Grupo B cuando el scout se cayó.",
+              "El seguro de la salida, que tampoco tenía el Grupo B cuando el scout se cayó."
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Un scout se cayó. Sin lista de participantes, sin contactos de padres, sin permiso firmado."
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -598,22 +606,24 @@
         "title": "Mini-quiz Lección 6 — Cierre del curso",
         "questions": [
           {
-            "text": "¿Cuál de estos compromisos cumple mejor el criterio “chico, concreto y tuyo”?",
+            "text": "Una dirigente escribe su compromiso: «Antes del próximo consejo voy a lograr que todos los dirigentes firmen el acta antes de salir.» Según las tres reglas de la lección, ¿qué debe ajustar?",
             "options": [
-              "Voy a transformar la cultura institucional del grupo este año",
-              "Voy a proponer en la próxima reunión del consejo que firmemos el acta antes de salir",
-              "Voy a estudiarme la Política Nacional de Desarrollo Institucional completa antes de fin de mes"
+              "La regla del plazo: «antes del próximo consejo» es muy largo y debe decir «esta semana».",
+              "La regla de lo que ella controla: que todos firmen depende de otros, no solo de ella.",
+              "La regla de la acción concreta: firmar el acta no es algo que se pueda observar."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Algo que TÚ puedas controlar — no depende de que otros cambien."
           },
           {
-            "text": "Un consejero lleva dos años diciendo en cada reunión “este año vamos a transformar completamente la cultura institucional del grupo” — y nada cambia. En el grupo vecino, alguien solo prometió “voy a proponer que firmemos el acta antes de salir” — y lo cumplió las cuatro veces que salieron. ¿Qué enseña esta comparación, según el cierre del curso?",
+            "text": "Un consejero cambia su promesa de «transformar la cultura del grupo» por esta: «Esta semana voy a proponer que firmemos el acta antes de salir. Y la señal de que se cumplió será el acta firmada.» ¿Qué parte de la plantilla le falta?",
             "options": [
-              "Que las promesas grandes son más valiosas porque muestran más compromiso",
-              "Que un grupo institucionalmente sano se construye con promesas chicas que sí se cumplen, no con promesas grandes que se quedan en el aire",
-              "Que ese tipo de promesas deberían dejárselas al jefe de grupo, que para eso coordina el equipo de Jefatura y tiene más experiencia"
+              "«Lo voy a revisar el…», es decir, cuándo va a revisar si lo hizo.",
+              "«Lo voy a lograr porque…», es decir, por qué le importa hacerlo.",
+              "«Lo voy a hacer con…», es decir, con quién o con qué lo va a hacer."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Esta semana voy a __________. Lo voy a hacer con __________. Y la señal de que se cumplió será __________."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

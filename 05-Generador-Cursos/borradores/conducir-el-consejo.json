@@ -3,7 +3,7 @@
   "title": "Presidente y Vicepresidente: conducir el Consejo",
   "subtitle": "Curso 15 de la Línea Desarrollo Institucional · Nivel 3 — Especialización por cargo",
   "description": "Presidir es servir al órgano, no reemplazarlo. En este curso vas a ver qué le toca al Presidente y al Vicepresidente del Consejo y dónde terminan sus facultades, cómo se prepara una reunión del Consejo y una Asamblea, cómo se vota y qué pasa con un empate, y cómo se manejan el conflicto de interés, los vínculos familiares y los choques entre el Consejo y el Jefe de Grupo.",
-  "contentVersion": "2026-09-28",
+  "contentVersion": "2026-11-23",
   "status": "active",
   "icon": "🪑",
   "duration": "~39 min",
@@ -129,22 +129,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "El Consejo dejó en el acta la cuantía de gastos que el Presidente autoriza solo. Hay que reponer el botiquín antes de la salida del sábado, por mucho menos de esa cifra, y el Consejo se reúne en tres semanas. La Secretaria le dice: «Autorízalo tú: para eso fijamos la cuantía». ¿Qué hace el Presidente?",
+            "text": "Un Presidente recién nombrado quiere saber hasta qué monto puede autorizar gastos sin volver a nadie. Según la lección, ¿dónde lo busca?",
             "options": [
-              "Lo autoriza él mismo, porque el gasto cabe en la cuantía que el Consejo le fijó en el acta.",
-              "Lo deja para la reunión: aunque quepa en la cuantía, un gasto del grupo pide el voto del Consejo.",
-              "Se lo pasa al Jefe de Grupo, porque el botiquín es de la salida y lo técnico lo decide él."
+              "En el acta de la Asamblea: esa cuantía la fija la Asamblea, y lo que la supera vuelve a la Asamblea.",
+              "En el acta del Consejo: esa cuantía la fija el Consejo, y lo que la supera vuelve al Consejo.",
+              "En su ficha del Manual: esa cuantía la fija el Manual, y lo que la supera vuelve a la Asamblea."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Gasta dentro de lo que el Consejo fijó. Dentro de esa cuantía decide solo; lo que la supera vuelve al Consejo."
           },
           {
-            "text": "Un papá pide por correo al Presidente del Consejo el paz y salvo para trasladar a su hijo a otro grupo. Pasan treinta días y nadie le responde. ¿Qué dice el Reglamento Nacional?",
+            "text": "Un papá pide por correo electrónico al Presidente del Consejo el paz y salvo para trasladar a su hijo a otro grupo, y nadie le responde. ¿Qué dice el Reglamento Nacional?",
             "options": [
-              "Que se da por expedida, y el correo con que la pidió le sirve de prueba.",
-              "Que se da por negada, y el papá tiene que volver a pedirla desde cero.",
-              "Que se da por aplazada mientras la Tesorería termina de revisar deudas."
+              "Que pasados sesenta días se entiende expedida, y el correo que envió prueba que la pidió.",
+              "Que pasados sesenta días se entiende negada, y el correo que envió prueba que la pidió.",
+              "Que pasados treinta días se entiende expedida, y el correo que envió prueba que la pidió."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si pasan treinta días sin respuesta, se entiende expedida, y el correo enviado prueba que se pidió"
           }
         ]
       },
@@ -216,22 +218,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "El Presidente está de viaje un mes y hay que aprobar las cuentas mensuales. ¿Quién puede citar al Consejo mientras vuelve?",
+            "text": "El Presidente está de viaje un mes y hay que aprobar las cuentas mensuales. El Vicepresidente, que lo reemplaza, va a citar al Consejo. Según el Reglamento, ¿cómo lo cita?",
             "options": [
-              "El Vicepresidente, que lo reemplaza en sus ausencias, o la mitad más uno del Consejo.",
-              "El Contador, que reemplazó al Fiscal de Grupo y con él heredó la facultad de citarlo.",
-              "El Tesorero, que presenta las cuentas del mes y por eso lo cita cuando toca aprobarlas."
+              "Por escrito y con mínimo dos días comunes de anticipación, como toda reunión ordinaria del Consejo.",
+              "Por escrito y con mínimo cinco días hábiles de anticipación, como toda reunión ordinaria del Consejo.",
+              "Por escrito y con mínimo quince días hábiles de anticipación, como toda reunión ordinaria del Consejo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La citación por escrito se realizará mínimo con dos (2) días comunes de anticipación."
           },
           {
-            "text": "En la primera sesión de un Consejo nuevo, una consejera propone: «Acordemos hoy qué pasa si una votación empata». Otro consejero responde: «No hace falta: el Reglamento dice que desempata el Presidente». ¿Quién tiene razón?",
+            "text": "En la primera sesión de un Consejo nuevo, la Presidenta pregunta qué pasa si una votación del propio Consejo empata. ¿Qué le responde la lección?",
             "options": [
-              "Tiene razón la consejera: ninguna norma vigente fija el desempate del Consejo, y conviene dejarlo en el acta.",
-              "Tiene razón el consejero: cuando hay empate, el voto del Presidente vale doble, como en una junta directiva.",
-              "No la tiene ninguno: el empate del Consejo lo decide la Asamblea en su próxima reunión ordinaria."
+              "Que el Reglamento de Grupos lo resuelve para el Consejo: se repite la votación y, si persiste, es un no.",
+              "Que el Estatuto lo resuelve para el Consejo de Grupo: se vota en otra sesión y, si persiste, se rechaza.",
+              "Que ninguna norma vigente lo resuelve para el Consejo, y que conviene que el Consejo lo acuerde por escrito."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Para el Consejo, ninguna norma vigente fija el orden del día, la mayoría con que se decide ni qué pasa con un empate."
           }
         ]
       },
@@ -294,22 +298,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "El Presidente cita la Asamblea ordinaria por escrito, con quince días hábiles de anticipación, e indica fecha, hora, lugar y orden del día. ¿Está bien citada?",
+            "text": "La Presidenta envía por escrito la citación a la Asamblea ordinaria, a todos sus miembros y a la Región, diez días hábiles antes de la fecha. ¿Cumple el plazo?",
             "options": [
-              "No está bien citada: con la citación tienen que ir también los informes y los estados financieros.",
-              "Sí está bien citada: con quince días hábiles y el orden del día, la citación ya queda completa.",
-              "No está bien citada: la citación de la Asamblea la firma su Mesa Directiva, no el Presidente del Consejo."
+              "Sí: la citación a la ordinaria se envía con diez días hábiles de anticipación como mínimo.",
+              "No: la citación a la ordinaria se envía con quince días hábiles de anticipación como mínimo.",
+              "No: la citación a la ordinaria se envía con treinta días comunes de anticipación como mínimo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La citación es escrita, llega a todos los miembros y a la Región —para que designe su delegado— con quince días hábiles de anticipación"
           },
           {
-            "text": "Instalada la Asamblea, el Presidente del Consejo dice: «Como presido el Consejo, yo dirijo la Asamblea». ¿Qué le responde el Reglamento?",
+            "text": "Llega el día de la Asamblea y ya hay quórum. Según el Reglamento, ¿quién la instala y quién la conduce?",
             "options": [
-              "Que la conduce su Mesa Directiva, que la Asamblea elige de entre los asistentes.",
-              "Que la conduce el delegado de la Región, que asiste en nombre del Consejo Regional.",
-              "Que la sigue conduciendo él, porque fue quien la instaló en la ceremonia de apertura."
+              "La instala el Presidente del Consejo, y la conduce la Mesa que la Asamblea elige de entre los asistentes.",
+              "La instala el delegado de la Región, y la conduce la Mesa que la Asamblea elige de entre los asistentes.",
+              "La instala el delegado de la Región, y la conduce la Mesa que el Consejo designa de entre los asistentes."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Con quórum, el Presidente del Consejo inaugura e instala la Asamblea (4.12), y la Asamblea elige su Mesa Directiva —un Presidente y un Secretario— de entre los asistentes (4.11)."
           }
         ]
       },
@@ -385,22 +391,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "La Asamblea del grupo vota el presupuesto: 18 a favor y 18 en contra. Se repite la votación y vuelve a quedar 18 a 18. ¿Qué pasa con el presupuesto?",
+            "text": "La Asamblea vota a mano alzada el presupuesto: 18 a favor y 18 en contra. ¿Qué dice el Reglamento que sigue?",
             "options": [
-              "Queda sin aprobar, porque si el empate persiste en la segunda ronda la votación es negativa.",
-              "Queda aprobado si el Presidente de la Mesa desempata con un voto adicional, como le corresponde.",
-              "Queda pendiente: se vota hasta que haya resultado, porque no puede quedar sin presupuesto."
+              "Se vota de nuevo en otra sesión y, si vuelve a empatar, la votación se considera negativa.",
+              "Se vota de nuevo en otra sesión y, si vuelve a empatar, la decide el Presidente de la Mesa.",
+              "Se vota de nuevo por el mismo sistema y, si vuelve a empatar, la votación se considera negativa."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "la votación se realizará de nuevo por el mismo sistema. Si en la segunda ronda de votaciones persistiera el empate, la votación se considerará negativa."
           },
           {
-            "text": "Al final de la Asamblea, una delegada propone recomendarle a la Alcaldía que ilumine el parque donde se reúne la Manada, y pide que se vote. El Presidente de la Mesa responde que eso no se somete a votación. ¿Qué dice el Reglamento?",
+            "text": "En la Asamblea, una delegada propone que, desde ahora, ninguna rama del grupo use plástico de un solo uso en sus actividades. ¿Cómo la trata la Mesa?",
             "options": [
-              "Que no se vota: sugiere una acción a una entidad sobre la que la Asamblea no manda.",
-              "Que se vota a mano alzada: aprueba una determinación concreta, y así queda en el acta.",
-              "Que hay que votarla: fija un criterio que el grupo debe seguir con las entidades del barrio."
+              "Como un acuerdo: aprueba un proyecto concreto con su presupuesto, y se somete a votación.",
+              "Como una declaración: fija un criterio que deben seguir las ramas, y se somete a votación.",
+              "Como una moción: es una proposición que presenta una asistente, y no se somete a votación."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Fijan criterios de la Asamblea sobre políticas que debe seguir el grupo, sus ramas o sus miembros."
           }
         ]
       },
@@ -461,22 +469,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Al llegar al punto de los uniformes, el Presidente pregunta si alguien tiene un conflicto de interés. Nadie habla, pero la Secretaria sabe que la oferta más barata es de la hermana del Intendente. ¿Qué hace ella?",
+            "text": "Al llegar al punto de los uniformes, un vocal sabe que la oferta más barata es del cuñado de otra consejera, y ella no ha dicho nada. ¿Cómo sigue el Consejo?",
             "options": [
-              "Lo plantea ahí mismo, porque un conflicto se declara sea propio o de otro miembro, antes de decidir.",
-              "Se queda callada, porque declarar el conflicto le toca al Intendente, y él decidió no hacerlo.",
-              "Lo reporta después de votar: sobre un conflicto ajeno decide la Corte de Honor, no el Consejo."
+              "Lo declara el vocal; lo decide el Consejo antes de votar, y ella no participa ni en la discusión ni en la votación.",
+              "Lo declara el vocal; lo decide el Presidente antes de votar, y ella no participa ni en la discusión ni en la votación.",
+              "Lo declara el vocal; lo decide el Presidente antes de votar, y ella participa en la discusión, pero no en la votación."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Todo miembro lo declara de inmediato, sea propio o de otro; el mismo órgano lo decide antes de tomar la decisión, y la persona afectada no participa ni en la discusión ni en la votación"
           },
           {
-            "text": "El Consejo quiere que la Tropa deje de trabajar por patrullas, y el Jefe de Grupo se opone. Lo hablan y no hay acuerdo. ¿Quién lo define?",
+            "text": "El Consejo quiere cambiar la forma en que el grupo capta y forma a sus dirigentes nuevos, y el Jefe de Grupo se opone. Lo hablan y no llegan a un acuerdo. ¿Quién lo define?",
             "options": [
-              "Lo define el Jefe Scout del nivel superior: es técnico, de cómo se aplica el Método Scout.",
-              "Lo define el Consejo del nivel superior: es un choque entre órganos del grupo, y lo zanja la Región.",
-              "Lo define la Asamblea de Grupo: como máxima autoridad del grupo, zanja los choques entre sus órganos."
+              "El Consejo del nivel superior, porque la captación y formación de adultos es un asunto administrativo.",
+              "El Consejo del nivel superior, porque la captación y formación de adultos es un asunto técnico.",
+              "El Jefe Scout del nivel superior, porque la captación y formación de adultos es un asunto técnico."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si chocan y no llegan a un acuerdo, lo legal, administrativo o financiero lo define el Consejo del nivel superior, y lo técnico, el Jefe Scout del nivel superior"
           }
         ]
       },
@@ -532,22 +542,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "En otro grupo, el Presidente firmó a nombre del grupo el alquiler de un bus con una empresa de transporte. El gasto cabía en la cuantía que le fijó el Consejo y nadie tenía interés en la empresa. ¿Cuál de las seis preguntas le falla?",
+            "text": "En otro grupo, la citación a la Asamblea salió por escrito con quince días hábiles e indicó fecha, hora, lugar y orden del día. La condujo la Mesa que ella eligió, y un presupuesto que empató dos veces quedó sin aprobar. ¿Cuál de las seis preguntas le falla?",
             "options": [
-              "La 4: aunque el gasto cabía en la cuantía, un contrato con un tercero pasa por la Región.",
-              "Ninguna: cabía en la cuantía, y suscribir a nombre del grupo es función propia del Presidente.",
-              "La 6: si el Consejo no fijó por escrito cómo decide, el Presidente no podía firmar nada solo."
+              "La 3: el presupuesto empatado dos veces tenía que resolverlo el voto de quien preside la Mesa.",
+              "La 1: la citación a la Asamblea tenía que llevar también los informes y los estados financieros.",
+              "La 2: la Mesa que la condujo tenía que integrarla también el Presidente del Consejo que la instaló."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "¿La Asamblea se cita por escrito, con quince días hábiles, orden del día, informes y estados financieros?"
           },
           {
-            "text": "Una Presidenta hace la revisión y responde «no» a la pregunta 4: nadie ha fijado la cuantía de gastos que ella autoriza sola. ¿Qué compromiso sale bien de esta revisión?",
+            "text": "Una consejera respondió «no» a la pregunta 6 y escribió su compromiso: «Propondré al Consejo un acuerdo escrito de cómo sesiona». Según la revisión, ¿qué le falta?",
             "options": [
-              "Llevar a la reunión del Consejo de febrero la cuantía que el Presidente autoriza solo, y dejarla en el acta.",
-              "Llevar al Jefe de Grupo en febrero la cuantía que el Presidente autoriza solo, para que la anote en su informe.",
-              "Fijar ella misma en febrero la cuantía que autoriza sola, y avisarle al Consejo por escrito en su reunión."
+              "Le falta decir para cuándo lo propone: la regla y el órgano ya están en su compromiso.",
+              "Le falta decir quién lo va a redactar: la regla y el órgano ya están en su compromiso.",
+              "Le falta decir cómo lo va a medir: la regla y el órgano ya están en su compromiso."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Escoge un «no» o un «no sé» y conviértelo en un compromiso: qué regla o práctica vas a proponer, a qué órgano y para cuándo."
           }
         ]
       },

@@ -3,7 +3,7 @@
   "title": "Niveles y Estructura del Movimiento",
   "subtitle": "Curso 3 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Aterriza la estructura completa del Movimiento Scout: 5 niveles (Mundial, Interamericano, Nacional, Regional, Local) con su arquitectura de órganos por nivel. Importante: la estructura es asimétrica — no se replica el mismo modelo de tres órganos uniformes en cada nivel.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-11-23",
   "icon": "🏗️",
   "duration": "~35 min",
   "level": 1,
@@ -137,22 +137,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "El Movimiento Scout a nivel mundial se organiza como…",
+            "text": "Un Rover confunde la Región Scout Interamericana con su región del Valle del Cauca, porque «las dos son regiones». ¿Qué le aclaras con la lección?",
             "options": [
-              "Una empresa internacional con sede central en Ginebra y filiales en cada país.",
-              "Una federación de Organizaciones Scouts Nacionales con autonomía dentro de un marco común.",
-              "Una jerarquía vertical donde cada nivel obedece estrictamente al nivel superior."
+              "Que la Interamericana es una de las 6 regiones de la OMMS y agrupa a las regiones scout de los países de América.",
+              "Que la Interamericana es una de las 6 regiones de la OMMS y agrupa a las asociaciones scout nacionales de América.",
+              "Que la Interamericana es una de las 6 regiones de la OMMS y agrupa a los Grupos Scouts de los países de América."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Región Scout Interamericana. Una de las 6 regiones operativas de OMMS. Agrupa a 33 asociaciones nacionales de América."
           },
           {
-            "text": "Un consejero regional te dice: “Al final los grupos son solo una instancia que ejecuta lo que decide la región; lo institucionalmente importante pasa arriba.” ¿Qué le respondes con lo que acabas de ver?",
+            "text": "Un consejero regional te dice: «Al final los grupos solo ejecutan lo que decide la región; lo institucionalmente importante pasa arriba». ¿Qué le respondes con la lección?",
             "options": [
-              "Tiene razón: el grupo ejecuta, la región decide — así es la cadena de mando.",
-              "No es así: el Grupo es la célula básica y la PNDI lo reconoce como sujeto propio de la política.",
-              "Depende del tamaño del grupo: los grupos grandes sí tienen peso institucional propio, los pequeños no."
+              "Que no es así: el Grupo es la célula básica, y la Constitución de la OMMS lo reconoce como sujeto de la política.",
+              "Que no es así: el Grupo es la célula básica, y el Plan Trienal Interamericano lo reconoce como sujeto de la política.",
+              "Que no es así: el Grupo es la célula básica, y la PNDI 2017 de la ASC lo reconoce como sujeto de la política."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "El grupo es la célula básica. Sin grupos no hay movimiento. Por eso la PNDI 2017 lo reconoce como sujeto de la política"
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -227,22 +229,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "Un dirigente te dice: “En mi grupo el mismo Consejo aprueba el presupuesto, lo ejecuta y además audita si se gastó bien.” ¿Qué está pasando ahí, según los 5 tipos de órganos que viste?",
+            "text": "Un dirigente te cuenta: «En mi grupo, el Consejo maneja los recursos del año y él mismo revisa al final si se gastaron bien». Según los 5 tipos de órganos, ¿qué está pasando?",
             "options": [
-              "Es normal: el Consejo administra y también puede controlarse a sí mismo, porque conoce sus propias cuentas.",
-              "Se están mezclando administración y control: revisar las cuentas le toca a otra persona, el Contador.",
-              "Se están mezclando dirección y técnico: el Consejo no debería ejecutar nada operativo, eso es tarea exclusiva de la Asamblea."
+              "Se mezclan las funciones de administración y de control: revisar esas cuentas le toca al Contador del Grupo.",
+              "Se mezclan las funciones de dirección y de control: revisar esas cuentas le toca al Contador del Grupo.",
+              "Se mezclan las funciones técnica y de control: revisar esas cuentas le toca al Contador del Grupo."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Conduce el día a día con autoridad delegada por la asamblea. El Consejo. Se reúne con frecuencia y toma la mayoría de las decisiones operativas y estratégicas del año."
           },
           {
-            "text": "La estructura de órganos entre los niveles Nacional, Regional y de Grupo de la ASC es…",
+            "text": "En el Consejo, alguien dice: «La PNDI habla de 3 tipos de órganos y este curso de 5; uno de los dos está mal». ¿Qué le respondes con la lección?",
             "options": [
-              "Simétrica: son exactamente los mismos órganos, con los mismos nombres, en cada uno de los tres niveles.",
-              "Asimétrica: las 5 funciones están en los tres niveles, pero los órganos tienen nombres distintos.",
-              "Jerárquica estricta: el grupo solo replica lo del nivel de arriba, sin órganos propios."
+              "Que los dos sirven: la PNDI usa dirección, administración y control, y en los reglamentos el de administración resulta ser dos órganos.",
+              "Que los dos sirven: la PNDI usa dirección, administración y control, y en los reglamentos el de control resulta ser dos órganos.",
+              "Que los dos sirven: la PNDI usa gobierno, operación y control, y en los reglamentos el de control resulta ser dos órganos distintos."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "En el Curso 1 te mostré una versión más sencilla, con solo 3 tipos: gobierno, operación y control. Esa versión sigue siendo válida — es la que usa la PNDI 2017."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -333,22 +337,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Una región detecta presuntas irregularidades en el manejo de recursos del nivel nacional y quiere escalarlo formalmente. ¿A qué órgano del nivel nacional debe dirigir su queja para que la tramite el órgano cuyo mandato específico es justamente vigilar la administración y el cumplimiento estatutario?",
+            "text": "Tu región quiere postular a una dirigente a la Comisión Nacional de Vigilancia y Control en la Asamblea Scout Nacional. Ella pregunta cómo está conformada. ¿Qué le respondes?",
             "options": [
-              "A la Asamblea Scout Nacional, porque es la autoridad máxima del Movimiento en Colombia y cualquier queja debería empezar allí.",
-              "A la Comisión Nacional de Vigilancia y Control, que ejerce el control social sobre administración y cumplimiento estatutario.",
-              "A la Jefatura Scout Nacional, porque es el equipo ejecutivo del CSN."
+              "Son 9 miembros, elegidos de forma escalonada cada 2 años, y vigilan que el CSN y la Jefatura cumplan.",
+              "Son 7 miembros, elegidos de forma escalonada cada 2 años, y vigilan que el CSN y la Jefatura cumplan.",
+              "Son 9 miembros, elegidos todos a la vez cada 4 años, y vigilan que el CSN y la Jefatura cumplan."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "7 miembros (elegidos de forma escalonada cada 2 años). Ejerce el control social de la ASC: vigila la administración"
           },
           {
-            "text": "Una región quiere proponer un nuevo material formativo para la Línea de Adultos en el Movimiento. ¿A qué órgano del nivel nacional debe dirigir su propuesta para que entre por la vía técnica correcta?",
+            "text": "Tu región quiere que exista una política nacional nueva sobre el uso de redes sociales en los grupos. Con la pregunta de prevención de la lección, ¿a qué órgano nacional le toca?",
             "options": [
-              "Al Consejo Scout Nacional directamente, para que lo apruebe como política.",
-              "A la Dirección Nacional de Adultos en el Movimiento (DNAM), que es el equipo técnico ejecutivo bajo la Jefatura Scout Nacional.",
-              "Directamente a la Jefatura Regional, porque cada región puede aprobar sus propios materiales formativos sin pasar por lo nacional."
+              "Le toca al Consejo Scout Nacional, porque es una política nueva y no un trámite dentro de una política existente.",
+              "Le toca a la Jefatura Scout Nacional, porque es una política nueva y no un trámite dentro de una política existente.",
+              "Le toca a la Dirección Nacional que corresponda, porque es una política nueva y no un trámite dentro de una existente."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Si es política nueva → CSN. Si es trámite → Jefatura Nacional o la Dirección Nacional correspondiente."
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -434,22 +440,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Una región no tiene personería jurídica propia — opera bajo el registro de la ASC nacional. ¿Quién ejerce ahí el control fiscal-contable, según el Manual de Cargos vigente?",
+            "text": "Tu región obtuvo personería jurídica propia. En el Consejo Regional preguntan qué cambia en el control fiscal. ¿Qué les dices con la lección?",
             "options": [
-              "El Revisor Fiscal Regional, que es un cargo obligatorio en todas las regiones del país por igual.",
-              "El Contador Regional — el cargo de Revisor Fiscal no está en el manual de cargos vigente.",
-              "Nadie — el control fiscal-contable solo existe en el nivel nacional de la asociación."
+              "Que debe tener un Revisor Fiscal elegido por el Consejo Regional, porque en ese caso lo exige la ley colombiana.",
+              "Que debe tener un Revisor Fiscal elegido por el Consejo Regional, porque en ese caso lo exige el Manual de Cargos.",
+              "Que debe tener un Revisor Fiscal elegido por la Asamblea Regional, porque en ese caso lo exige la ley colombiana."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "si la región tiene personería jurídica propia, la ley colombiana exige un Revisor Fiscal elegido por la asamblea"
           },
           {
-            "text": "Un comisionado regional convoca a la sala auxiliar de la Corte de Honor para que dicte sentencia disciplinaria a un dirigente. ¿Qué le corriges?",
+            "text": "Un Comisionado Regional de Adultos convoca a la sala auxiliar de la Corte de Honor para que dicte sentencia disciplinaria a un dirigente. ¿Qué le corriges?",
             "options": [
-              "Nada, está bien — la sala auxiliar puede investigar y también dictar sentencia de forma autónoma.",
-              "La sala auxiliar apoya a la Corte, pero la sanción a un dirigente la decide la Corte de Honor Nacional.",
-              "Debió convocar directamente a la Comisión Nacional de Vigilancia y Control, no a la sala auxiliar."
+              "Que la sala, de tres adultos elegidos por el Consejo Regional, solo apoya a la Corte de Honor Nacional en lo que esta le comisione.",
+              "Que la sala, de tres adultos elegidos por la Asamblea Regional, solo apoya a la Corte de Honor Nacional en lo que esta le comisione.",
+              "Que la sala, de tres adultos elegidos por el Consejo Regional, sanciona en primera instancia, y la Corte de Honor Nacional, en apelación."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Son tres adultos que elige la Asamblea Regional por dos años, y apoyan a la Corte de Honor Nacional en lo que esta les comisione"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -535,22 +543,24 @@
         "title": "Mini-quiz Lección 6",
         "questions": [
           {
-            "text": "Un scout de la Tropa cometió una falta grave en un campamento, y el Jefe de Grupo pide por escrito que se estudie el caso. ¿Qué corresponde según el Reglamento Nacional de Grupos Scouts?",
+            "text": "Un scout de la Tropa cometió una falta grave en un campamento y el Jefe de Grupo pidió por escrito que se estudie el caso. ¿Cómo se conforma la Comisión Disciplinaria Ad-hoc?",
             "options": [
-              "Que la sancionen el Jefe de Grupo y el Jefe de Rama, porque el scout es de su rama.",
-              "Que el Consejo forme una Comisión Disciplinaria Ad-hoc de tres miembros para este caso.",
-              "Que pase directo a la Corte de Honor Nacional, que es la que juzga toda falta grave."
+              "Con tres miembros del Consejo; la preside el Vicepresidente, y ni el Presidente ni el Jefe de Grupo pueden estar en ella.",
+              "Con tres miembros del Consejo; la preside el Presidente, y ni el Vicepresidente ni el Jefe de Grupo pueden estar en ella.",
+              "Con tres miembros del Consejo; la preside el Presidente, y el Jefe de Grupo, que pidió el estudio, tiene que estar en ella."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "El Consejo la forma para cada caso con tres de sus miembros, elegidos por votación simple: uno es el Vicepresidente, que la preside; ni el Presidente del Consejo ni el Jefe de Grupo pueden estar en ella"
           },
           {
-            "text": "El Consejo de Grupo decide la asignación de los recursos del año sin convocar al Contador ni haberle avisado. Seis meses después, cuando el Contador pide los soportes, el Consejo no los tiene completos. ¿Qué falló?",
+            "text": "El Consejo de Grupo decidió la asignación de los recursos del año sin convocar al Contador. Seis meses después, cuando él pide los soportes, el Consejo no los tiene completos. ¿Qué falló, según la lección?",
             "options": [
-              "Nada — el Contador solo debe revisar al final del año, así que no necesita estar en las reuniones.",
-              "No convocar al Contador a las reuniones con temas financieros: su función es prevenir esto.",
-              "El error fue del Contador, por no haber pedido los soportes con más frecuencia."
+              "Faltó convocar al Contador a la reunión de cierre del año, para que hiciera el seguimiento y control de esas cuentas.",
+              "Faltó convocar al Contador a la Asamblea de Grupo del año, para que hiciera el seguimiento y control de esas cuentas.",
+              "Faltó convocar al Contador a las reuniones con temas financieros, para que hiciera el seguimiento y control de esas cuentas."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "convocar al Contador a todas las reuniones donde haya temas financieros relevantes evita problemas a fin de año."
           }
         ],
         "nextLabel": "Continuar a Lección 7 →"
@@ -650,22 +660,24 @@
         "title": "Mini-quiz Lección 7 — Cierre del curso",
         "questions": [
           {
-            "text": "Un padre de familia denuncia que un dirigente se llevó una plata del grupo sin reportarla. ¿A qué órgano debería escalarse primero el caso en un grupo?",
+            "text": "Un padre de familia denuncia que un dirigente se llevó dinero del grupo sin reportarlo. Con el mapa de «cuándo acudir a quién», ¿cómo sigue el caso?",
             "options": [
-              "A la Comisión Nacional de Vigilancia y Control, que es la que sanciona a los dirigentes.",
-              "Al Contador, que revisa las cuentas; si hay falta, la queja va a la Corte de Honor Nacional.",
-              "Al Jefe de Grupo, que sanciona él mismo las faltas leves y graves de sus dirigentes."
+              "Primero al Contador del Grupo, que revisa las cuentas; si hubo falta del dirigente, la decide la sala auxiliar de la región.",
+              "Primero al Contador del Grupo, que revisa las cuentas; si hubo falta del dirigente, la decide la Corte de Honor Nacional.",
+              "Primero al Consejo de Grupo, que revisa las cuentas; si hubo falta del dirigente, la decide la sala auxiliar de la región."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Si es de un adulto: la Corte de Honor Nacional, que investiga y sanciona las faltas de toda persona mayor de edad"
           },
           {
-            "text": "Si quieres proponer una modificación al Plan de Grupo, ¿a quién acudes primero?",
+            "text": "En la Manada, un lobato comete una falta leve en una salida y una mamá pide que la estudie la Comisión Disciplinaria Ad-hoc. ¿Qué le explicas con el mapa de la lección?",
             "options": [
-              "Al Consejo Scout Nacional.",
-              "Al Consejo de Grupo, que es el órgano de administración del nivel local.",
-              "A la Asamblea Scout Nacional, porque las modificaciones son políticas."
+              "Que las leves las resuelve su rama, con el Jefe de Rama y el Jefe de Grupo; la comisión es para las graves y muy graves.",
+              "Que las leves las resuelve su rama, con el Jefe de Rama y el Presidente del Consejo; la comisión es para las graves y muy graves.",
+              "Que las leves las resuelve el Consejo, con el Jefe de Rama y el Presidente del Consejo; la comisión es para las graves y muy graves."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Si la falta es de un niño o joven: las leves las resuelve su rama, con el Jefe de Rama y el Jefe de Grupo; las graves y muy graves, la Comisión Disciplinaria Ad-hoc del grupo"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

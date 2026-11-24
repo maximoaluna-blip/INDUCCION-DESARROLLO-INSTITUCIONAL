@@ -3,7 +3,7 @@
   "title": "La Política PNDI: Marco y Principios",
   "subtitle": "Curso 2 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Una política no es un papel para enmarcar — es la brújula que usas cuando el camino se bifurca. En ~30 minutos vas a recorrer los 4 fundamentos, los 7 principios y los 3 sujetos de la Política Nacional de Desarrollo Institucional con casos concretos del grupo scout, no con definiciones de manual. Al final saldrás con una brújula personal: un principio elegido por ti para guiar tu próximo dilema institucional.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-11-23",
   "icon": "📜",
   "duration": "30 minutos",
   "level": 1,
@@ -149,22 +149,24 @@
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "En el consejo de grupo de Andrés se decide hacer un campamento. Definen objetivos, programa, presupuesto y permisos, todo por escrito. Pero el día del campamento descubren que nadie convocó al tesorero para firmar la salida de plata. ¿Qué acción de la PNDI les falló?",
+            "text": "En el grupo, el consejo acordó por escrito que el acta se firma antes de cerrar cada reunión. Seis meses después, el libro tiene tres reuniones sin acta. Un consejero dice: «nos falló una de las tres acciones que nombra la PNDI». ¿Qué le respondes según la lección?",
             "options": [
-              "Identificar — no se dieron cuenta de que necesitaban un campamento.",
-              "Definir — no acordaron cómo se hace un campamento.",
-              "Cumplir — acordaron el procedimiento, pero no lo ejecutaron."
+              "Falló cumplir, que sí nombra la PNDI: su Propósito dice identificar, definir y cumplir.",
+              "Falló definir, que sí nombra la PNDI: su Propósito dice identificar, definir y cumplir.",
+              "Falló cumplir, que no nombra la PNDI: su Propósito dice identificar, definir y articular."
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "En su Propósito, la PNDI señala tres acciones — identificar, definir y articular. Este curso agrega una cuarta, cumplir, porque de nada sirve identificar, definir y articular si al final no se hace lo acordado."
           },
           {
-            "text": "Un papá pregunta en la reunión: “¿por qué el grupo cobra $45.000 de cuota si en el reglamento no dice nada de esa cifra?” El consejero responde citando primero la Política (por qué se cobra: sostener el programa) y después el reglamento (cómo se cobra: fecha, medio, exenciones). Según la distinción de esta lección, ¿qué relación hay entre ambos documentos?",
+            "text": "Al ordenar sus documentos, el consejo tiene tres frases: «cuidamos a los chicos», «todo dirigente cumple A Salvo del Peligro» y «este año capacitamos a 8 dirigentes nuevos». ¿Qué lectura coincide con la lección?",
             "options": [
-              "El reglamento manda sobre la política, porque es un documento más reciente y mucho más detallado.",
-              "La política explica el porqué del cobro; el reglamento fija el cómo — son complementarios.",
-              "Son lo mismo: si el reglamento no dice la cifra, la política tampoco puede exigirla."
+              "La tercera va en el reglamento, y de las tres la que da sentido a las otras dos es la política.",
+              "La tercera va en el plan, y de las tres la que da sentido a las otras dos es la política.",
+              "La tercera va en el reglamento, y de las tres la que da sentido a las otras dos es el plan."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "El plan dice “este año capacitamos a 8 dirigentes nuevos”. Las tres se necesitan, pero la política es la que da sentido a las otras dos."
           }
         ],
         "nextLabel": "Continuar a Lección 3 →"
@@ -288,22 +290,24 @@
         "title": "Mini-quiz Lección 3",
         "questions": [
           {
-            "text": "El comisionado regional recibe en febrero la nueva ley distrital de transporte escolar para menores. Lleva el tema a tres consejos regionales seguidos y nadie le presta atención. En mayo, la región pierde un encuentro porque ningún grupo cumplía la nueva norma. ¿Qué fundamento del DI dejó de operar en la región?",
+            "text": "En febrero, una consejera regional advierte que cambió la norma distrital de transporte para menores. Lo plantea en tres consejos seguidos y nadie le presta atención. En mayo, la región pierde un encuentro porque ningún grupo cumplía la norma nueva. ¿Qué fundamento del DI dejó de operar?",
             "options": [
-              "Democracia — no se votó la nueva ley.",
-              "Entorno y Vigencia — no se leyó el cambio del entorno a tiempo.",
-              "Orientación a Resultados e Impacto — no se midió el impacto."
+              "Dinamismo y Flexibilidad: la región no leyó a tiempo el cambio de afuera ni se ajustó.",
+              "Entorno y Vigencia: la región no leyó a tiempo el cambio de afuera ni se ajustó.",
+              "Prospectiva: la región no leyó a tiempo el cambio de afuera ni se ajustó a él."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "el grupo, la región y la nación se mantienen vigentes leyendo lo que pasa afuera — en la comunidad, en la ley, en el mundo scout — y ajustándose."
           },
           {
-            "text": "Un grupo invierte 4 años construyendo una sede propia con donaciones de las familias. Cuando alguien pregunta cuántos chicos pasaron por ahí en esos 4 años, cuántos siguen activos, cuántos crecieron en su progresión, la respuesta es “no llevamos esa cuenta”. ¿Qué fundamento del DI les falló?",
+            "text": "Un grupo vota en consejo y deja acta, lee lo que pasa en el barrio y se ajusta, y mide lo que cambió en los chicos. Pero cada rama hace su propio bingo y nadie sabe cuánta plata mueve el grupo. Un consejero dice: «tenemos tres de las cuatro vigas, con eso basta». ¿Qué le respondes según la lección?",
             "options": [
-              "Democracia — la sede se decidió sin consultarlo realmente con las familias del grupo.",
-              "Entorno y Vigencia — la sede no respondió al entorno real del barrio.",
-              "Orientación a Resultados e Impacto — midieron lo invertido, pero no lo logrado."
+              "Falta Coherencia, y las otras tres vigas la compensan en parte mientras el grupo se organiza.",
+              "Falta Servicio y Apoyo, y las otras tres vigas no la compensan: el grupo necesita las cuatro.",
+              "Falta Coherencia, y las otras tres vigas no la compensan: el grupo necesita las cuatro."
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Los 4 fundamentos no son alternativas — los necesitas TODOS. Cuando uno falta, los otros tres no compensan."
           }
         ],
         "nextLabel": "Continuar a Lección 4 →"
@@ -374,22 +378,24 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Un papá del grupo se entera de que la región va a sancionar al jefe de grupo y le exige al consejo defenderlo de inmediato. Un consejero veterano propone “antes de actuar, abramos el Código de Honor y veamos qué dice el debido proceso”. ¿Qué principio del DI sostiene esa propuesta?",
+            "text": "Un papá exige que el consejo actúe esa misma noche contra un dirigente que siempre llega tarde. Una consejera propone: «antes de decidir nada, abramos el estatuto y los reglamentos vigentes». Según la síntesis de la lección, ¿qué principio aplica ella y qué le dice?",
             "options": [
-              "Colectividad y Consenso — conviene reunir primero a todo el consejo antes de responder.",
-              "Dinamismo y Flexibilidad — adáptense a la presión del papá, el momento urge.",
-              "Normatividad — primero abrir el documento vigente, después decidir."
+              "Aplica Colectividad y Consenso, que le dice dónde mirar primero antes de decidir.",
+              "Aplica Colectividad y Consenso, que le dice con quién decidir antes de votar.",
+              "Aplica Normatividad, que le dice dónde mirar primero antes de decidir nada."
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Normatividad te dice dónde mirar primero. Colectividad y Consenso te dice con quién decidir. Dinamismo y Flexibilidad te dice cuándo es momento de cambiar."
           },
           {
-            "text": "El tesorero propone, sin discutirlo con nadie, cambiar el banco del grupo a uno con menos comisión y lo hace solo. La presidenta del consejo le pide deshacer la operación y traer la propuesta a la próxima reunión. ¿Qué principio del DI defiende la posición de la presidenta?",
+            "text": "La jefa de grupo quiere trasladar el local a otra parroquia. Convocó al consejo y expuso sus razones. Según cómo explica la lección la Colectividad y Consenso, ¿cómo sigue el proceso?",
             "options": [
-              "Dinamismo y Flexibilidad — la decisión moderniza al grupo.",
-              "Colectividad y Consenso — una decisión que afecta a varios pasa primero por el consejo.",
-              "Prospectiva — hay que pensar en el grupo a 10 años, no solo en la comisión del banco."
+              "Escucha objeciones y busca alternativas; con el consenso cerca, vota, y si gana 4 a 3 cuida a los tres que perdieron.",
+              "Escucha objeciones y busca alternativas; con el consenso cerca, vota, y si queda 4 a 3 aplaza y busca más alternativas.",
+              "Vota apenas expone razones, para medir posiciones; luego escucha objeciones y busca alternativas con los que perdieron."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "solo cuando el consenso está cerca, pasa a la votación. Si gana 4 a 3, sabe que tiene que cuidar a los 3 que perdieron — no son enemigos, son consejeros que pensaron distinto."
           }
         ],
         "nextLabel": "Continuar a Lección 5 →"
@@ -473,22 +479,24 @@
         "title": "Mini-quiz Lección 5",
         "questions": [
           {
-            "text": "Una Comunidad de Nómadas Scout va a planear su proyecto anual de servicio comunitario. ¿Qué principio del DI debería guiar al equipo de jefatura a involucrar formalmente a los propios nómadas en la elección del proyecto, los aliados y los plazos?",
+            "text": "Un consejero prepara un encuentro sobre «los principios que mueven al grupo hacia adelante, no solo lo ordenan» y debe abrirlo con uno de los que la lección pone en ese grupo. ¿Cuál elige?",
             "options": [
-              "Prospectiva — porque hay que pensar el servicio comunitario a 10 años vista y no solo a un año.",
-              "Coherencia — se trata de alinear el discurso y la acción de todo el equipo.",
-              "Participación Juvenil — la decisión la moldean los propios jóvenes, no solo los adultos."
+              "Dinamismo y Flexibilidad, porque la lección lo cuenta entre los que proyectan al grupo hacia el futuro.",
+              "Normatividad, porque la lección lo cuenta entre los que proyectan al grupo hacia el futuro.",
+              "Coherencia, porque la lección lo cuenta entre los que proyectan al grupo hacia el futuro."
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Los 4 principios restantes — Aspiracional y Transformacional, Coherencia, Prospectiva, Participación Juvenil — son los que mueven al grupo hacia adelante, no solo lo ordenan."
           },
           {
-            "text": "En la asamblea anual, un grupo aprueba la frase “somos un grupo que protege a los más pequeños”. Pero ese año ningún consejero hizo el curso de A Salvo del Peligro y el grupo no tiene un protocolo escrito de protección. ¿Qué principio del DI no se está cumpliendo?",
+            "text": "El Consejo de Grupo va a definir el tema del próximo campamento de tropa. Según cómo aplica la lección el principio de Participación Juvenil, ¿cómo debería hacerse?",
             "options": [
-              "Coherencia — el grupo prometió algo que no está en condiciones reales de cumplir.",
-              "Normatividad — la asamblea aprobó una frase que no está en ningún documento oficial.",
-              "Prospectiva — el protocolo es para el futuro, no urge."
+              "Que el equipo de jefatura proponga primero tres temas, y que las patrullas elijan uno de ellos en asamblea.",
+              "Que el equipo de jefatura escuche primero a las patrullas, y que esa voz moldee lo que decida el Consejo.",
+              "Que el equipo de jefatura escuche primero a las familias, y que luego las patrullas moldeen los detalles."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El Consejo de Grupo va a decidir el tema del próximo campamento de tropa. ¿Lo decide el equipo de jefatura adulto? El Principio dice: escuchen a la patrulla primero."
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -591,22 +599,24 @@
         "title": "Mini-quiz Lección 6 — Cierre del curso",
         "questions": [
           {
-            "text": "En la Asamblea Regional, un consejero de un grupo pequeño dice: “la Participación Juvenil es tema del Grupo, porque ahí están los chicos. En la Región y en la Nación eso ya es cosa de adultos.” Según lo que viste en esta lección, ¿qué le respondes?",
+            "text": "En la Asamblea Regional, un consejero dice que la PNDI «es cosa del grupo». Otro le muestra cómo cambia la escala de un mismo principio, la Normatividad, entre el grupo y la nación. ¿Qué ejemplo coincide con la lección?",
             "options": [
-              "Tiene razón: a nivel Región y Nación las decisiones son técnicas y no requieren voz juvenil.",
-              "El principio aplica en los tres sujetos, solo que con mecanismos distintos en cada uno.",
-              "Solo aplica a nivel Nacional, porque ahí se escriben las políticas que afectan a los jóvenes."
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, la Asamblea Scout Nacional (ASN) crea y modifica los reglamentos.",
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Consejo Scout Nacional (CSN) crea y modifica los reglamentos.",
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Jefe Scout Nacional (JSN) crea y modifica los reglamentos."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Normatividad en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el CSN crea, modifica y publica los reglamentos que todos van a aplicar."
           },
           {
-            "text": "Estás en una reunión y surge un dilema institucional inesperado (dos dirigentes en desacuerdo sobre si suspender una salida por lluvia). No tienes tiempo de repasar los 7 principios uno por uno. ¿Para qué te sirve, en ese momento, haber elegido de antemano tu brújula personal?",
+            "text": "Antes de una reunión difícil, tres consejeros cuentan cómo llenaron la plantilla de su brújula personal. ¿Quién la armó como propone la lección?",
             "options": [
-              "Para poder recitarla y demostrar que conoces la PNDI mejor que los demás del consejo.",
-              "Para tener un criterio de arranque que te permita actuar rápido en el momento.",
-              "Para evitar tener que consultar con el consejo, porque ya tendrías la respuesta."
+              "«Elegí un fundamento como mi criterio primero, para actuar rápido sin dejar de lado los demás.»",
+              "«Elegí un fundamento como mi criterio único, para no dudar cuando el consejo se divida.»",
+              "«Elegí un principio como mi criterio primero, para actuar rápido sin dejar de lado los demás.»"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "No es que los otros principios no cuenten. Es que tener un criterio primero te ayuda a actuar rápido cuando el momento lo pide."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"
