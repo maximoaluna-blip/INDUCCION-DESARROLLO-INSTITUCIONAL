@@ -3,7 +3,7 @@
   "title": "Ética e integridad: cuando lo personal entra en la decisión",
   "subtitle": "Curso 19 de la Línea Desarrollo Institucional · Nivel 4 — Transversales",
   "description": "La integridad no es no tener intereses: es ponerlos sobre la mesa antes de decidir. En este curso vas a distinguir una inhabilidad, una incompatibilidad y un conflicto de interés, reconocer qué impide llegar a un cargo y qué impide sumar otro, decidir si un regalo o una ventaja se puede recibir, y declarar un conflicto ante quien debe decidirlo.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-11-25",
   "icon": "🧭",
   "duration": "~35 min",
   "level": 4,
@@ -166,13 +166,13 @@
             },
             {
               "title": "👪 La familia de la Jefatura",
-              "description": "El cónyuge o compañero permanente, los padres, hijos, abuelos, nietos y suegros, y los hijos o padres adoptivos de quienes integran la Jefatura Nacional o Regional no pueden ser elegidos al Consejo de ese nivel para el mismo periodo (Art. 77). En el grupo, el Reglamento de Grupos pone la misma regla para la familia del Equipo de Jefatura (5.1, parágrafo cuarto).",
+              "description": "El cónyuge o compañero permanente, los padres, hijos, abuelos, nietos y suegros, y los hijos o padres adoptivos de quienes integran la Jefatura Nacional o Regional, o son directores adscritos al Consejo Scout Nacional, no pueden ser elegidos al Consejo de ese nivel para el mismo periodo (Art. 77). En el grupo, el Reglamento de Grupos pone la misma regla para la familia del Equipo de Jefatura (5.1, parágrafo cuarto).",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             },
             {
               "title": "⏳ El que acaba de salir",
-              "description": "Quien estuvo en la Jefatura Nacional o Regional necesita seis meses fuera del cargo para ser elegido al Consejo Scout Nacional o a un Consejo Regional (Art. 76).",
+              "description": "Quien estuvo en la Jefatura Nacional o Regional necesita seis meses fuera del cargo para ser elegido al Consejo Scout Nacional o a un Consejo Regional (Art. 76). Para el Consejo Scout Nacional, el Estatuto pide más: dos años sin un cargo directivo del nivel nacional (Estatuto 2025, Art. 49).",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             }
@@ -232,7 +232,7 @@
           "items": [
             {
               "title": "🏕️ Operativo o Consejo",
-              "description": "Quien tiene un cargo operativo en una rama, en la Región o en la Nación no integra el Consejo de su nivel (Art. 71), salvo el Jefe de ese nivel, que lo integra por derecho propio (Estatuto 2025; Reglamento de Grupos, 5.1.4).",
+              "description": "Quien tiene un cargo operativo en una rama, en la Región o en la Nación no integra el Consejo de su nivel (Art. 71), salvo el Jefe de ese nivel, que lo integra por derecho propio (Estatuto 2025, Arts. 19, 23 y 29; Reglamento de Grupos, 5.1.4).",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -264,7 +264,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 En corto:</strong> el núcleo familiar del Reglamento es acotado. Una prima, un tío o un cuñado están fuera de él: pueden coincidir en el mismo Consejo, y cuando se decida algo que los toque, cada uno declara su conflicto de interés. En el grupo hay un límite más: el Presidente, el Tesorero y el Jefe de Grupo no pueden ser parientes entre sí, ni siquiera primos o cuñados (Reglamento de Grupos, 5.7, parágrafo tercero)."
+          "text": "<strong>💡 En corto:</strong> el núcleo familiar del Reglamento es acotado. Una prima, un tío o un cuñado están fuera de él: pueden coincidir en el mismo Consejo, y cuando se decida algo que los toque, cada uno declara su conflicto de interés. En el grupo hay un límite más: el Presidente, el Tesorero y el Jefe de Grupo no pueden ser parientes entre sí, ni siquiera primos o cuñados (Reglamento de Grupos, 5.7, parágrafo tercero). Y si en el Reglamento de Grupos lees que el cónyuge puede ser suplente, eso ya no vale: manda el Reglamento Nacional (Art. 75)."
         },
         {
           "type": "mission-box",

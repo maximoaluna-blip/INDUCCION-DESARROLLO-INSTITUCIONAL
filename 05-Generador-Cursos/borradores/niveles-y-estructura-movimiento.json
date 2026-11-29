@@ -3,7 +3,7 @@
   "title": "Niveles y Estructura del Movimiento",
   "subtitle": "Curso 3 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Aterriza la estructura completa del Movimiento Scout: 5 niveles (Mundial, Interamericano, Nacional, Regional, Local) con su arquitectura de órganos por nivel. Importante: la estructura es asimétrica — no se replica el mismo modelo de tres órganos uniformes en cada nivel.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-11-25",
   "icon": "🏗️",
   "duration": "~35 min",
   "level": 1,
@@ -203,7 +203,7 @@
             },
             {
               "title": "👁️ Control / Fiscal",
-              "description": "Vigila la legalidad y la gestión administrativa-financiera. En la ASC son la Comisión Nacional de Vigilancia y Control y, en región y grupo, el Contador. Tampoco gobierna, pero es el filtro que evita que el grupo se desvíe.",
+              "description": "Vigila la legalidad y la gestión administrativa-financiera. En la Nación son dos: la Comisión Nacional de Vigilancia y Control, que hace el control social, y la Revisoría Fiscal, que revisa las cuentas como lo pide la ley. En región y grupo, el Contador. Tampoco gobierna, pero es el filtro que evita que el grupo se desvíe.",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }
@@ -215,7 +215,7 @@
         },
         {
           "type": "info-box",
-          "text": "⚠️ <strong>La estructura es asimétrica entre niveles.</strong> No esperes encontrar los 5 órganos con los mismos nombres en cada nivel. En la práctica vigente:<br>• <strong>Nacional:</strong> los 5 tipos están todos representados con nombre propio, incluida la Comisión Nacional de Vigilancia y Control.<br>• <strong>Regional:</strong> el de disciplina es la “sala auxiliar de la Corte de Honor” (Reglamento Nacional 2026, Art. 187; antes se llamaba Capítulo Regional); el control fiscal-contable lo ejerce el <strong>Contador Regional</strong> (el cargo de Revisor Fiscal no está vigente en el manual de cargos actual — salvo que la región tenga personería jurídica propia: entonces tiene Revisor Fiscal, Reglamento Nacional, Art. 130).<br>• <strong>Grupo:</strong> la “investigación” es la Comisión Disciplinaria Ad-hoc (no permanente); el control fiscal-contable lo ejerce el <strong>Contador de Grupo</strong> (el cargo de Fiscal tampoco está vigente hoy)."
+          "text": "⚠️ <strong>La estructura es asimétrica entre niveles.</strong> No esperes encontrar los 5 órganos con los mismos nombres en cada nivel. En la práctica vigente:<br>• <strong>Nacional:</strong> los 5 tipos están todos representados con nombre propio; el de control, con dos: la Comisión Nacional de Vigilancia y Control y la Revisoría Fiscal.<br>• <strong>Regional:</strong> el de disciplina es la “sala auxiliar de la Corte de Honor” (Reglamento Nacional 2026, Art. 187; antes se llamaba Capítulo Regional); el control fiscal-contable lo ejerce el <strong>Contador Regional</strong> (el Revisor Fiscal no aparece en el manual de cargos actual). Si la región tiene personería jurídica propia, tiene <strong>además</strong> un Revisor Fiscal (Reglamento Nacional, Art. 130): no reemplaza al Contador.<br>• <strong>Grupo:</strong> la “investigación” es la Comisión Disciplinaria Ad-hoc (no permanente); el control fiscal-contable lo ejerce el <strong>Contador de Grupo</strong> (el cargo de Fiscal tampoco está vigente hoy)."
         },
         {
           "type": "paragraph",
@@ -260,7 +260,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>A nivel nacional, la ASC opera con <strong>Asamblea Scout Nacional, Consejo Scout Nacional, Jefatura Scout Nacional, Corte de Honor Nacional y Comisión Nacional de Vigilancia y Control</strong>. Los 5 tipos de órgano están con nombre propio."
+          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>A nivel nacional, la ASC opera con <strong>Asamblea Scout Nacional, Consejo Scout Nacional, Jefatura Scout Nacional, Corte de Honor Nacional y Comisión Nacional de Vigilancia y Control</strong>. Los 5 tipos de órgano están con nombre propio. Además, la <strong>Revisoría Fiscal</strong> revisa las cuentas, como lo pide la ley."
         },
         {
           "type": "paragraph",
@@ -271,13 +271,13 @@
           "items": [
             {
               "title": "🏛️ Dirección — Asamblea Scout Nacional",
-              "description": "La máxima autoridad de la ASC. Reúne a delegados de todas las regiones y aprueba el Estatuto, el Plan Estratégico, los Reglamentos y elige al Consejo Scout Nacional. Se reúne en forma ordinaria una vez al año, en marzo (Estatuto, Art. 37).",
+              "description": "La máxima autoridad de la ASC. Reúne a delegados de todas las regiones; aprueba las reformas del Estatuto, el Plan Estratégico, el presupuesto y los estados financieros, y elige al Consejo Scout Nacional, a la Corte de Honor, a la Comisión Nacional de Vigilancia y Control y al Revisor Fiscal. Los reglamentos no pasan por ella: los dicta el Consejo Scout Nacional. Se reúne en forma ordinaria una vez al año, en marzo (Estatuto, Art. 37).",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             },
             {
               "title": "⚙️ Administración — Consejo Scout Nacional (CSN)",
-              "description": "En receso de la Asamblea, es la autoridad máxima. Dirige la asociación según los reglamentos y las decisiones de la Asamblea. Emite los Acuerdos y Resoluciones que rigen la ASC entre una Asamblea y la siguiente — por ejemplo, los reglamentos operativos y las políticas nacionales que no requieren pasar por la Asamblea.",
+              "description": "En receso de la Asamblea, es la autoridad máxima. Dirige la asociación según los reglamentos y las decisiones de la Asamblea. Emite los Acuerdos y Resoluciones que rigen la ASC entre una Asamblea y la siguiente. Dictar los reglamentos y las políticas nacionales es tarea suya, y solo suya (Estatuto, Art. 55.1).",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -289,13 +289,13 @@
             },
             {
               "title": "⚖️ Investigación/Disciplina — Corte de Honor Nacional",
-              "description": "Órgano ético-disciplinario. Investiga conductas que afecten el honor scout y las normas. Tramita los procesos disciplinarios formales del nivel nacional. Aplica el Código de Honor, Disciplinario y de Conducta (Resolución C.S.N. N° 004-22).",
+              "description": "Órgano ético-disciplinario. Investiga conductas que afecten el honor scout y las normas. Tramita los procesos disciplinarios de los adultos de todos los niveles: grupo, región y nación (Estatuto, Art. 62). Aplica el Código de Honor, Disciplinario y de Conducta (Resolución C.S.N. N° 004-22).",
               "color": "#fce4ec",
               "borderColor": "#e91e63"
             },
             {
               "title": "👁️ Control — Comisión Nacional de Vigilancia y Control",
-              "description": "7 miembros (elegidos de forma escalonada cada 2 años). Ejerce el control social de la ASC: vigila la administración, vela por el cumplimiento de obligaciones estatutarias y reglamentarias por parte de los asociados. (Nota: la PNDI 2017 todavía lo nombra “Comité de Control y Vigilancia”; la nomenclatura vigente es “Comisión”.)",
+              "description": "7 miembros (elegidos de forma escalonada cada 2 años). Ejerce el control social de la ASC: vigila la administración, vela por el cumplimiento de obligaciones estatutarias y reglamentarias por parte de los asociados. (Nota: la PNDI 2017 todavía lo nombra “Comité de Control y Vigilancia”; la nomenclatura vigente es “Comisión”.) A su lado está la <strong>Revisoría Fiscal</strong>: un contador público que la Asamblea elige cada año y que revisa las cuentas de la ASC (Estatuto, Art. 77).",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }
@@ -312,13 +312,13 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 Importante:</strong> las Direcciones Nacionales — <strong>DNAM</strong> (Dirección Nacional de Adultos en el Movimiento), <strong>DNDI</strong> (Dirección Nacional de Desarrollo Institucional) y <strong>DNPJ</strong> (Dirección Nacional de Programa de Jóvenes) — dependen de la Jefatura Scout Nacional. Son los equipos técnicos que conducen cada línea estratégica. Esta línea formativa que estás haciendo se construye desde la DNDI."
+          "text": "<strong>💡 Importante:</strong> las Direcciones Nacionales — <strong>DNAM</strong> (Dirección Nacional de Adultos en el Movimiento), <strong>DNDI</strong> (Dirección Nacional de Desarrollo Institucional) y <strong>DNPJ</strong> (Dirección Nacional de Programa de Jóvenes) — y la de Comunicaciones dependen de la Jefatura Scout Nacional. Son los equipos técnicos que conducen cada línea estratégica. Esta línea formativa se apoya en la Política Nacional de Desarrollo Institucional, que es el terreno de la DNDI."
         },
         {
           "type": "policy-quote",
           "label": "📋 Ver definición oficial del CSN",
           "text": "El Consejo Scout Nacional es el máximo órgano de dirección y gobierno de la Asociación Scouts de Colombia, cuando la Asamblea Scout Nacional no está en sesión. Como cuerpo colegiado, es responsable de dirigir y administrar los asuntos de la Asociación, de conformidad con el presente Estatuto y la normativa interna y externa aplicable.",
-          "source": "Estatuto Nacional 2025, Artículo 47 — Definición (Acuerdo del Consejo Scout Nacional; p. 26 del PDF)"
+          "source": "Estatuto Nacional 2025, Artículo 47 — Definición (p. 26 del PDF)"
         },
         {
           "type": "heading",
@@ -384,7 +384,7 @@
           "items": [
             {
               "title": "🏛️ Dirección — Asamblea Regional",
-              "description": "Reúne a delegados de los grupos de la región. Aprueba el Plan Regional, elige al Consejo Regional y a representantes a la Asamblea Nacional.",
+              "description": "Reúne a delegados de los grupos de la región. Aprueba los estados financieros y el presupuesto, evalúa la gestión del Consejo Regional, lo elige y elige a los delegados a la Asamblea Nacional.",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             },
@@ -408,7 +408,7 @@
             },
             {
               "title": "👁️ Control — Contador Regional",
-              "description": "Ejerce el control fiscal-contable de la región: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de Cargos y Perfiles). ⚠️ Excepción legal: si la región tiene <strong>personería jurídica propia</strong>, la ley colombiana exige un <strong>Revisor Fiscal elegido por la asamblea</strong> — verifica si tu región está en ese caso.",
+              "description": "Ejerce el control fiscal-contable de la región: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de Cargos y Perfiles). ⚠️ Ojo: si la región tiene <strong>personería jurídica propia</strong>, tiene <strong>además</strong> un <strong>Revisor Fiscal, que elige la Asamblea Regional</strong> (Reglamento Nacional, Art. 130; Reglamento de Regiones, 4.3.7) — verifica si tu región está en ese caso.",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }
@@ -416,7 +416,7 @@
         },
         {
           "type": "info-box",
-          "text": "⚠️ <strong>Sobre el Revisor Fiscal Regional:</strong> el Reglamento Nacional de Regiones Scout (Art. 1.20.5) todavía lo menciona por escrito, pero el Acuerdo CSN 558/2023 suspendió esa disposición y el cargo no aparece en el Manual de Cargos y Perfiles vigente — no es el control operativo por defecto. La única excepción real es legal, no scout: una región con personería jurídica propia sí debe tener Revisor Fiscal por mandato de la ley colombiana."
+          "text": "⚠️ <strong>Sobre el Revisor Fiscal Regional:</strong> el Reglamento Nacional de Regiones Scout (Art. 1.20.5) y el Estatuto (Art. 22) lo mencionan, pero el cargo no aparece en el Manual de Cargos y Perfiles vigente; por eso, en el día a día, el control lo lleva el Contador Regional. Una región con personería jurídica propia sí tiene Revisor Fiscal, además del Contador: el Reglamento Nacional (Art. 130) le pide registrarlo."
         },
         {
           "type": "heading",
@@ -442,12 +442,12 @@
           {
             "text": "Tu región obtuvo personería jurídica propia. En el Consejo Regional preguntan qué cambia en el control fiscal. ¿Qué les dices con la lección?",
             "options": [
-              "Que debe tener un Revisor Fiscal elegido por el Consejo Regional, porque en ese caso lo exige la ley colombiana.",
-              "Que debe tener un Revisor Fiscal elegido por el Consejo Regional, porque en ese caso lo exige el Manual de Cargos.",
-              "Que debe tener un Revisor Fiscal elegido por la Asamblea Regional, porque en ese caso lo exige la ley colombiana."
+              "Que, además del Contador Regional, debe tener un Revisor Fiscal, que elige el Consejo Regional.",
+              "Que el Revisor Fiscal reemplaza al Contador Regional, y que lo elige la Asamblea Regional.",
+              "Que, además del Contador Regional, debe tener un Revisor Fiscal, que elige la Asamblea Regional."
             ],
             "correctIndex": 2,
-            "evidencia": "si la región tiene personería jurídica propia, la ley colombiana exige un Revisor Fiscal elegido por la asamblea"
+            "evidencia": "si la región tiene personería jurídica propia, tiene además un Revisor Fiscal, que elige la Asamblea Regional"
           },
           {
             "text": "Un Comisionado Regional de Adultos convoca a la sala auxiliar de la Corte de Honor para que dicte sentencia disciplinaria a un dirigente. ¿Qué le corriges?",
@@ -519,7 +519,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>Por nivel, el órgano de control y el órgano de disciplina son distintos:</strong><br>🏛️ <strong>Nacional</strong> → Comisión Nacional de Vigilancia y Control (control) + Corte de Honor Nacional (disciplina).<br>🏘️ <strong>Regional</strong> → Contador Regional (control), salvo región con personería jurídica propia (ahí, Revisor Fiscal) + sala auxiliar de la Corte de Honor (disciplina, en apoyo de la Corte de Honor Nacional).<br>🏠 <strong>Grupo</strong> → Contador de Grupo (control) + Comisión Disciplinaria Ad-hoc (disciplina de niños y jóvenes, solo cuando se convoca; las faltas de los adultos van a la Corte de Honor Nacional)."
+          "text": "<strong>Por nivel, el órgano de control y el órgano de disciplina son distintos:</strong><br>🏛️ <strong>Nacional</strong> → Comisión Nacional de Vigilancia y Control y Revisoría Fiscal (control) + Corte de Honor Nacional (disciplina).<br>🏘️ <strong>Regional</strong> → Contador Regional (control) y, si la región tiene personería jurídica propia, además Revisor Fiscal + sala auxiliar de la Corte de Honor (disciplina, en apoyo de la Corte de Honor Nacional).<br>🏠 <strong>Grupo</strong> → Contador de Grupo (control) + Comisión Disciplinaria Ad-hoc (disciplina de niños y jóvenes, solo cuando se convoca; las faltas de los adultos van a la Corte de Honor Nacional)."
         },
         {
           "type": "heading",
@@ -599,7 +599,7 @@
         },
         {
           "type": "mission-box",
-          "text": "<strong>📌 Tu mapa institucional — Nivel Regional:</strong><br>• Jefe Scout Regional: __________<br>• Presidente del Consejo Regional: __________<br>• Contador Regional (o Revisor Fiscal, si tu región tiene personería jurídica propia): __________<br>• Comisionado Regional de Desarrollo Institucional: __________<br>• Tu consejero regional (si aplica): __________"
+          "text": "<strong>📌 Tu mapa institucional — Nivel Regional:</strong><br>• Jefe Scout Regional: __________<br>• Presidente del Consejo Regional: __________<br>• Contador Regional: __________<br>• Revisor Fiscal (solo si tu región tiene personería jurídica propia): __________<br>• Comisionado Regional de Desarrollo Institucional: __________<br>• Tu consejero regional (si aplica): __________"
         },
         {
           "type": "mission-box",
@@ -621,19 +621,19 @@
             },
             {
               "title": "⚖️ Conflicto entre personas o falta disciplinaria",
-              "description": "Si la falta es de un niño o joven: las leves las resuelve su rama, con el Jefe de Rama y el Jefe de Grupo; las graves y muy graves, la Comisión Disciplinaria Ad-hoc del grupo (y si se apela su fallo, la Corte de Honor Nacional). Si es de un adulto: la Corte de Honor Nacional, que investiga y sanciona las faltas de toda persona mayor de edad (Estatuto, Art. 62).",
+              "description": "Si la falta es de un niño o joven: las leves las resuelve su rama, con el Jefe de Rama y el Jefe de Grupo; las graves y muy graves, la Comisión Disciplinaria Ad-hoc del grupo (y si se apela su fallo, la Corte de Honor Nacional). Si es de un adulto: la Corte de Honor Nacional, que investiga y sanciona las faltas de toda persona mayor de edad (Estatuto, Art. 62). Eso incluye a los Rovers mayores de edad.",
               "color": "#fce4ec",
               "borderColor": "#e91e63"
             },
             {
               "title": "👁️ Sospecha de irregularidad financiera o administrativa",
-              "description": "Contador del nivel (grupo o región) → Comisión Nacional de Vigilancia y Control (nivel nacional).",
+              "description": "Contador del nivel (grupo o región) → Comisión Nacional de Vigilancia y Control o Revisoría Fiscal (nivel nacional).",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             },
             {
               "title": "🏛️ Propuesta política o cambio de fondo",
-              "description": "Asamblea o Consejo del nivel — depende de la magnitud. Las políticas las define el CSN; los planes operativos los aprueba el Consejo correspondiente.",
+              "description": "Asamblea o Consejo del nivel — depende de la magnitud. Las políticas nacionales las define el CSN, y también aprueba los planes operativos de la Nación. En el grupo, el Plan de Grupo lo aprueban el Consejo y la Asamblea (Reglamento de Grupos, 5.6.2 y 4.3.1).",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             }

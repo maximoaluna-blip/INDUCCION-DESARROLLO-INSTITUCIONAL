@@ -3,7 +3,7 @@
   "title": "La Política PNDI: Marco y Principios",
   "subtitle": "Curso 2 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Una política no es un papel para enmarcar — es la brújula que usas cuando el camino se bifurca. En ~30 minutos vas a recorrer los 4 fundamentos, los 7 principios y los 3 sujetos de la Política Nacional de Desarrollo Institucional con casos concretos del grupo scout, no con definiciones de manual. Al final saldrás con una brújula personal: un principio elegido por ti para guiar tu próximo dilema institucional.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-11-25",
   "icon": "📜",
   "duration": "30 minutos",
   "level": 1,
@@ -43,7 +43,7 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "<strong>Lección 2 —</strong> ¿Para qué sirve una política? + las 4 acciones de la PNDI",
+            "<strong>Lección 2 —</strong> ¿Para qué sirve una política? + las 3 acciones de la PNDI (y 1 que añade el curso)",
             "<strong>Lección 3 —</strong> Los 4 fundamentos del DI",
             "<strong>Lección 4 —</strong> Los 7 principios — Parte 1 (Normatividad, Colectividad y Consenso, Dinamismo y Flexibilidad)",
             "<strong>Lección 5 —</strong> Los 7 principios — Parte 2 (Aspiracional, Coherencia, Prospectiva, Participación Juvenil)",
@@ -58,7 +58,7 @@
     },
     {
       "id": 2,
-      "title": "Lección 2 — ¿Para qué sirve una política? + las 4 acciones de la PNDI",
+      "title": "Lección 2 — ¿Para qué sirve una política? + las 3 acciones de la PNDI (y 1 que añade el curso)",
       "emoji": "🧭",
       "navLabel": "L2",
       "sections": [
@@ -119,7 +119,7 @@
             },
             {
               "title": "🔗 Articular",
-              "description": "Conectar lo que hacemos con el plan de la región, el nacional y el mundial. <em>Ejemplo: “nuestro campamento aporta a una prioridad del plan nacional”.</em>",
+              "description": "Conectar los ámbitos entre sí —y con el plan de la región y la nación— para que todos empujen hacia la Misión. <em>Ejemplo: “nuestro campamento aporta a una prioridad del plan nacional”.</em>",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -266,7 +266,7 @@
           "items": [
             {
               "title": "✅ Grupo cumple",
-              "description": "Al cerrar el año, el Grupo <em>“Bosque”</em> no presenta solo cuántas actividades hizo. Presenta cuántos chicos avanzaron en su progresión, cuántas familias se sumaron y cuántas se retiraron, cuántos rovers están aún en el movimiento al cumplir 22, y qué dijeron las encuestas a padres. El consejo decide qué ajustar para el año siguiente."
+              "description": "Al cerrar el año, el Grupo <em>“Bosque”</em> no presenta solo cuántas actividades hizo. Presenta cuántos chicos avanzaron en su progresión, cuántas familias se sumaron y cuántas se retiraron, cuántos jóvenes que terminaron el Clan siguen en el Movimiento como adultos, y qué dijeron las encuestas a padres. El consejo decide qué ajustar para el año siguiente."
             },
             {
               "title": "❌ Grupo viola",
@@ -321,7 +321,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>Los principios son los <strong>criterios para decidir cuando no hay regla clara</strong>. Acá vienen los tres primeros: Normatividad, Colectividad y Consenso, Dinamismo y Flexibilidad."
+          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>En este curso usamos los principios como <strong>criterios para decidir cuando la regla no alcanza</strong>. Acá vienen los tres primeros: Normatividad, Colectividad y Consenso, Dinamismo y Flexibilidad."
         },
         {
           "type": "paragraph",
@@ -334,11 +334,11 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Lo que dice:</strong> primero, lo que está escrito en la ley civil, en el estatuto, en los reglamentos y acuerdos vigentes. Cuando dudas, abres el documento."
+          "text": "<strong>Lo que dice la PNDI:</strong> la política se construyó apoyándose en las normas mundiales, regionales y nacionales que ya existían, después de evaluarlas. <strong>Llevado a tu grupo:</strong> antes de decidir, mira qué dicen el Estatuto, los reglamentos y los acuerdos vigentes. Cuando dudas, abres el documento."
         },
         {
           "type": "paragraph",
-          "text": "<strong>Caso:</strong> un consejero quiere expulsar a un dirigente porque <em>“siempre llega tarde”</em>. ¿Se puede? El <strong>Código de Honor, Disciplinario y de Conducta</strong> (Resolución C.S.N. N° 004-22 de 2022) dice que las sanciones siguen un debido proceso: amonestación verbal → escrita → suspensión → expulsión, con derecho a ser oído. <strong>No se puede saltar al final.</strong> El principio de Normatividad protege tanto al dirigente como al grupo."
+          "text": "<strong>Caso:</strong> un consejero quiere expulsar a un dirigente porque <em>“siempre llega tarde”</em>. ¿Se puede? Si abres las normas, encuentras dos cosas. Primero, <strong>al consejo no le toca sancionar a un adulto</strong>: eso lo hace la <strong>Corte de Honor Nacional</strong>, y el consejo —o cualquier miembro— lo que puede hacer es presentarle una queja. Segundo, el <strong>Código de Honor, Disciplinario y de Conducta</strong> (Resolución C.S.N. N° 004-22 de 2022) dice que la sanción depende de <strong>qué tan grave es la falta</strong>, y que el dirigente tiene derecho a defenderse antes de que se decida. Llegar tarde no es lo mismo que poner en riesgo a un chico, y no se sanciona igual. El principio de Normatividad protege tanto al dirigente como al grupo."
         },
         {
           "type": "heading",
@@ -347,7 +347,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Lo que dice:</strong> las decisiones que afectan a varios se toman entre los afectados, buscando el mayor consenso posible antes de votar."
+          "text": "<strong>Lo que dice la PNDI:</strong> las propuestas se consultan en todo el país con los representantes de cada nivel, para decidir entre todos si sirven y construirlas por consenso. <strong>Llevado a tu grupo:</strong> lo que afecta a varios se decide con ellos, buscando el mayor acuerdo posible antes de votar."
         },
         {
           "type": "paragraph",
@@ -435,7 +435,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Lo que dice:</strong> lo que decimos, lo que hacemos y lo que decidimos tienen que apuntar al mismo lado. Cuando hay incoherencia, los chicos y las familias la detectan primero."
+          "text": "<strong>Lo que dice la PNDI:</strong> reafirma los valores y principios del Movimiento Scout y pide vivirlos en todos los niveles. <strong>Dicho fácil:</strong> lo que decimos, lo que hacemos y lo que decidimos tienen que apuntar a esos mismos valores. Cuando hay incoherencia, los chicos y las familias la detectan primero."
         },
         {
           "type": "paragraph",
@@ -448,7 +448,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Lo que dice:</strong> las decisiones de hoy se toman pensando en lo que vendrá en 3, 5 o 10 años — no solo en este trimestre."
+          "text": "<strong>Lo que dice la PNDI:</strong> planear con visión de futuro permite saber qué esperamos lograr para cumplir la Misión y la Visión. <strong>Dicho fácil:</strong> las decisiones de hoy se toman mirando hacia dónde queremos llegar en unos años — no solo en este trimestre."
         },
         {
           "type": "paragraph",
@@ -461,11 +461,11 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Lo que dice:</strong> los jóvenes del movimiento no son solo destinatarios de las decisiones — son parte de ellas, en las formas adecuadas a su edad y madurez. La Política Nacional de Participación Juvenil (2016) y la PNPJ (2024) lo desarrollan en detalle."
+          "text": "<strong>Lo que dice:</strong> los jóvenes del movimiento no son solo destinatarios de las decisiones — son parte de ellas, en las formas adecuadas a su edad y madurez. La Política Nacional de Programa de Jóvenes (2024) lo lleva al programa: les da a los jóvenes oportunidades crecientes de participar en las decisiones de su rama, de la institución y de su comunidad."
         },
         {
           "type": "paragraph",
-          "text": "<strong>Caso:</strong> el Consejo de Grupo va a decidir el tema del próximo campamento de tropa. ¿Lo decide el equipo de jefatura adulto? El Principio dice: <strong>escuchen a la patrulla primero</strong>. La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover: el <strong>Representante Rover</strong> en la región, y el <strong>Representante Juvenil</strong> en el Consejo Scout Nacional. Esa silla existe justo para asegurar esa voz."
+          "text": "<strong>Caso:</strong> los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: <strong>escuchen a la patrulla primero</strong>. La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover, elegido por sus pares: el <strong>Miembro Juvenil del Consejo Scout Regional</strong> (los reglamentos lo llaman también <em>consejero juvenil regional</em>) y el <strong>Miembro Juvenil del Consejo Scout Nacional</strong>. Esa silla existe justo para asegurar esa voz."
         },
         {
           "type": "info-box",
@@ -489,14 +489,14 @@
             "evidencia": "Los 4 principios restantes — Aspiracional y Transformacional, Coherencia, Prospectiva, Participación Juvenil — son los que mueven al grupo hacia adelante, no solo lo ordenan."
           },
           {
-            "text": "El Consejo de Grupo va a definir el tema del próximo campamento de tropa. Según cómo aplica la lección el principio de Participación Juvenil, ¿cómo debería hacerse?",
+            "text": "Los dirigentes de la tropa van a definir el tema del próximo campamento. Según cómo aplica la lección el principio de Participación Juvenil, ¿cómo debería hacerse?",
             "options": [
-              "Que el equipo de jefatura proponga primero tres temas, y que las patrullas elijan uno de ellos en asamblea.",
-              "Que el equipo de jefatura escuche primero a las patrullas, y que esa voz moldee lo que decida el Consejo.",
-              "Que el equipo de jefatura escuche primero a las familias, y que luego las patrullas moldeen los detalles."
+              "Que los dirigentes de la tropa propongan primero tres temas, y que las patrullas elijan uno de ellos en asamblea.",
+              "Que los dirigentes de la tropa escuchen primero a las patrullas, y que esa voz moldee lo que se decida.",
+              "Que los dirigentes de la tropa escuchen primero a las familias, y que luego las patrullas moldeen los detalles."
             ],
             "correctIndex": 1,
-            "evidencia": "El Consejo de Grupo va a decidir el tema del próximo campamento de tropa. ¿Lo decide el equipo de jefatura adulto? El Principio dice: escuchen a la patrulla primero."
+            "evidencia": "los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: escuchen a la patrulla primero."
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -514,7 +514,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ya viste para qué sirve la PNDI, sus 4 acciones, sus 4 fundamentos y sus 7 principios. Falta una última pieza: <strong>a quién aplica</strong>. La PNDI menciona tres sujetos: Grupo, Región y Nación. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en una de 4 000."
+          "text": "Ya viste para qué sirve la PNDI, sus 3 acciones (más la que añadimos), sus 4 fundamentos y sus 7 principios. Falta una última pieza: <strong>a quién aplica</strong>. La PNDI menciona tres sujetos: Grupo, Región y Nación. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en la Asamblea Scout Nacional, con delegados de todo el país."
         },
         {
           "type": "heading",
@@ -526,7 +526,7 @@
           "items": [
             {
               "title": "🏠 Grupo",
-              "description": "El nivel local. <strong>Entre 20 y 80 personas, como cifra aproximada.</strong> La política aterriza en lo concreto: actas, libro contable, asambleas anuales, plan de grupo. La intuición y la confianza personal pesan mucho.",
+              "description": "El nivel local. <strong>Los niños, niñas y jóvenes, sus familias y sus dirigentes, con al menos dos ramas funcionando.</strong> La política aterriza en lo concreto: actas, libro contable, asambleas anuales, plan de grupo. La intuición y la confianza personal pesan mucho.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -538,7 +538,7 @@
             },
             {
               "title": "🏛️ Nación",
-              "description": "El nivel doctrinal y estratégico. Donde se elaboran las políticas, se aprueba el Plan Estratégico y se vigila el sistema completo. <strong>Comisión Nacional de Vigilancia y Control + Corte de Honor Nacional</strong> como órganos de control. Hoy se llama Comisión Nacional de Vigilancia y Control. Si alguna vez abres la PNDI 2017 en PDF, vas a ver que la llama “Comité de Control y Vigilancia” — es el mismo organismo, cambió de nombre.",
+              "description": "El nivel doctrinal y estratégico. Donde se elaboran las políticas, se aprueba el Plan Estratégico y se vigila el sistema completo. <strong>Comisión Nacional de Vigilancia y Control + Corte de Honor Nacional</strong> como órganos de control. Hoy se llama Comisión Nacional de Vigilancia y Control. Si alguna vez abres la PNDI 2017, vas a ver que a veces la llama “Comité de Control y Vigilancia” — es el mismo organismo con su nombre anterior.",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             }
@@ -552,9 +552,9 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "<strong>Democracia</strong> en el grupo: votación en consejo de 7 personas con discusión cara a cara. En la nación: Asamblea Scout Nacional con cientos de delegados y reglamento de votaciones formal.",
+            "<strong>Democracia</strong> en el grupo: votación en consejo de 7 personas con discusión cara a cara. En la nación: Asamblea Scout Nacional con cien delegados con voto, de todas las regiones, y reglas de votación formales.",
             "<strong>Normatividad</strong> en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el CSN crea, modifica y publica los reglamentos que todos van a aplicar.",
-            "<strong>Participación Juvenil</strong> en el grupo: el Representante Rover del grupo lleva voz de los scouts y rovers a las decisiones. En la nación: la PNPJ 2024 ordena cuotas de participación de jóvenes en órganos asesores."
+            "<strong>Participación Juvenil</strong> en el grupo: un Rover, elegido por los Rovers del grupo, se sienta en el Consejo de Grupo con voz y voto (el Estatuto lo llama <em>consejero juvenil</em>). En la nación: el Consejo Scout Nacional tiene un asiento con voz y voto para el Miembro Juvenil, un joven mayor de edad elegido por sus pares."
           ]
         },
         {
@@ -626,7 +626,7 @@
   "achievements": [
     {
       "id": "achievement-1",
-      "name": "Domino las 4 acciones",
+      "name": "Domino las acciones de la PNDI",
       "emoji": "🧭",
       "unlockOnModule": 2
     },
@@ -663,6 +663,6 @@
   ],
   "certificate": {
     "courseName": "LA POLÍTICA PNDI: MARCO Y PRINCIPIOS",
-    "description": "ha completado el Curso 2 del Nivel 1 — Fundamentación de la Línea Desarrollo Institucional, distinguiendo política, reglamento y plan, dominando las 4 acciones de la PNDI, los 4 fundamentos del Desarrollo Institucional, los 7 principios y los 3 sujetos de aplicación, y formulando una brújula personal para guiar sus próximas decisiones institucionales"
+    "description": "ha completado el Curso 2 del Nivel 1 — Fundamentación de la Línea Desarrollo Institucional, distinguiendo política, reglamento y plan, dominando las tres acciones de la PNDI (identificar, definir y articular) y el paso de cumplir, los 4 fundamentos del Desarrollo Institucional, los 7 principios y los 3 sujetos de aplicación, y formulando una brújula personal para guiar sus próximas decisiones institucionales"
   }
 }
