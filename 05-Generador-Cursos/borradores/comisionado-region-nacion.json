@@ -3,7 +3,7 @@
   "title": "El Comisionado: llevar la Política a los grupos",
   "subtitle": "Curso 16 de la Línea Desarrollo Institucional · Nivel 3 — Especialización por cargo",
   "description": "Un comisionado no manda en los grupos: hace que la Política llegue a ellos. En este curso vas a ver quién nombra a un comisionado de la Jefatura y a quién responde, cómo está armada la comisión de Desarrollo Institucional, cómo el comisionado lleva la Política a los grupos dentro del plan de la Región, qué pide la afiliación de su equipo, y qué límites tiene el cargo: el Consejo, los dos niveles y las cuentas.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "status": "active",
   "icon": "🗺️",
   "duration": "~37 min",
@@ -83,7 +83,7 @@
           "items": [
             {
               "title": "🏔️ En la Región",
-              "description": "Los comisionados de la Jefatura —Programa de Jóvenes, Adultos, Desarrollo Institucional y sus comisiones— los nombra el Jefe Scout Regional, con el aval de la dirección o comisión nacional que dice cada ficha. A quién responden también lo dice la ficha: el de Desarrollo Institucional, al Consejo Regional y al Jefe; los de su comisión, a quien diga su ficha (a él, al Jefe o a su par nacional). El comisionado administrativo es otra cosa: lo nombra el Consejo, con el Jefe, porque es un cargo del Consejo, no de la Jefatura.",
+              "description": "Los comisionados de la Jefatura —Programa de Jóvenes, Adultos, Desarrollo Institucional y sus comisiones— los nombra el Jefe Scout Regional, con el aval de la dirección o comisión nacional que dice cada ficha. A quién responden también lo dice la ficha: el de Desarrollo Institucional, al Consejo Regional y al Jefe (y la ficha del Director Nacional de Desarrollo Institucional también lo cuenta entre quienes le responden); los de su comisión, a quien diga su ficha (a él, al Jefe o a su par nacional). El comisionado administrativo es otra cosa: lo nombra el Consejo, con el Jefe, porque es un cargo del Consejo, no de la Jefatura.",
               "color": "#e3f2fd",
               "borderColor": "#1565c0"
             },

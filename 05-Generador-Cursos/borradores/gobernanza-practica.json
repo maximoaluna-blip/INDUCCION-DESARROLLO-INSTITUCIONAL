@@ -3,7 +3,7 @@
   "title": "Gobernanza Práctica",
   "subtitle": "Curso 7 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Una decisión que nadie tomó, nadie la puede cumplir. En ~35 minutos vas a practicar cómo se decide de verdad en un grupo scout: quién decide, quién ejecuta y quién verifica; qué decide la Asamblea y qué debe decir su acta, y cómo sesiona un Consejo con quórum; de dónde salen las reglas y cuáles siguen vigentes; y cómo medir la gobernanza de tu grupo con los 8 Principios de Buena Gobernanza del Estatuto Nacional 2025.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "status": "active",
   "icon": "🏛️",
   "duration": "~35 min",
@@ -92,7 +92,7 @@
           "items": [
             {
               "title": "🗳️ Dirige — Asamblea Scout de Grupo",
-              "description": "Es la máxima autoridad. Elige a las autoridades y a los delegados del grupo, y recibe los informes de gestión y financieros.",
+              "description": "Es la máxima autoridad. Elige a las autoridades y a los delegados del grupo, y recibe los informes de gestión y financieros (el Reglamento de Grupos le pide, además, aprobarlos o improbarlos).",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             },

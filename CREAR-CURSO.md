@@ -235,7 +235,7 @@ Cuando se quieren publicar varios cursos del mismo nivel a la vez.
 - **Mini-quiz** de 2 preguntas por lección, distractores con la idea vieja que el curso desarma.
 - **Cross-course visible:** cada curso anuncia el siguiente al final.
 - **Compromiso aterrizado** en cada curso (no abstracto).
-- **Citas doctrinales** verificadas contra documentos vigentes — para esta línea: **PNDI 2017, Estatuto Nacional 2025, Plan Estratégico 2023-2026, Plan Trienal Mundial 2021-2024, Plan Regional Interamericano 2022-2025**.
+- **Citas doctrinales** verificadas contra documentos vigentes — para esta línea: **PNDI 2017, Estatuto Nacional 2025, Plan Estratégico 2023-2026, Estrategia para el Movimiento Scout 2024–2033, Plan Trienal Mundial 2024–2027, Plan Trienal Regional Interamericano 2025–2028**.
 
 ---
 

@@ -3,7 +3,7 @@
   "title": "Administración del Grupo",
   "subtitle": "Curso 9 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Lo que no está escrito, el grupo no lo tiene. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Administración: los bienes y equipos del grupo, las personas que le sirven, sus obligaciones legales y sus datos, y el lugar donde se reúne. Con casos del día a día y las reglas que los ordenan.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "status": "active",
   "icon": "🗂️",
   "duration": "~30 min",
@@ -352,7 +352,7 @@
             "text": "Para el campamento, el grupo consiguió un bus, y la empresa pide un contrato firmado. En el Consejo discuten quién lo firma. Según la lección, ¿por dónde pasa ese contrato?",
             "options": [
               "Por el Jefe de Grupo, que firma porque el grupo actúa con el nombre de la Asociación en que está inscrito.",
-              "Por el representante legal de la Región, que firma porque el grupo actúa con la personería de su Región.",
+              "Por el representante legal de la Región, que lo firma o delega: el grupo usa la personería de su Región.",
               "Por el Tesorero de Grupo, que firma porque el grupo actúa con el presupuesto que le aprobó su Consejo."
             ],
             "correctIndex": 1,

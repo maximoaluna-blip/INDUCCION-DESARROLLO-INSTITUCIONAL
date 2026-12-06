@@ -3,7 +3,7 @@
   "title": "Planeación: del Plan Estratégico al POA",
   "subtitle": "Curso 8 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Un plan que no baja al calendario y a la plata es solo un deseo. En ~32 minutos vas a recorrer la cadena completa de la planeación scout: qué es planear y para qué, cómo el plan estratégico se vuelve plan operativo anual y presupuesto, cómo se construyó el Plan Estratégico nacional 2023–2026 y cómo se hace, se aprueba y se sigue el Plan de Grupo.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "status": "active",
   "icon": "🧭",
   "duration": "~32 min",
@@ -456,7 +456,7 @@
           "items": [
             {
               "title": "🌱 Sus proyectos nacen desde las Ramas",
-              "description": "Los proyectos, programas y presupuestos del grupo se originan, preferiblemente, en un proceso participativo desde las Ramas, con los niños, niñas y jóvenes (Reglamento de Grupos, 4.3.8)."
+              "description": "Los proyectos, programas y presupuestos del grupo se originan, preferiblemente, en un proceso participativo desde las Ramas, con los niños, niñas y jóvenes (Reglamento de Grupos, 4.3.8). El Plan lo arma el <strong>Jefe de Grupo</strong> junto con la parte administrativa y la operativa del grupo (Manual de Cargos, ficha del Jefe de Grupo)."
             },
             {
               "title": "🪑 El Consejo lo revisa y lo aprueba",
@@ -472,7 +472,7 @@
             },
             {
               "title": "🔎 Se verifica",
-              "description": "El Consejo lo sigue en sus reuniones de cada mes, donde aprueba las cuentas del grupo; la Asamblea, una vez al año, recibe los informes de gestión. Es el mismo patrón del Curso 7."
+              "description": "El Consejo lo sigue en sus reuniones de cada mes, donde aprueba las cuentas mensuales del grupo; la Asamblea, una vez al año, recibe los informes de gestión y financieros. Es el mismo patrón del Curso 7."
             }
           ]
         },

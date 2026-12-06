@@ -287,7 +287,7 @@ Toda la línea se basa en documentos oficiales y materiales validados de la ASC,
 - **Política Nacional de Adultos en el Movimiento** (PNAM 2022) y sus 30 documentos asociados, en lo que corresponde a articulación con DI: Política, Cartilla Metodológica (Doc 2), Diccionario de Competencias (Doc 3), Manual de Cargos, Funciones y Perfiles (Doc 4).
 - **Código de Honor, Disciplinario y de Conducta** (Resolución C.S.N. N° 004-22 del 12 de febrero de 2022).
 - **Política de Conflictos de Intereses** (Acuerdo C.S.N. N° 419 del 11 de junio de 2022).
-- **Manual de Estímulos Nacionales** (Resolución C.S.N. N° 001-22 del 28 de enero de 2022) y **Manual de la Orden al Mérito Scout**.
+- **Manual de Estímulos Nacionales** (Corte de Honor Nacional, reforma de agosto de 2020; ⚠️ la «Resolución C.S.N. N° 001-22 del 28 de enero de 2022» que se citaba aquí no está en el corpus, verificado el 06-dic-2026) y **Manual de la Orden al Mérito Scout** (Acuerdo C.S.N. N° 602 de 2024).
 - **Política Nacional A Salvo del Peligro** + **Manual Operativo** + **Guía de Prevención y Atención del Daño** (DNDI).
 - **Plan de Acción de Crecimiento 2023–2026**, **Manual Creación de Grupos Scout**, **Manual de Orientaciones para el Crecimiento de la Membresía** (DNDI).
 - **Protocolo Nacional de Transporte** y formatos asociados de Gestión del Riesgo (DNDI).

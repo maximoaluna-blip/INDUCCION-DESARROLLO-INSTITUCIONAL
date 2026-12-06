@@ -3,7 +3,7 @@
   "title": "Bienvenida al Desarrollo Institucional",
   "subtitle": "Curso 1 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Si crees que el Desarrollo Institucional es asunto de comisionados nacionales, este curso es para ti. En 25 minutos vas a entender por qué te aplica, vas a desarmar los 5 mitos más comunes, vas a ubicar los órganos de la ASC y, sobre todo, vas a salir con un primer compromiso chico, concreto y tuyo. Sin tecnicismos. Sin papeleo. Solo claridad sobre lo que ya estás haciendo y lo que sigue.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🏛️",
   "duration": "25 minutos",
   "level": 1,
@@ -98,13 +98,13 @@
             },
             {
               "title": "⛺ El intendente",
-              "description": "Cuenta las carpas antes y después del campamento. <strong>Eso es manejo de activos.</strong>",
+              "description": "Cuenta las carpas antes y después del campamento. <strong>Eso también es administración: cuidar lo que el grupo tiene.</strong>",
               "color": "#e3f2fd",
               "borderColor": "#2196f3"
             },
             {
               "title": "🤝 El consejero",
-              "description": "Media un conflicto entre dos dirigentes del grupo. <strong>Eso son relaciones humanas.</strong>",
+              "description": "Propone al consejo un reconocimiento para el dirigente que cumplió diez años de servicio. <strong>Eso es control y reconocimiento.</strong>",
               "color": "#fce4ec",
               "borderColor": "#e91e63"
             },

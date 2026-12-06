@@ -475,7 +475,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 Recomendación:</strong> si te cuesta elegir entre dos metas, <strong>usa tu brújula personal del Curso 2</strong> como desempate. El principio que elegiste decide. Por ejemplo: si tu brújula es <em>“Participación Juvenil”</em>, priorizá metas que involucren a los chicos en la decisión (como CR-fort SiScout con la patrulla, o C-fort comunicación con familias)."
+          "text": "<strong>💡 Recomendación:</strong> si te cuesta elegir entre dos metas, <strong>usa tu brújula personal del Curso 2</strong> como desempate. El principio que elegiste decide. Por ejemplo: si tu brújula es <em>“Participación Juvenil”</em>, prioriza metas que involucren a los chicos en la decisión (como CR-fort SiScout con la patrulla, o C-fort comunicación con familias)."
         },
         {
           "type": "heading",
@@ -605,7 +605,7 @@
         {
           "type": "heading",
           "level": 3,
-          "text": "📜 Generá tu PDF firmable"
+          "text": "📜 Genera tu PDF firmable"
         },
         {
           "type": "pdf-generator",
@@ -640,7 +640,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>🗓️ Próximo paso natural:</strong> poné en tu calendario una alerta dentro de 3 meses para revisar tu plan. ¿Cuáles metas avanzaron? ¿Cuáles se atrasaron y por qué? Eso es Desarrollo Institucional aplicado a ti mismo."
+          "text": "<strong>🗓️ Próximo paso natural:</strong> pon en tu calendario una alerta dentro de 3 meses para revisar tu plan. ¿Cuáles metas avanzaron? ¿Cuáles se atrasaron y por qué? Eso es Desarrollo Institucional aplicado a ti mismo."
         }
       ],
       "reflection": {
