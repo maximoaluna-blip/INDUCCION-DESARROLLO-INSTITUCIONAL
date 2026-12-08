@@ -1344,7 +1344,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1428,7 +1428,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box"><strong>⏱️ Curso de ~30 minutos · 6 lecciones cortas.</strong><br>Al final vas a salir con un <strong>plan personal de aporte al DI firmado</strong>, listo para llevar al consejo de tu grupo o región, o para guardarlo como tu compromiso personal. Sin abstracciones. Con metas, plazos y primer paso definido.</div>
 
-                <p>Llegaste al final del Nivel 1. Atravesaste seis cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente.</p>
+                <p>Llegaste al final del Nivel 1. Atravesaste cinco cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente.</p>
 
                 <p>La buena noticia: <strong>no vas a empezar de cero</strong>. Este curso lee automáticamente tu <strong>catálogo de buenas prácticas del Curso 5</strong> (los 8 ámbitos con su estado: Sí completo, parcial, o sin desarrollar) y tu <strong>brújula personal del Curso 2</strong> (el principio que elegiste como criterio primero). A partir de ahí te propone metas concretas y tú las personalizas.</p>
 
@@ -1500,7 +1500,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mirando tu catálogo completo en una pantalla por primera vez: ¿qué te llama la atención? ¿Es lo que esperabas o hay alguna sorpresa — un ámbito que pensabas en SÍ y quedó en PARCIAL, o uno que diste por NO y resulta que sí hay algo? Una sola frase.</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1549,7 +1549,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box"><strong>⏱️ 7 minutos · 1 idea central:</strong><br>Para cada uno de los 8 ámbitos hay <strong>3 tipologías de meta</strong>: <em>documentar</em> (cuando el ámbito está en SÍ con atributos completos), <em>fortalecer</em> (cuando está en PARCIAL o SÍ incompleto) y <em>crear</em> (cuando está en NO). 8 ámbitos × 3 tipologías = <strong>24 metas-tipo</strong>.<br><br>Cada una de estas 24 metas-tipo es una forma concreta de convertir aprendizaje en compromiso — no en entretenimiento.</div>
 
-                <p>En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con <strong>tres tipologías de meta por ámbito</strong>, una para cada estado posible del catálogo:</p>
+                <p>En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con <strong>tres tipologías de meta por ámbito</strong>, una para cada estado del catálogo en el que ya sabes cómo está tu grupo. Los ámbitos que marcaste «No sé» todavía no tienen meta-tipo: primero se averigua con el consejo o con el jefe de grupo, como viste en la Lección 2, y después se elige la meta que corresponda. Las tres tipologías son:</p>
 
                 <div class="method-elements">
                     <div class="method-element" style="background: linear-gradient(135deg, #e8f5e9, #e8f5e9dd); border-color: #4caf50;">
@@ -1700,14 +1700,14 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="method-element" style="background: linear-gradient(135deg, #ffebee, #ffebeedd); border-color: #f44336;">
                         <h4>🔴 CT-crear · 3 meses</h4>
-                        <p><strong>Verificar y poner al día la documentación legal del grupo</strong> (personería jurídica, RUT, declaraciones). Es el primer paso del control: existir formalmente.</p>
+                        <p><strong>Verificar con la Región la base legal sobre la que actúa el grupo</strong>: el grupo no tiene personería jurídica propia y actúa con la delegada de su Región o de la Nación. Confirmar a nombre de quién están las cuentas y quién firma los contratos. Es el primer paso del control: saber con qué respaldo legal se actúa.</p>
                     </div>
                 </div>
 
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mira las 24 metas-tipo organizadas por los 8 ámbitos. Dado tu catálogo del Curso 5, ¿cuáles 2-3 sientes que son las primeras que deberías abordar? Anótalas — las vas a usar en la siguiente lección. La regla simple es atender primero los ámbitos en NO o PARCIAL, antes que documentar los SÍ.</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1784,7 +1784,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Después de hacer tu plan, mira tus 3-5 metas elegidas. ¿Cuál es la que sientes que más te emociona o más miedo te da hacer? Esa probablemente es la que más importa. Coméntalo en una frase.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1843,7 +1843,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <h3>🎒 Cursos del Nivel 2 sugeridos para ti</h3>
 
-                <p>El Nivel 2 de esta línea tiene 8 cursos, uno por ámbito de gestión. Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar (cuando estén publicados):</p>
+                <p>El Nivel 2 de esta línea tiene 8 cursos que profundizan los ámbitos de gestión (el de Control y Reconocimiento se trabaja en el Curso 17, del Nivel 3). Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar:</p>
 
                 <div class="courses-suggestion" data-catalog-id="catalogo-buenas-practicas-grupo">
                 <p class="courses-suggestion-loading">Sugiriendo cursos del Nivel 2 según tu catálogo…</p>
@@ -1853,8 +1853,8 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
-                    <p>Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero cuando estén disponibles? ¿Por qué?</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <p>Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero? ¿Por qué?</p>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1879,15 +1879,15 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                         <h4>2. En tu catálogo del Curso 5, «Recursos Económicos» quedó en NO, «Gobernanza» en PARCIAL y «Comunicaciones» en SÍ con sus 5 atributos. ¿Qué cursos te sugiere este curso para empezar?</h4>
                         <label class="option" onclick="selectOption(this, 0)">
                             <input type="radio" name="q41">
-                            Los del Nivel 3 sobre Recursos Económicos y Comunicaciones, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.
+                            Los del Nivel 3 sobre Recursos Económicos y Comunicaciones, porque ese nivel de la línea profundiza los ámbitos de gestión.
                         </label>
                         <label class="option" onclick="selectOption(this, 1)">
                             <input type="radio" name="q41">
-                            Los del Nivel 3 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.
+                            Los del Nivel 3 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea profundiza los ámbitos de gestión.
                         </label>
                         <label class="option" onclick="selectOption(this, 2)">
                             <input type="radio" name="q41">
-                            Los del Nivel 2 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.
+                            Los del Nivel 2 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea profundiza los ámbitos de gestión.
                         </label>
                     </div>
 
@@ -1903,7 +1903,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box"><strong>⏱️ 4 minutos · 1 idea central:</strong><br>PDF imprimible, firma personal, opción de compartir con el consejo. Cierre del Nivel 1.</div>
 
-                <p>Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: <strong>firmar</strong>.</p>
+                <p>Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con hasta 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: <strong>firmar</strong>.</p>
 
                 <h3>📜 Genera tu PDF firmable</h3>
 
@@ -1921,7 +1921,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <h3>🎯 Cierre del Nivel 1</h3>
 
-                <p>Estás cerrando 6 cursos en los que pasaste de <em>“el DI es asunto ajeno”</em> a <em>“tengo un plan personal con metas claras”</em>. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es <strong>profundizar por ámbito</strong> (8 cursos). En el Nivel 3 <strong>especializarte por cargo</strong> (6 cursos). En el Nivel 4 abordar los <strong>transversales</strong> (4 cursos). Es un camino — y acaba de empezar.</p>
+                <p>Estás cerrando 6 cursos en los que pasaste de <em>“el DI es asunto ajeno”</em> a <em>“tengo un plan personal con metas claras”</em>. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es <strong>profundizar por ámbito</strong> (8 cursos). En el Nivel 3, <strong>especializarte por cargo</strong> (3 cursos). En el Nivel 4, abordar los <strong>transversales</strong> (3 cursos). Es un camino — y acaba de empezar.</p>
 
                 <blockquote class="cita-destacada">El aprendizaje sin compromiso es solo entretenimiento. Hoy tu aprendizaje se volvió compromiso firmado. Bienvenido al equipo de los que sostienen — con plan en mano.</blockquote>
 
@@ -1930,7 +1930,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Anota con cuántas metas te comprometes en los próximos 12 meses y para qué nivel (tu grupo, tu región o tu consejo). La frase completa de tu compromiso escríbelo en el recuadro «Compromiso Personal» del certificado: ese se queda en tu navegador y no sale en el PDF que descargas.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6 — Cierre del curso y del Nivel 1</h3>
@@ -2444,7 +2444,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2457,7 +2458,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -2653,7 +2654,7 @@ var META_TIPO_CATALOG = [
     { id: 'GR-crear', tipologia: 'crear', ambito: 'Gestión del Riesgo', plazo: 3, label: '🔴 GR-crear · Protocolo mínimo en TODAS las salidas (3 meses)' },
     { id: 'CT-doc', tipologia: 'doc', ambito: 'Control y Reconocimiento', plazo: 12, label: '🟢 CT-doc · Escribir el sistema de control y reconocimientos del grupo (12 meses)' },
     { id: 'CT-fort', tipologia: 'fort', ambito: 'Control y Reconocimiento', plazo: 6, label: '🟡 CT-fort · Asamblea Anual según Reglamento + reconocimiento anual de dirigentes (6 meses)' },
-    { id: 'CT-crear', tipologia: 'crear', ambito: 'Control y Reconocimiento', plazo: 3, label: '🔴 CT-crear · Verificar y poner al día la documentación legal del grupo (3 meses)' }
+    { id: 'CT-crear', tipologia: 'crear', ambito: 'Control y Reconocimiento', plazo: 3, label: '🔴 CT-crear · Verificar con la Región la base legal con la que actúa el grupo (3 meses)' }
 ];
 
 // --- Brujula display (lee reflexion del Curso 2 L6 desde localStorage cross-curso) ---
@@ -2692,7 +2693,7 @@ function detectarPrincipioEnBrujula(txt) {
     var low = txt.toLowerCase();
     var principios = [
         { keys: ['participación juvenil', 'participacion juvenil'], name: 'Participación Juvenil', advice: 'Prioriza metas que involucren a los chicos en las decisiones. Por ejemplo: en <strong>CR-fort</strong> (Plan de Captación) involucra al clan; en <strong>C-fort</strong> (comunicación con familias) usa un boletín hecho con los rovers.' },
-        { keys: ['normatividad'], name: 'Normatividad', advice: 'Cuida el cumplimiento del marco legal y reglamentario. <strong>CT-crear</strong> (documentación legal) y <strong>GR-crear/GR-fort</strong> (protocolos de riesgo) saltan al primer lugar de tu lista.' },
+        { keys: ['normatividad'], name: 'Normatividad', advice: 'Cuida el cumplimiento del marco legal y reglamentario. <strong>CT-crear</strong> (base legal del grupo con la Región) y <strong>GR-crear/GR-fort</strong> (protocolos de riesgo) saltan al primer lugar de tu lista.' },
         { keys: ['coherencia'], name: 'Coherencia', advice: 'Que lo que hacemos refleje los valores scouts que decimos tener. <strong>C-fort</strong> (comunicación mensual con familias) y <strong>CT-fort</strong> (Asamblea según Reglamento) van al frente.' },
         { keys: ['colectividad', 'consenso'], name: 'Colectividad y Consenso', advice: 'Las decisiones se toman con todos los actores. <strong>G-crear/G-fort</strong> (gobernanza con actas y control colegiado) suben en prioridad.' },
         { keys: ['aspiracional', 'transformacional'], name: 'Aspiracional y Transformacional', advice: 'Empuja metas que muevan al grupo hacia adelante. <strong>RI-fort/RI-crear</strong> (proyectos mundiales OMMS) y <strong>CR-fort</strong> (retención y crecimiento por rama) primero.' },
@@ -2764,7 +2765,7 @@ function renderCoursesSuggestions() {
             var stLabel = s.state === 'no' ? '🔴 NO' : '🟡 PARCIAL';
             html += '<li><strong>' + s.course + '</strong> <em>(tu ámbito está en ' + stLabel + ')</em></li>';
         });
-        html += '</ul><p class="courses-suggestion-disclaimer">📅 Los Cursos 7-14 del Nivel 2 están en construcción; esta sugerencia te orienta para cuando estén disponibles.</p></div>';
+        html += '</ul></div>';
         el.innerHTML = html;
     });
 }
@@ -3837,7 +3838,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -3955,7 +3956,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -4016,7 +4017,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -4136,7 +4137,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -4172,7 +4174,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

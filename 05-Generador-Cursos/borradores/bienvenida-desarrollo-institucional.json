@@ -3,7 +3,7 @@
   "title": "Bienvenida al Desarrollo Institucional",
   "subtitle": "Curso 1 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Si crees que el Desarrollo Institucional es asunto de comisionados nacionales, este curso es para ti. En 25 minutos vas a entender por qué te aplica, vas a desarmar los 5 mitos más comunes, vas a ubicar los órganos de la ASC y, sobre todo, vas a salir con un primer compromiso chico, concreto y tuyo. Sin tecnicismos. Sin papeleo. Solo claridad sobre lo que ya estás haciendo y lo que sigue.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🏛️",
   "duration": "25 minutos",
   "level": 1,
@@ -24,7 +24,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hola. Bienvenido/a. Si llegaste hasta acá probablemente eres jefe de grupo, miembro del consejo, consejero, comisionado, o simplemente un adulto voluntario que quiere entender qué pasa <em>detrás</em> de las actividades con los chicos."
+          "text": "Hola. Bienvenido/a. Quizás llegaste hasta acá con un cargo: jefe de grupo (la máxima autoridad técnica del grupo, que conduce a los dirigentes), miembro del Consejo de Grupo (el equipo de adultos que gobierna el grupo; a sus integrantes se les llama consejeros, y no es el consejo de patrulla de los chicos) o comisionado (quien coordina un tema en la región o en el país). O quizás todavía no tienes ninguno: eres mamá, papá o un adulto voluntario que quiere entender qué pasa <em>detrás</em> de las actividades con los chicos. Este curso es para ti en los dos casos. Cuando te pida mirar «tu grupo» y no sepas la respuesta, «no sé» y «pendiente averiguar» son respuestas válidas."
         },
         {
           "type": "paragraph",
@@ -86,13 +86,13 @@
             },
             {
               "title": "💰 El tesorero",
-              "description": "Abre la cuenta del grupo en el banco y firma con doble registro. <strong>Eso es administración.</strong>",
+              "description": "Abre la cuenta del grupo en el banco y firma con doble registro. <strong>Eso es administración.</strong> Administrar es cuidar y controlar lo que el grupo ya tiene, la plata incluida.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
             {
               "title": "🎟️ La mamá del bingo",
-              "description": "Organiza la rifa para financiar el viaje de la tropa. <strong>Eso es gestión de recursos económicos.</strong>",
+              "description": "Organiza la rifa para financiar el viaje de la tropa. <strong>Eso es gestión de recursos económicos.</strong> Es conseguir fondos adicionales a la cuota.",
               "color": "#fff3e0",
               "borderColor": "#ff9800"
             },
@@ -186,7 +186,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Falso.</strong> El comisionado coordina, orienta, articula. Pero quien aterriza el DI en la realidad concreta del grupo son los adultos del consejo y todos los voluntarios. La PNDI explícita <strong>3 niveles de aplicación</strong>: Nacional, Regional y <strong>Grupo</strong>. Si tú haces parte de un grupo, esto te aplica."
+          "text": "<strong>Falso.</strong> El comisionado coordina, orienta, articula. Pero quien aterriza el DI en la realidad concreta del grupo son los adultos del consejo y todos los voluntarios. La PNDI explicita <strong>3 niveles de aplicación</strong>: Nacional, Regional y <strong>Grupo</strong>. Si tú haces parte de un grupo, esto te aplica."
         },
         {
           "type": "heading",
@@ -238,7 +238,7 @@
         }
       ],
       "reflection": {
-        "prompt": "Piensa en una persona concreta de tu grupo o región (puedes usar solo su rol o iniciales) que alguna vez dijo o pensó algo parecido a uno de estos 5 mitos — y en qué momento fue (una reunión, una salida, una conversación de pasillo). Escribe qué dijo y qué le responderías hoy, con tus propias palabras."
+        "prompt": "Piensa en alguien de tu grupo o región (solo por su rol, sin nombre ni iniciales) que alguna vez dijo o pensó algo parecido a uno de estos 5 mitos. Escribe qué dijo y qué le responderías hoy, con tus propias palabras."
       },
       "quiz": {
         "title": "Mini-quiz Lección 3",
@@ -251,7 +251,7 @@
               "Que la PNDI fija cuatro niveles de aplicación, Nacional, Regional, Grupo y Rama, y su grupo está en uno."
             ],
             "correctIndex": 1,
-            "evidencia": "La PNDI explícita 3 niveles de aplicación: Nacional, Regional y Grupo. Si tú haces parte de un grupo, esto te aplica."
+            "evidencia": "La PNDI explicita 3 niveles de aplicación: Nacional, Regional y Grupo. Si tú haces parte de un grupo, esto te aplica."
           },
           {
             "text": "En el consejo todos están de acuerdo en actualizar las normas de funcionamiento del Grupo, pero nadie levanta la mano porque «seguro alguien ya lo está haciendo». Pasan tres meses. ¿Con qué cierra la lección el cuento de Todo el mundo, Alguien, Cualquiera y Nadie?",
@@ -279,11 +279,11 @@
         },
         {
           "type": "paragraph",
-          "text": "En el Curso 3 de esta línea entras al detalle de los 5 niveles del Movimiento (Mundial, Interamericano, Nacional, Regional, Local). Pero antes de eso necesitas un mapa simple, que vas a poder mirar muchas veces:"
+          "text": "En el Curso 3 de esta línea entras al detalle de los 5 niveles del Movimiento (Mundial, Interamericano, Nacional, Regional, Local). Los 3 niveles de aplicación de la PNDI que viste en la lección anterior (Nacional, Regional y Grupo) son los tres de esos cinco que están en Colombia: la PNDI es una política de la Asociación. Pero antes de eso necesitas un mapa simple, que vas a poder mirar muchas veces:"
         },
         {
           "type": "paragraph",
-          "text": "La <strong>Asociación Scouts de Colombia</strong>, como cualquier institución sana, tiene <strong>tres tipos de órganos</strong> en cada nivel."
+          "text": "La <strong>Asociación Scouts de Colombia</strong>, como cualquier institución sana, tiene <strong>tres tipos de órganos</strong>: de gobierno, de operación y de control (así los nombra la PNDI). Las tres funciones están en cada nivel, pero no con los mismos órganos: en el grupo, por ejemplo, el control de las cuentas lo lleva una persona, el Contador."
         },
         {
           "type": "heading",
@@ -301,13 +301,13 @@
             },
             {
               "title": "⚙️ Operación",
-              "description": "<strong>Equipos de Jefatura.</strong> Ejecutan las decisiones. Llevan el plan a la realidad de las unidades, las salidas, las reuniones de dirigentes.",
+              "description": "<strong>Equipos de Jefatura</strong> (en el grupo, el Jefe de Grupo y sus dirigentes; en la región y en el país, el Jefe Scout y su equipo). Ejecutan las decisiones. Llevan el plan a la realidad de las unidades, las salidas, las reuniones de dirigentes.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
             {
               "title": "👁️ Control",
-              "description": "<strong>La Corte de Honor Nacional y la Comisión Nacional de Vigilancia y Control.</strong> Velan por la legalidad, la ética y el cumplimiento. Son el filtro que protege a la institución — y en el país, no en cada grupo.",
+              "description": "<strong>Órganos y cargos de control.</strong> Velan por la legalidad, la ética y el cumplimiento. Son el filtro que protege a la institución. En el país son la Corte de Honor Nacional y la Comisión Nacional de Vigilancia y Control; en la región y en el grupo, el control de las cuentas lo lleva el Contador.",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }
@@ -327,7 +327,7 @@
           "ordered": false,
           "items": [
             "🏠 <strong>En tu grupo:</strong> Asamblea de Grupo (aprueba el rumbo) → Consejo de Grupo (gobierna el día a día) → Equipo de Jefatura (ejecuta) → el <strong>Contador de Grupo</strong>, que ejerce el control de las cuentas (auditoría, seguimiento y control contable, fiscal y financiero).",
-            "🏘️ <strong>En tu región:</strong> Asamblea Regional → Consejo Regional → Jefatura Regional → el <strong>Contador Regional</strong> como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea).",
+            "🏘️ <strong>En tu región:</strong> Asamblea Regional → Consejo Regional → Jefatura Regional → el <strong>Contador Regional</strong> como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea). Tener personería jurídica es existir ante el Estado como persona jurídica: firmar contratos, tener cuentas y responder por impuestos a nombre propio. El grupo no la tiene: actúa con la de su Región o la de la Nación.",
             "🏛️ <strong>En el país:</strong> Asamblea Scout Nacional → Consejo Scout Nacional → Jefatura Scout Nacional → <strong>Comisión Nacional de Vigilancia y Control</strong> + <strong>Corte de Honor Nacional</strong> (estos sí existen como órganos formales del nivel nacional)."
           ]
         },

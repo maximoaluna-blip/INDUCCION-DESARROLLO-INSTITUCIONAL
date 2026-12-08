@@ -3,7 +3,7 @@
   "title": "Mi Aporte al Desarrollo Institucional",
   "subtitle": "Curso 6 de la Línea Desarrollo Institucional · Cierre del Nivel 1 — Fundamentación",
   "description": "Curso de cierre del Nivel 1. Convierte todo lo aprendido en un plan personal de aporte al DI, listo para firmar y compartir con el consejo. Lee automáticamente tu catálogo de buenas prácticas del Curso 5 y tu brújula personal del Curso 2, te propone metas-tipo por cada uno de los 8 ámbitos con recursos y plazos, y termina con un PDF firmable.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-08",
   "icon": "🗺️",
   "duration": "30 minutos",
   "level": 1,
@@ -24,7 +24,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Llegaste al final del Nivel 1. Atravesaste seis cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente."
+          "text": "Llegaste al final del Nivel 1. Atravesaste cinco cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente."
         },
         {
           "type": "paragraph",
@@ -150,7 +150,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con <strong>tres tipologías de meta por ámbito</strong>, una para cada estado posible del catálogo:"
+          "text": "En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con <strong>tres tipologías de meta por ámbito</strong>, una para cada estado del catálogo en el que ya sabes cómo está tu grupo. Los ámbitos que marcaste «No sé» todavía no tienen meta-tipo: primero se averigua con el consejo o con el jefe de grupo, como viste en la Lección 2, y después se elige la meta que corresponda. Las tres tipologías son:"
         },
         {
           "type": "method-grid",
@@ -397,7 +397,7 @@
             },
             {
               "title": "🔴 CT-crear · 3 meses",
-              "description": "<strong>Verificar y poner al día la documentación legal del grupo</strong> (personería jurídica, RUT, declaraciones). Es el primer paso del control: existir formalmente.",
+              "description": "<strong>Verificar con la Región la base legal sobre la que actúa el grupo</strong>: el grupo no tiene personería jurídica propia y actúa con la delegada de su Región o de la Nación. Confirmar a nombre de quién están las cuentas y quién firma los contratos. Es el primer paso del control: saber con qué respaldo legal se actúa.",
               "color": "#ffebee",
               "borderColor": "#f44336"
             }
@@ -547,7 +547,7 @@
         },
         {
           "type": "paragraph",
-          "text": "El Nivel 2 de esta línea tiene 8 cursos, uno por ámbito de gestión. Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar (cuando estén publicados):"
+          "text": "El Nivel 2 de esta línea tiene 8 cursos que profundizan los ámbitos de gestión (el de Control y Reconocimiento se trabaja en el Curso 17, del Nivel 3). Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar:"
         },
         {
           "type": "courses-suggestion",
@@ -559,7 +559,7 @@
         }
       ],
       "reflection": {
-        "prompt": "Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero cuando estén disponibles? ¿Por qué?"
+        "prompt": "Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero? ¿Por qué?"
       },
       "quiz": {
         "title": "Mini-quiz Lección 5",
@@ -577,12 +577,12 @@
           {
             "text": "En tu catálogo del Curso 5, «Recursos Económicos» quedó en NO, «Gobernanza» en PARCIAL y «Comunicaciones» en SÍ con sus 5 atributos. ¿Qué cursos te sugiere este curso para empezar?",
             "options": [
-              "Los del Nivel 3 sobre Recursos Económicos y Comunicaciones, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.",
-              "Los del Nivel 3 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión.",
-              "Los del Nivel 2 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea tiene un curso por cada ámbito de gestión."
+              "Los del Nivel 3 sobre Recursos Económicos y Comunicaciones, porque ese nivel de la línea profundiza los ámbitos de gestión.",
+              "Los del Nivel 3 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea profundiza los ámbitos de gestión.",
+              "Los del Nivel 2 sobre Recursos Económicos y Gobernanza, porque ese nivel de la línea profundiza los ámbitos de gestión."
             ],
             "correctIndex": 2,
-            "evidencia": "El Nivel 2 de esta línea tiene 8 cursos, uno por ámbito de gestión. Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL)"
+            "evidencia": "El Nivel 2 de esta línea tiene 8 cursos que profundizan los ámbitos de gestión"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -600,7 +600,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: <strong>firmar</strong>."
+          "text": "Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con hasta 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: <strong>firmar</strong>."
         },
         {
           "type": "heading",
@@ -632,7 +632,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Estás cerrando 6 cursos en los que pasaste de <em>“el DI es asunto ajeno”</em> a <em>“tengo un plan personal con metas claras”</em>. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es <strong>profundizar por ámbito</strong> (8 cursos). En el Nivel 3 <strong>especializarte por cargo</strong> (6 cursos). En el Nivel 4 abordar los <strong>transversales</strong> (4 cursos). Es un camino — y acaba de empezar."
+          "text": "Estás cerrando 6 cursos en los que pasaste de <em>“el DI es asunto ajeno”</em> a <em>“tengo un plan personal con metas claras”</em>. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es <strong>profundizar por ámbito</strong> (8 cursos). En el Nivel 3, <strong>especializarte por cargo</strong> (3 cursos). En el Nivel 4, abordar los <strong>transversales</strong> (3 cursos). Es un camino — y acaba de empezar."
         },
         {
           "type": "blockquote",

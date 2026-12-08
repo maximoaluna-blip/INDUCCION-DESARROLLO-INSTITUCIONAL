@@ -158,7 +158,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 15. **`info-box`** — Cierre: _"Los 4 fundamentos no son alternativas — los necesitas TODOS. Cuando uno falta, los otros tres no compensan."_
 16. **`blockquote`** — _"Un grupo que vota pero no se adapta, se adapta pero no integra ámbitos, o integra ámbitos pero no mide impacto, está construyendo una casa con tres vigas. Tarde o temprano se cae. Sin estas vigas, tu brújula no tiene dónde pararse."_
 
-**Reflexión:** _"De los 4 fundamentos, ¿en cuál crees que tu grupo o región está más sólido? ¿En cuál está más flojo? Escribe un caso concreto que ilustre cada uno — el bueno y el flojo."_
+**Reflexión:** _"De los 4 fundamentos, ¿en cuál crees que tu grupo o región está más sólido? ¿En cuál está más flojo? Escribe un caso concreto que ilustre cada uno — el bueno y el flojo. Si todavía no conoces el grupo por dentro, usa lo que has visto como familia o como joven scout."_
 
 **Quiz (2 preguntas):**
 
@@ -188,7 +188,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 2. **`paragraph`** — Apertura: _"Los fundamentos son las vigas. Los principios son los criterios cotidianos — los que te ayudan a decidir cuando el reglamento no tiene una respuesta exacta. La PNDI 2017 nombra siete. Los partimos en dos lecciones para que no se mezclen."_
 3. **`heading` (nivel 3)** — _"Principio 1 — Normatividad 📚"_
 4. **`paragraph`** — _"**Lo que dice:** primero, lo que está escrito en la ley civil, en el estatuto, en los reglamentos y acuerdos vigentes. Cuando dudas, abres el documento."_
-5. **`paragraph`** — _"**Caso:** un consejero quiere expulsar a un dirigente porque 'siempre llega tarde'. ¿Se puede? El **Código de Honor, Disciplinario y de Conducta** (Resolución C.S.N. N° 004-22 de 2022) dice que las sanciones siguen un debido proceso: amonestación verbal → escrita → suspensión → expulsión, con derecho a ser oído. **No se puede saltar al final.** El principio de Normatividad protege tanto al dirigente como al grupo."_
+5. **`paragraph`** — _"**Caso:** un consejero quiere expulsar a un dirigente porque 'siempre llega tarde'. ¿Se puede? El **Código de Honor, Disciplinario y de Conducta** (Resolución C.S.N. N° 004-22 de 2022; C.S.N. es el Consejo Scout Nacional) dice que las sanciones siguen un debido proceso: amonestación verbal → escrita → suspensión → expulsión, con derecho a ser oído. **No se puede saltar al final.** El principio de Normatividad protege tanto al dirigente como al grupo."_
 6. **`heading` (nivel 3)** — _"Principio 2 — Colectividad y Consenso 🫂"_
 7. **`paragraph`** — _"**Lo que dice:** las decisiones que afectan a varios se toman entre los afectados, buscando el mayor consenso posible antes de votar."_
 8. **`paragraph`** — _"**Caso:** la jefa de grupo quiere cambiar el local del grupo a otra parroquia. ¿Lo decide ella? El Principio dice **no**. Convoca al consejo, expone razones, escucha las objeciones (¿qué pasa con las familias del barrio actual?), busca alternativas (¿se puede mantener una sede satélite?), y solo cuando el consenso está cerca, pasa a la votación. Si gana 4 a 3, sabe que tiene que cuidar a los 3 que perdieron — no son enemigos, son consejeros que pensaron distinto."_
@@ -227,7 +227,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 2. **`paragraph`** — Apertura: _"Si los tres primeros principios cuidan el presente del grupo, estos cuatro lo proyectan hacia el futuro. Y uno de ellos —Participación Juvenil— es marca registrada del scoutismo: lo que nos diferencia de otras instituciones educativas."_
 3. **`heading` (nivel 3)** — _"Principio 4 — Aspiracional y Transformacional 🚀"_
 4. **`paragraph`** — _"**Lo que dice:** el DI no se contenta con que las cosas funcionen — busca que mejoren y transformen. Si todo está estable pero nadie está creciendo, el principio no se cumple."_
-5. **`paragraph`** — _"**Caso:** un grupo lleva 6 años con 35 chicos y 8 dirigentes, estable. El consejo está cómodo. Pero la PNDI les pregunta: ¿están aspirando a algo más? Tal vez abrir una Comunidad de Nómadas Scout para retener a los que crecen. Tal vez salir del barrio a una zona de menos cobertura scout. El Principio empuja a no confundir estabilidad con plenitud."_
+5. **`paragraph`** — _"**Caso:** un grupo lleva 6 años con 35 chicos y 8 dirigentes, estable. El consejo está cómodo. Pero la PNDI les pregunta: ¿están aspirando a algo más? Tal vez abrir una Comunidad, la unidad de la rama Nómadas Scout (15 a 17 años), para retener a los que crecen. Tal vez salir del barrio a una zona de menos cobertura scout. El Principio empuja a no confundir estabilidad con plenitud."_
 6. **`heading` (nivel 3)** — _"Principio 5 — Coherencia 🎯"_
 7. **`paragraph`** — _"**Lo que dice:** lo que decimos, lo que hacemos y lo que decidimos tienen que apuntar al mismo lado. Cuando hay incoherencia, los chicos y las familias la detectan primero."_
 8. **`paragraph`** — _"**Caso:** un grupo dice en su carta de presentación 'somos un grupo inclusivo y abierto'. Pero cuando llega una familia con un chico con discapacidad, nadie sabe qué hacer y el chico no se siente acogido. El Principio dice: **si lo decimos, lo hacemos; si no lo hacemos, no lo digamos**. Y mejor, capacitemos al equipo para hacerlo."_
@@ -236,7 +236,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 11. **`paragraph`** — _"**Caso:** el consejo discute si comprar un terreno con los ahorros del grupo o seguir alquilando. El cálculo de 12 meses dice 'alquilemos, es más barato'. El cálculo de 10 años dice 'compremos, recuperamos la inversión'. Prospectiva pide que el consejo mire los dos horizontes y decida con visión, no con urgencia."_
 12. **`heading` (nivel 3)** — _"Principio 7 — Participación Juvenil 🌱"_
 13. **`paragraph`** — _"**Lo que dice:** los jóvenes del movimiento no son solo destinatarios de las decisiones — son parte de ellas, en las formas adecuadas a su edad y madurez. La Política Nacional de Participación Juvenil (2016) y la PNPJ (2024) lo desarrollan en detalle."_
-14. **`paragraph`** — _"**Caso:** el Consejo de Grupo va a decidir el tema del próximo campamento de tropa. ¿Lo decide el equipo de jefatura adulto? El Principio dice: **escuchen a la patrulla primero**. La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover: el **Representante Rover** en la región, y el **Representante Juvenil** en el Consejo Scout Nacional. Esa silla existe justo para asegurar esa voz."_
+14. **`paragraph`** — _"**Caso:** el Consejo de Grupo va a decidir el tema del próximo campamento de tropa. ¿Lo decide el equipo de jefatura adulto? El Principio dice: **escuchen a la patrulla primero** (la patrulla es el equipo de 6 a 8 scouts en que se organiza la Tropa). La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover: el **Representante Rover** en la región, y el **Representante Juvenil** en el Consejo Scout Nacional. Esa silla existe justo para asegurar esa voz."_
 15. **`info-box`** — Síntesis: _"Estos 4 principios proyectan al grupo. **Aspiracional** te empuja a mejorar. **Coherencia** te alinea por dentro. **Prospectiva** te hace pensar a largo plazo. **Participación Juvenil** te recuerda para quién es todo esto."_
 
 **Reflexión:** _"De los 4 principios de esta lección, ¿cuál crees que va a costarle más a tu grupo o región vivirlo plenamente? Escribe una sola acción chica que harías el próximo mes para fortalecerlo."_
@@ -266,7 +266,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 **Secciones (en orden):**
 
 1. **`info-box`** — Idea central de la lección.
-2. **`paragraph`** — Apertura: _"Ya viste para qué sirve la PNDI, sus 4 acciones, sus 4 fundamentos y sus 7 principios. Falta una última pieza: **a quién aplica**. La PNDI menciona tres sujetos: Grupo, Región y Nación. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en una de 4 000."_
+2. **`paragraph`** — Apertura: _"Ya viste para qué sirve la PNDI, sus 4 acciones, sus 4 fundamentos y sus 7 principios. Falta una última pieza: **a quién aplica**. La PNDI menciona tres sujetos: Grupo, Región y Nación — los mismos tres «niveles de aplicación» del Curso 1, que en el Curso 3 verás dentro de los 5 niveles del Movimiento. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en una de 4 000."_
 3. **`heading` (nivel 3)** — _"Los 3 sujetos de la política"_
 4. **`method-grid`** — 3 tarjetas:
     - 🏠 **Grupo** → _"El nivel local. Entre 20 y 80 personas, como cifra aproximada. La política aterriza en lo concreto: actas, libro contable, asambleas anuales, plan de grupo. La intuición y la confianza personal pesan mucho."_ (color verde)
@@ -275,7 +275,7 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 5. **`paragraph`** — _"Los 3 sujetos comparten la misma PNDI. Pero **la escala cambia el cómo**:"_
 6. **`list`** — Ejemplos de "mismo principio, distinta escala":
     - "**Democracia** en el grupo: votación en consejo de 7 personas con discusión cara a cara. En la nación: Asamblea Scout Nacional con cientos de delegados y reglamento de votaciones formal."
-    - "**Normatividad** en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el CSN crea, modifica y publica los reglamentos que todos van a aplicar."
+    - "**Normatividad** en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el Consejo Scout Nacional (CSN) crea, modifica y publica los reglamentos que todos van a aplicar."
     - "**Participación Juvenil** en el grupo: el Representante Rover del grupo lleva voz de los scouts y rovers a las decisiones. En la nación: la PNPJ 2024 ordena cuotas de participación de jóvenes en órganos asesores."
 7. **`info-box`** — _"Por eso esta línea tiene un Curso 3 entero dedicado a los **niveles y la estructura del Movimiento**. Acá solo necesitas saber que la política aplica a los tres y que las decisiones de un nivel impactan a los otros."_
 8. **`heading` (nivel 3)** — _"Tu brújula personal"_
@@ -398,3 +398,5 @@ Se enuncia en la Lección 1, se referencia en la Lección 3 (al introducir los f
 ---
 
 _Documento de diseño del Curso 2, versión inicial — 18 de mayo de 2026. Diseñado por Cowork siguiendo el patrón del Curso 1 y las pautas del documento `Recomendaciones-Cowork-Diseno-Cursos.md`. Pendiente de pilotaje conjunto del Nivel 1 con los Cursos 3-6._
+
+_**Piloto del voluntario novato (08-dic-2026).** Del informe `docs/piloto-novato/2026-12-06-di/informe.md` (H-01, H-09, H-11, H-12, H-15): glosas de C.S.N. (L4), Comunidad/Nómadas Scout, patrulla y «al menos dos ramas» (glosario: Ramas y Unidades, Sistema de Patrulla); el asiento juvenil se aclara como un joven y no un consejero adulto (Estatuto 2025, p. 18 y 21; Reglamento Nacional, p. 43); la L6 dice que los 3 sujetos son los 3 niveles del Curso 1; CSN se desarrolla en la L6, y su quiz P1 deja de llamar «JSN» al Jefe Scout Nacional (en el glosario JSN es la Jefatura). Una reflexión con alternativa para quien no conoce el grupo. `contentVersion` 2026-12-08._

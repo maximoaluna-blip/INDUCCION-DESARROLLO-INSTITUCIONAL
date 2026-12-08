@@ -3,7 +3,7 @@
   "title": "Buenas Prácticas en Tu Grupo",
   "subtitle": "Curso 5 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Lo que tu grupo ya hace bien es la materia prima del Desarrollo Institucional. En ~30 minutos vas a entender qué es una buena práctica según el Cap. 10 de la PNDI 2017, conocer los 5 atributos que la diferencian de una rutina, recorrer los 8 ámbitos de gestión buscándolas en tu propio grupo y salir con un catálogo personal de buenas prácticas listo para alimentar el plan del Curso 6.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-08",
   "icon": "🌟",
   "duration": "30 minutos",
   "level": 1,
@@ -142,11 +142,11 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 En palabras simples:</strong> una buena práctica es algo que tu grupo <strong>hace bien, sabe por qué lo hace bien, lo puede repetir, y lo puede enseñar a otros</strong>. Las cuatro cosas juntas, no por separado."
+          "text": "<strong>💡 En palabras simples:</strong> una buena práctica es algo que tu grupo <strong>hace bien, sabe por qué lo hace bien, lo puede repetir, y lo puede enseñar a otros</strong>. Es otra forma de decir las tres condiciones de arriba: el ámbito es lo que hace bien, los fundamentos son el porqué, y repetirla y enseñarla sin depender de una persona es la tercera. Para <em>medir</em> qué tan madura está, la próxima lección te da los 5 atributos de la PNDI."
         }
       ],
       "reflection": {
-        "prompt": "Piensa en algo concreto que tu grupo hace y que tú considerarías 'una buena práctica'. ¿Cumple las tres condiciones (conectada con un ámbito, sostenida por fundamentos, repetible sin la persona)? Si una de las tres falla, ¿cuál es?"
+        "prompt": "Piensa en algo concreto que tu grupo hace y que tú considerarías 'una buena práctica'. ¿Cumple las tres condiciones (conectada con un ámbito, sostenida por fundamentos, repetible sin la persona)? Si una de las tres falla, ¿cuál es? Si todavía no conoces el grupo por dentro, piensa en algo que hayas visto hacer bien en una actividad, o pregúntale a quien lleva más tiempo."
       },
       "quiz": {
         "title": "Mini-quiz Lección 2",
@@ -183,7 +183,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "<strong>⏱️ 6 minutos · 1 idea central:</strong><br><strong>Innovadora, efectiva, sostenible, replicable, aplicable.</strong> Si una práctica no cumple los 5, es una rutina o un esfuerzo aislado — no una buena práctica."
+          "text": "<strong>⏱️ 6 minutos · 1 idea central:</strong><br><strong>Innovadora, efectiva, sostenible, replicable, aplicable.</strong> Las tres condiciones de la Lección 2 te dicen si algo es una práctica del grupo; estos 5 atributos miden su calidad. Mientras no cumple los 5, es una práctica en camino, todavía no una buena práctica completa."
         },
         {
           "type": "paragraph",
@@ -535,7 +535,7 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "🟢 <strong>Ámbitos en SÍ con 4-5 atributos:</strong> son las <strong>fortalezas documentables</strong>. Tu grupo ya hace algo bien — el siguiente paso es completar los atributos faltantes (si quedó alguno) y <strong>compartir la práctica con la región</strong>.",
+            "🟢 <strong>Ámbitos en SÍ con 4-5 atributos:</strong> son las <strong>fortalezas documentables</strong>. Tu grupo ya hace algo bien — el siguiente paso es documentarla, completar el atributo que falte (si quedó alguno) y, cuando cumpla los 5, <strong>compartir la práctica con la región</strong>.",
             "🟡 <strong>Ámbitos en SÍ con 1-3 atributos, o en PARCIAL:</strong> son las <strong>oportunidades de madurez</strong>. Hay materia prima — falta fortalecerla. El Curso 6 va a generar metas-tipo específicas para subir el número de atributos cumplidos.",
             "🔴 <strong>Ámbitos en NO:</strong> son las <strong>brechas a construir</strong>. El grupo todavía no tiene una práctica en ese ámbito — y eso, lejos de ser una mala noticia, es información valiosa para priorizar el plan del Curso 6.",
             "⚪ <strong>Ámbitos marcados como 'No sé':</strong> son <strong>oportunidad de averiguar</strong>. Antes de hacer plan, vale conversar con el consejo o con el jefe — quizá la práctica existe pero tú no la conoces."

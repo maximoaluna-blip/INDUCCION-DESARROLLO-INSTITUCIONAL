@@ -52,7 +52,7 @@ Se enuncia en la Lección 1, se referencia al introducir cada uno de los 5 atrib
 |---|---|---|---|---|
 | 1 | 👋 Bienvenida | 3 min | "Lo que tu grupo ya hace bien es la materia prima del DI." | Empecé el catálogo |
 | 2 | 🧩 ¿Qué es una buena práctica? | 5 min | Es la articulación de fundamentos del DI con los ámbitos de gestión, aterrizada en una situación concreta y replicable. | Distingo una buena práctica |
-| 3 | 🏅 Los 5 atributos: el filtro de calidad | 6 min | Innovadora, efectiva, sostenible, replicable, aplicable. Si una práctica no cumple los 5, es una rutina o un esfuerzo aislado — no una buena práctica. | Manejo el filtro de 5 atributos |
+| 3 | 🏅 Los 5 atributos: el filtro de calidad | 6 min | Innovadora, efectiva, sostenible, replicable, aplicable. Las tres condiciones de la Lección 2 te dicen si algo es una práctica del grupo; estos 5 atributos miden su calidad. Mientras no cumple los 5, es una práctica en camino, todavía no una buena práctica completa. | Manejo el filtro de 5 atributos |
 | 4 | 🔄 Cómo se gestionan: el ciclo de mejora continua | 4 min | Las buenas prácticas no son estado — son proceso. Identificar → documentar → aplicar → revisar → mejorar → compartir. | Conozco el ciclo |
 | 5 | ✍️ Las buenas prácticas de tu grupo, ámbito por ámbito | 8 min | Recorrer los 8 ámbitos del Curso 4 buscando, en tu grupo, qué prácticas existen y filtrarlas con los 5 atributos. | Hice mi catálogo |
 | 6 | 📚 Tu catálogo y lo que viene | 4 min | El catálogo es el primer paso. Lo que ya brilla, se documenta y se comparte. Lo que está parcial, se fortalece. Lo que falta, se construye. | Conozco las prácticas de mi grupo |
@@ -107,9 +107,9 @@ Se enuncia en la Lección 1, se referencia al introducir cada uno de los 5 atrib
     - `label`: "📋 Ver la definición textual de la PNDI"
     - `text`: _"Las buenas prácticas son el resultado de la articulación de los fundamentos del Desarrollo Institucional con cada uno de los ámbitos de gestión. También surgen de la experiencia propia, así como de la de otras instituciones que ejecutan tareas similares."_
     - `source`: "Política Nacional de Desarrollo Institucional 2017, Capítulo 10, p. 14"
-10. **`info-box`** — Síntesis: _"💡 En palabras simples: **una buena práctica es algo que tu grupo hace bien, sabe por qué lo hace bien, lo puede repetir, y lo puede enseñar a otros**. Las cuatro cosas juntas, no por separado."_
+10. **`info-box`** — Síntesis: _"💡 En palabras simples: **una buena práctica es algo que tu grupo hace bien, sabe por qué lo hace bien, lo puede repetir, y lo puede enseñar a otros**. Es otra forma de decir las tres condiciones de arriba: el ámbito es lo que hace bien, los fundamentos son el porqué, y repetirla y enseñarla sin depender de una persona es la tercera. Para medir qué tan madura está, la próxima lección te da los 5 atributos de la PNDI."_
 
-**Reflexión:** _"Piensa en algo concreto que tu grupo hace y que tú considerarías 'una buena práctica'. ¿Cumple las tres condiciones (conectada con un ámbito, sostenida por fundamentos, repetible sin la persona)? Si una de las tres falla, ¿cuál es?"_
+**Reflexión:** _"Piensa en algo concreto que tu grupo hace y que tú considerarías 'una buena práctica'. ¿Cumple las tres condiciones (conectada con un ámbito, sostenida por fundamentos, repetible sin la persona)? Si una de las tres falla, ¿cuál es? Si todavía no conoces el grupo por dentro, piensa en algo que hayas visto hacer bien en una actividad, o pregúntale a quien lleva más tiempo."_
 
 **Quiz (2 preguntas):**
 
@@ -131,7 +131,7 @@ Se enuncia en la Lección 1, se referencia al introducir cada uno de los 5 atrib
 
 ### 4.4 Lección 3 — 🏅 Los 5 atributos: el filtro de calidad (6 min)
 
-**Idea central:** Innovadora, efectiva, sostenible, replicable, aplicable. Si una práctica no cumple los 5, es una rutina o un esfuerzo aislado — no una buena práctica.
+**Idea central:** Innovadora, efectiva, sostenible, replicable, aplicable. Las tres condiciones de la Lección 2 te dicen si algo es una práctica del grupo; estos 5 atributos miden su calidad. Mientras no cumple los 5, es una práctica en camino, todavía no una buena práctica completa.
 
 **Secciones (en orden):**
 
@@ -273,7 +273,7 @@ Se enuncia en la Lección 1, se referencia al introducir cada uno de los 5 atrib
     - Para cada ámbito: el estado (Sí / Parcial / No), la descripción y los atributos cumplidos como visualización compacta.
     - Conteo resumen: cuántos ámbitos en cada estado.
 4. **`list`** — Cómo interpretar cada estado:
-    - "🟢 **Ámbitos en SÍ con 4-5 atributos:** son las **fortalezas documentables**. Tu grupo ya hace algo bien — el siguiente paso es completar los atributos faltantes (si quedó alguno) y **compartir la práctica con la región** (Curso 22 del Nivel 4)."
+    - "🟢 **Ámbitos en SÍ con 4-5 atributos:** son las **fortalezas documentables**. Tu grupo ya hace algo bien — el siguiente paso es documentarla, completar el atributo que falte (si quedó alguno) y, cuando cumpla los 5, **compartir la práctica con la región** (Curso 22 del Nivel 4)."
     - "🟡 **Ámbitos en SÍ con 1-3 atributos, o en PARCIAL:** son las **oportunidades de madurez**. Hay materia prima — falta fortalecerla. El Curso 6 va a generar metas-tipo específicas para subir el número de atributos cumplidos."
     - "🔴 **Ámbitos en NO:** son las **brechas a construir**. El grupo todavía no tiene una práctica en ese ámbito — y eso, lejos de ser una mala noticia, es información valiosa para priorizar el plan del Curso 6."
     - "⚪ **Ámbitos marcados como 'No sé':** son **oportunidad de averiguar**. Antes de hacer plan, vale conversar con el consejo o con el jefe — quizá la práctica existe pero tú no la conoces."
@@ -418,3 +418,5 @@ Se enuncia en la Lección 1, se referencia al introducir cada uno de los 5 atrib
 ---
 
 _Documento de diseño del Curso 5 reescrito — 18 de mayo de 2026. Reemplaza el diseño anterior basado en dimensiones de salud sin respaldo normativo. Diseñado por Cowork con base doctrinal en los Capítulos 10 y 11 de la PNDI 2017. Mantiene la dinámica formativa de los Cursos 1-4 y la integración técnica con el Curso 6._
+
+_**Piloto del voluntario novato (08-dic-2026).** Del informe `docs/piloto-novato/2026-12-06-di/informe.md` (H-01, H-05, H-08): la L2 une su lista corta con las tres condiciones y anuncia los 5 atributos como el instrumento para medir (PNDI §10, ADR-071); la L3 ya no llama «rutina» a una práctica con menos de 5 atributos, sino práctica en camino; la L6 dice que lo verde se comparte cuando cumple los 5, como la L4. Una reflexión con alternativa para quien no conoce el grupo. `contentVersion` 2026-12-08._

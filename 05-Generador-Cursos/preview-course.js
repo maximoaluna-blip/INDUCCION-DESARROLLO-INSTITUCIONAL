@@ -229,7 +229,7 @@ function renderSection(section) {
         case 'brujula-action':
             const baOpts = (section.principios || [
                 { id: 'participacion-juvenil', name: 'Participación Juvenil', example: 'Priorizá metas que involucren a los chicos en las decisiones (ej. CR-fort SiScout con la patrulla, C-fort comunicación con familias).' },
-                { id: 'normatividad', name: 'Normatividad', example: 'CT-crear (documentación legal) y GR-crear/GR-fort (protocolos de riesgo) saltan al primer lugar.' },
+                { id: 'normatividad', name: 'Normatividad', example: 'CT-crear (base legal del grupo con la Región) y GR-crear/GR-fort (protocolos de riesgo) saltan al primer lugar.' },
                 { id: 'coherencia', name: 'Coherencia', example: 'C-fort (comunicación mensual con familias) y CT-fort (Asamblea según Reglamento) van al frente.' },
                 { id: 'colectividad-y-consenso', name: 'Colectividad y Consenso', example: 'G-crear / G-fort (gobernanza con actas y Fiscal) suben en prioridad.' }
             ]).map(p => `<div style="margin:8px 0;padding:10px 12px;background:#fff;border-left:3px solid #9c27b0;border-radius:4px;font-size:0.86em;">
@@ -259,7 +259,7 @@ function renderSection(section) {
                 <div style="font-weight:600;color:#4caf50;font-size:1em;margin-bottom:6px;">🎒 Sugerencia de cursos del Nivel 2 (contextual)</div>
                 <p style="font-size:0.9em;color:#555;margin:0 0 12px 0;">Lee el catálogo del Curso 5 y sugiere 2-3 cursos del Nivel 2 según los ámbitos donde el grupo tiene más brecha (NO) u oportunidad de fortalecer (PARCIAL).</p>
                 ${csList}
-                <div style="margin-top:10px;padding:10px;background:#fff3e0;border-radius:6px;font-size:0.82em;color:#666;font-style:italic;">[Disclaimer: los Cursos 7-14 del Nivel 2 están en construcción. La sugerencia orienta para cuando estén disponibles.]</div>
+
             </div>`;
         case 'pdf-generator':
             return `<div class="pdf-generator-preview" style="margin:20px 0;background:#f8f5fc;border:2px solid #622599;border-radius:8px;padding:18px;">

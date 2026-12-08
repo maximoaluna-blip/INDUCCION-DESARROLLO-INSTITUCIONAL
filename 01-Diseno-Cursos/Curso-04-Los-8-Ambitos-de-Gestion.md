@@ -50,7 +50,7 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
 | # | Lección | Duración | Idea central | Logro al completar |
 |---|---|---|---|---|
 | 1 | 👋 Bienvenida | 3 min | "Ponerle nombre a los ámbitos te da poder de gestión." | Empecé el recorrido |
-| 2 | 🗺️ Mapa de los 8 ámbitos (vista panorámica) | 5 min | Los 8 ámbitos cubren TODO el trabajo institucional del grupo, sin huecos ni dobles. | Veo el mapa completo |
+| 2 | 🗺️ Mapa de los 8 ámbitos (vista panorámica) | 5 min | Los 8 ámbitos cubren TODO el trabajo institucional del grupo, y cada uno se distingue de los otros por los recursos que usa y lo que produce. | Veo el mapa completo |
 | 3 | 🏛️ Ámbitos 1-3 — Gobernanza, Administración, Gestión de Recursos Económicos | 8 min | Estos tres ámbitos sostienen la **operación interna** del grupo. | Domino los ámbitos internos |
 | 4 | 🌐 Ámbitos 4-6 — Comunicaciones, Relaciones Internacionales, Crecimiento | 8 min | Estos tres ámbitos conectan al grupo con el **exterior y el futuro**. | Domino los ámbitos hacia afuera |
 | 5 | 🛡️ Ámbitos 7-8 — Gestión del Riesgo, Control y Reconocimiento | 6 min | Estos dos ámbitos **protegen** al grupo de lo que puede salir mal y le dan estímulo a lo que sale bien. | Domino los ámbitos protectores |
@@ -82,7 +82,7 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
 
 ### 4.3 Lección 2 — 🗺️ Mapa de los 8 ámbitos (vista panorámica) (5 min)
 
-**Idea central:** Los 8 ámbitos cubren TODO el trabajo institucional del grupo, sin huecos ni dobles. Conocerlos es como tener el plano de tu casa.
+**Idea central:** Los 8 ámbitos cubren TODO el trabajo institucional del grupo, y cada uno se distingue de los otros por los recursos que usa y lo que produce. Conocerlos es como tener el plano de tu casa.
 
 **Secciones (en orden):**
 
@@ -91,20 +91,20 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
 3. **`heading` (nivel 3)** — _"🧭 Los 8 ámbitos de un vistazo"_
 4. **`method-grid`** — 8 tarjetas, una por ámbito:
     - 🏛️ **1. Gobernanza** → _"Cómo se toman las decisiones, quién decide qué, cómo se documentan."_ (color morado)
-    - 🗂️ **2. Administración** → _"Activos, RR.HH. del grupo, obligaciones legales, servicios generales. La administración interna."_ (color azul oscuro)
-    - 💰 **3. Gestión de Recursos Económicos** → _"De dónde viene la plata, cómo se gestiona, qué proyectos se financian, márgenes y sostenibilidad."_ (color verde)
+    - 🗂️ **2. Administración** → _"Cuidar y controlar lo que el grupo ya tiene: la plata de la caja y del banco, los activos, los negocios del grupo, las obligaciones legales y los servicios generales."_ (color azul oscuro)
+    - 💰 **3. Gestión de Recursos Económicos** → _"Conseguir fondos adicionales a la cuota con actividades y proyectos: rifas, eventos, aliados, convocatorias. Márgenes y sostenibilidad."_ (color verde)
     - 📣 **4. Comunicaciones y Relaciones Interinstitucionales** → _"Cómo se comunica el grupo internamente, con su comunidad, con la prensa, con otras organizaciones."_ (color naranja)
     - 🌐 **5. Relaciones Internacionales** → _"Vínculo con OMMS, con OSN de otros países, con multilaterales (ONU, UNESCO, UNICEF)."_ (color azul claro)
     - 📈 **6. Crecimiento y Sistema de Información** → _"Cómo crece la membresía, cómo se registra y se hace seguimiento, las bases de datos del grupo."_ (color amarillo)
     - 🛡️ **7. Gestión del Riesgo** → _"Ambiente seguro, protección financiera, actividades seguras. Lo que evita que las cosas salgan mal."_ (color rojo)
     - 🏅 **8. Control y Reconocimiento** → _"Vigilancia, fiscalización, estímulos y reconocimientos. Lo que premia lo bueno y previene lo malo."_ (color dorado)
-5. **`info-box`** — Sub-ámbitos: _"Cada uno de los 8 ámbitos tiene **sub-ámbitos** que lo desagregan. Por ejemplo, **Administración** incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio, obligaciones legales con el Estado, servicios generales de planta física. En este curso ves el panorama; los Cursos 9-14 del Nivel 2 entran al detalle de cada uno."_
+5. **`info-box`** — Sub-ámbitos: _"Cada uno de los 8 ámbitos tiene **sub-ámbitos** que lo desagregan. Por ejemplo, **Administración** incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio (en un grupo, sus negocios, como una cantina), obligaciones legales con el Estado, servicios generales de planta física. En este curso ves el panorama; los Cursos 9-14 del Nivel 2 entran al detalle de cada uno."_
 6. **`policy-quote`**:
     - `label`: "📋 Ver lista oficial de la PNDI"
     - `text`: _"Los ámbitos de gestión del Desarrollo Institucional son: 8.2.1 Gobernanza; 8.2.2 Administración; 8.2.3 Gestión de Recursos Económicos; 8.2.4 Comunicaciones y Relaciones Interinstitucionales; 8.2.5 Relaciones Internacionales; 8.2.6 Crecimiento y Sistema de Información; 8.2.7 Gestión del Riesgo; 8.2.8 Control y Reconocimiento."_
     - `source`: "Política Nacional de Desarrollo Institucional 2017, Capítulo 8, Sección 8.2"
 
-**Reflexión:** _"Mira la lista de los 8 ámbitos. Sin pensar mucho: ¿cuáles dos son los que crees que tu grupo trabaja mejor? ¿Cuáles dos son los más descuidados? Tu intuición vale — vamos a contrastarla al final del curso."_
+**Reflexión:** _"Mira la lista de los 8 ámbitos. Sin pensar mucho: ¿cuáles dos son los que crees que tu grupo trabaja mejor? ¿Cuáles dos son los más descuidados? Tu intuición vale — vamos a contrastarla al final del curso. Si todavía no conoces el grupo por dentro, responde por lo que has visto como familia, o anota «no sé»."_
 
 **Quiz (2 preguntas):**
 
@@ -137,7 +137,7 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
     - **🏛️ Caso Grupo 'Catatumbo':** _"El consejo de grupo decide grabar todas las sesiones (con consentimiento), generar acta resumida al cierre, firmarla todos antes de salir y publicarla la semana siguiente en la carpeta compartida. Tres años después, cuando llega un padre a reclamar por una decisión vieja, en 4 minutos sacan la grabación y el acta. La reclamación se atiende sin tensión: hay evidencia y trazabilidad. **Gobernanza sana.**"_
 5. **`paragraph`** — _"¿Qué hizo posible eso? El grupo Catatumbo tenía resuelto su ámbito de **Gobernanza**: cómo se decide, quién decide, cómo se documenta. La PNDI 2017 (Cap. 8.2.1) lo describe en 5 elementos: **Gobierno** (los Consejos, elegidos, que conducen la institución), **Regulaciones** (las normas internas que se crean, revisan o eliminan), **Estructuras** (los órganos definidos en estatutos y reglamentos — Curso 3), **Funciones** (las tareas de cada órgano y de quienes lo integran) y **Planificación Estratégica** (los objetivos y plazos que el grupo se pone, mirando oportunidades, amenazas, fortalezas y debilidades). El acta y la grabación de Catatumbo son 'Funciones' y 'Regulaciones' hechas carne."_
 6. **`heading` (nivel 3)** — _"🗂️ Ámbito 2 — Administración"_
-7. **`paragraph`** — _"¿Qué hizo posible eso? El grupo Coraje tenía resuelta su **Administración**: sabe qué tiene, qué se dañó y quién respondió. La PNDI agrupa esto en 7 sub-ámbitos: **recursos financieros**, **activos fijos y variables** (sede, carpas, equipos), **recursos humanos** (el personal que presta servicios profesionales, si el grupo lo tiene), **pasivos y obligaciones**, **unidades de negocio** (si el grupo opera una cantina, una tienda scout), **obligaciones legales con el Estado** (laborales, tributarias y las demás que le toquen; en un grupo, casi siempre a través de la personería de su Región — corregido el 27-sep-2026, ADR-092), y **servicios generales de planta física** (luz, agua, mantenimiento de la sede). El inventario semestral de Coraje es 'activos fijos y variables' hecho rutina."_ (movido después del caso — patrón historia-antes-que-definición)
+7. **`paragraph`** — _"¿Qué hizo posible eso? El grupo Coraje tenía resuelta su **Administración**: sabe qué tiene, qué se dañó y quién respondió. La PNDI agrupa esto en 7 sub-ámbitos: **recursos financieros**, **activos fijos y variables** (sede, carpas, equipos), **recursos humanos** (el personal que presta servicios profesionales, si el grupo lo tiene), **pasivos y obligaciones**, **unidades de negocio** (en la ASC, las formales son nacionales; en un grupo se habla de sus negocios, como una cantina o una tienda scout), **obligaciones legales con el Estado** (laborales, tributarias y las demás que le toquen; en un grupo, a través de la personería de su Región: el grupo no tiene personería jurídica propia —no es, ante el Estado, una persona jurídica por su cuenta— y actúa con la que le delega su Región o la Nación — corregido el 27-sep-2026, ADR-092, y el 08-dic-2026), y **servicios generales de planta física** (luz, agua, mantenimiento de la sede). El inventario semestral de Coraje es 'activos fijos y variables' hecho rutina."_ (movido después del caso — patrón historia-antes-que-definición)
 8. **`timeline`** — Micro-historia (2):
     - **🗂️ Caso Grupo 'Coraje':** _"El intendente hace inventario de carpas, equipos, libros y herramientas cada 6 meses, antes y después de la temporada de campamentos. Cuando un equipo se daña, queda registrado quién lo reportó y cuándo. Cuando llega un dirigente nuevo, no tiene que adivinar qué tienen — abre la planilla. **Administración sana.**"_
 9. **`heading` (nivel 3)** — _"💰 Ámbito 3 — Gestión de Recursos Económicos"_
@@ -146,7 +146,7 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
     - **💰 Caso Grupo 'Sumapaz':** _"Llegan a fin de año con margen de 22 % sobre ingresos. ¿Por qué? Porque diversificaron: cuota mensual familiar, kermés trimestral con el barrio, servicio de catering en eventos comunitarios (una vez al mes), una empresa local que aporta como aliado anual, y postulación a un fondo municipal. Cuando un padre pierde el trabajo y no puede pagar la cuota, el grupo le da beca con cargo a esa reserva — sin que el resto del año se afecte. **Recursos Económicos sanos.**"_
 12. **`info-box`** — Conexión: _"Estos tres ámbitos se ven en detalle en los Cursos 7 (Gobernanza Práctica), 9 (Administración del Grupo) y 10 (Finanzas Sanas) del Nivel 2. Acá viste el panorama; el detalle viene después."_
 
-**Reflexión:** _"De los 3 ámbitos de esta lección, escribe en una frase qué tan saludable está cada uno en tu grupo — usando una escala simple: 🟢 sano, 🟡 con observaciones, 🔴 frágil. Y la razón en pocas palabras."_
+**Reflexión:** _"De los 3 ámbitos de esta lección, escribe en una frase qué tan saludable está cada uno en tu grupo — usando una escala simple: 🟢 sano, 🟡 con observaciones, 🔴 frágil, o ⚪ no sé, si todavía no lo conoces por dentro. Y la razón en pocas palabras."_
 
 **Quiz (2 preguntas):**
 
@@ -378,3 +378,5 @@ Se enuncia en la Lección 1, se referencia en cada lección de ámbitos (3, 4, 5
 ---
 
 _Documento de diseño del Curso 4, versión inicial — 18 de mayo de 2026. Diseñado por Cowork siguiendo el patrón del Curso 1 y las pautas del documento `Recomendaciones-Cowork-Diseno-Cursos.md`. Incluye la distinción explícita entre los 8 ámbitos PNDI conceptuales, las 5 subcategorías operativas DNDI vigentes y las 6 áreas estratégicas del PPTX FLOR DE LIS II._
+
+_**Piloto del voluntario novato (08-dic-2026).** Del informe `docs/piloto-novato/2026-12-06-di/informe.md` (H-01, H-02, H-06, H-13): la L2 deja «sin huecos ni dobles» por la frase de la PNDI §8.1 (p. 9: cada ámbito se distingue por sus recursos y productos), y las tarjetas de Administración y Recursos Económicos siguen la PNDI §8.2.2 (p. 10) y §8.2.3 (p. 11); el quiz P1 de la L2 ya no llama «unidad de negocio» a la cantina del grupo (ADR-092 regla 3; Reglamento Nacional Art. 116, p. 36); la L3 explica que el grupo no tiene personería propia (Reglamento de Grupos Art. 1.2, p. 1, y 10.20, p. 42) y el quiz P1 deja el «casi siempre». Dos reflexiones admiten «no sé». `contentVersion` 2026-12-08._

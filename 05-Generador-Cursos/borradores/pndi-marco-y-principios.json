@@ -3,7 +3,7 @@
   "title": "La Política PNDI: Marco y Principios",
   "subtitle": "Curso 2 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Una política no es un papel para enmarcar — es la brújula que usas cuando el camino se bifurca. En ~30 minutos vas a recorrer los 4 fundamentos, los 7 principios y los 3 sujetos de la Política Nacional de Desarrollo Institucional con casos concretos del grupo scout, no con definiciones de manual. Al final saldrás con una brújula personal: un principio elegido por ti para guiar tu próximo dilema institucional.",
-  "contentVersion": "2026-11-25",
+  "contentVersion": "2026-12-08",
   "icon": "📜",
   "duration": "30 minutos",
   "level": 1,
@@ -284,7 +284,7 @@
         }
       ],
       "reflection": {
-        "prompt": "De los 4 fundamentos, ¿en cuál crees que tu grupo o región está más sólido? ¿En cuál está más flojo? Escribe un caso concreto que ilustre cada uno — el bueno y el flojo."
+        "prompt": "De los 4 fundamentos, ¿en cuál crees que tu grupo o región está más sólido? ¿En cuál está más flojo? Escribe un caso concreto que ilustre cada uno — el bueno y el flojo. Si todavía no conoces el grupo por dentro, usa lo que has visto como familia o como joven scout."
       },
       "quiz": {
         "title": "Mini-quiz Lección 3",
@@ -338,7 +338,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Caso:</strong> un consejero quiere expulsar a un dirigente porque <em>“siempre llega tarde”</em>. ¿Se puede? Si abres las normas, encuentras dos cosas. Primero, <strong>al consejo no le toca sancionar a un adulto</strong>: eso lo hace la <strong>Corte de Honor Nacional</strong>, y el consejo —o cualquier miembro— lo que puede hacer es presentarle una queja. Segundo, el <strong>Código de Honor, Disciplinario y de Conducta</strong> (Resolución C.S.N. N° 004-22 de 2022) dice que la sanción depende de <strong>qué tan grave es la falta</strong>, y que el dirigente tiene derecho a defenderse antes de que se decida. Llegar tarde no es lo mismo que poner en riesgo a un chico, y no se sanciona igual. El principio de Normatividad protege tanto al dirigente como al grupo."
+          "text": "<strong>Caso:</strong> un consejero quiere expulsar a un dirigente porque <em>“siempre llega tarde”</em>. ¿Se puede? Si abres las normas, encuentras dos cosas. Primero, <strong>al consejo no le toca sancionar a un adulto</strong>: eso lo hace la <strong>Corte de Honor Nacional</strong>, y el consejo —o cualquier miembro— lo que puede hacer es presentarle una queja. Segundo, el <strong>Código de Honor, Disciplinario y de Conducta</strong> (Resolución C.S.N. N° 004-22 de 2022; C.S.N. es el Consejo Scout Nacional) dice que la sanción depende de <strong>qué tan grave es la falta</strong>, y que el dirigente tiene derecho a defenderse antes de que se decida. Llegar tarde no es lo mismo que poner en riesgo a un chico, y no se sanciona igual. El principio de Normatividad protege tanto al dirigente como al grupo."
         },
         {
           "type": "heading",
@@ -426,7 +426,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Caso:</strong> un grupo lleva 6 años con 35 chicos y 8 dirigentes, estable. El consejo está cómodo. Pero la PNDI les pregunta: ¿están aspirando a algo más? Tal vez abrir una Comunidad de Nómadas Scout para retener a los que crecen. Tal vez salir del barrio a una zona de menos cobertura scout. El Principio empuja a no confundir estabilidad con plenitud."
+          "text": "<strong>Caso:</strong> un grupo lleva 6 años con 35 chicos y 8 dirigentes, estable. El consejo está cómodo. Pero la PNDI les pregunta: ¿están aspirando a algo más? Tal vez abrir una Comunidad, la unidad de la rama Nómadas Scout (15 a 17 años), para retener a los que crecen. Tal vez salir del barrio a una zona de menos cobertura scout. El Principio empuja a no confundir estabilidad con plenitud."
         },
         {
           "type": "heading",
@@ -465,7 +465,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Caso:</strong> los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: <strong>escuchen a la patrulla primero</strong>. La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover, elegido por sus pares: el <strong>Miembro Juvenil del Consejo Scout Regional</strong> (los reglamentos lo llaman también <em>consejero juvenil regional</em>) y el <strong>Miembro Juvenil del Consejo Scout Nacional</strong>. Esa silla existe justo para asegurar esa voz."
+          "text": "<strong>Caso:</strong> los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: <strong>escuchen a la patrulla primero</strong> (la patrulla es el equipo de 6 a 8 scouts en que se organiza la Tropa). La participación del joven no es decorativa — moldea decisiones reales. En los consejos regionales y nacionales hay un lugar reservado para un Rover, elegido por sus pares: el <strong>Miembro Juvenil del Consejo Scout Regional</strong> (el Reglamento Nacional lo llama también <em>consejero juvenil regional</em>: es la misma persona, un joven, no uno de los consejeros adultos) y el <strong>Miembro Juvenil del Consejo Scout Nacional</strong>. Esa silla existe justo para asegurar esa voz."
         },
         {
           "type": "info-box",
@@ -496,7 +496,7 @@
               "Que los dirigentes de la tropa escuchen primero a las familias, y que luego las patrullas moldeen los detalles."
             ],
             "correctIndex": 1,
-            "evidencia": "los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: escuchen a la patrulla primero."
+            "evidencia": "los dirigentes de la tropa van a decidir el tema del próximo campamento. ¿Lo deciden solo los adultos? El Principio dice: escuchen a la patrulla primero"
           }
         ],
         "nextLabel": "Continuar a Lección 6 →"
@@ -514,7 +514,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ya viste para qué sirve la PNDI, sus 3 acciones (más la que añadimos), sus 4 fundamentos y sus 7 principios. Falta una última pieza: <strong>a quién aplica</strong>. La PNDI menciona tres sujetos: Grupo, Región y Nación. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en la Asamblea Scout Nacional, con delegados de todo el país."
+          "text": "Ya viste para qué sirve la PNDI, sus 3 acciones (más la que añadimos), sus 4 fundamentos y sus 7 principios. Falta una última pieza: <strong>a quién aplica</strong>. La PNDI menciona tres sujetos: Grupo, Región y Nación — los mismos tres «niveles de aplicación» del Curso 1, que en el Curso 3 verás dentro de los 5 niveles del Movimiento. Vamos a ver cómo se diferencian — porque no es lo mismo aplicar Democracia en una asamblea de 40 personas que en la Asamblea Scout Nacional, con delegados de todo el país."
         },
         {
           "type": "heading",
@@ -526,7 +526,7 @@
           "items": [
             {
               "title": "🏠 Grupo",
-              "description": "El nivel local. <strong>Los niños, niñas y jóvenes, sus familias y sus dirigentes, con al menos dos ramas funcionando.</strong> La política aterriza en lo concreto: actas, libro contable, asambleas anuales, plan de grupo. La intuición y la confianza personal pesan mucho.",
+              "description": "El nivel local. <strong>Los niños, niñas y jóvenes, sus familias y sus dirigentes, con al menos dos ramas funcionando</strong> (dos tramos de edad, por ejemplo Lobatos en la Manada y Scouts en la Tropa). La política aterriza en lo concreto: actas, libro contable, asambleas anuales, plan de grupo. La intuición y la confianza personal pesan mucho.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -553,8 +553,8 @@
           "ordered": false,
           "items": [
             "<strong>Democracia</strong> en el grupo: votación en consejo de 7 personas con discusión cara a cara. En la nación: Asamblea Scout Nacional con cien delegados con voto, de todas las regiones, y reglas de votación formales.",
-            "<strong>Normatividad</strong> en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el CSN crea, modifica y publica los reglamentos que todos van a aplicar.",
-            "<strong>Participación Juvenil</strong> en el grupo: un Rover, elegido por los Rovers del grupo, se sienta en el Consejo de Grupo con voz y voto (el Estatuto lo llama <em>consejero juvenil</em>). En la nación: el Consejo Scout Nacional tiene un asiento con voz y voto para el Miembro Juvenil, un joven mayor de edad elegido por sus pares."
+            "<strong>Normatividad</strong> en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el Consejo Scout Nacional (CSN) crea, modifica y publica los reglamentos que todos van a aplicar.",
+            "<strong>Participación Juvenil</strong> en el grupo: un Rover, elegido por los Rovers del grupo, se sienta en el Consejo de Grupo con voz y voto (el Estatuto lo llama <em>consejero juvenil</em>; es un joven, no uno de los consejeros adultos del Consejo). En la nación: el Consejo Scout Nacional tiene un asiento con voz y voto para el Miembro Juvenil, un joven mayor de edad elegido por sus pares."
           ]
         },
         {
@@ -601,12 +601,12 @@
           {
             "text": "En la Asamblea Regional, un consejero dice que la PNDI «es cosa del grupo». Otro le muestra cómo cambia la escala de un mismo principio, la Normatividad, entre el grupo y la nación. ¿Qué ejemplo coincide con la lección?",
             "options": [
-              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, la Asamblea Scout Nacional (ASN) crea y modifica los reglamentos.",
-              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Consejo Scout Nacional (CSN) crea y modifica los reglamentos.",
-              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Jefe Scout Nacional (JSN) crea y modifica los reglamentos."
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, la Asamblea Scout Nacional crea y modifica los reglamentos.",
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Consejo Scout Nacional crea y modifica los reglamentos.",
+              "En el grupo, el jefe abre el reglamento de grupos cuando duda; en la nación, el Jefe Scout Nacional crea y modifica los reglamentos."
             ],
             "correctIndex": 1,
-            "evidencia": "Normatividad en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el CSN crea, modifica y publica los reglamentos que todos van a aplicar."
+            "evidencia": "Normatividad en el grupo: el jefe abre el reglamento de grupos cuando hay duda. En la nación: el Consejo Scout Nacional (CSN) crea, modifica y publica los reglamentos que todos van a aplicar."
           },
           {
             "text": "Antes de una reunión difícil, tres consejeros cuentan cómo llenaron la plantilla de su brújula personal. ¿Quién la armó como propone la lección?",

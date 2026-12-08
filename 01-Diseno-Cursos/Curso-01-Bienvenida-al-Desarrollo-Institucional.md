@@ -133,7 +133,7 @@ Este hook se enuncia explícitamente en la Lección 1 (Bienvenida) al abrir el c
 1. **`info-box`** — Idea central de la lección.
 2. **`paragraph`** — Apertura: _"Hablemos de los cinco mitos que escuchamos una y otra vez en los grupos. Si alguna vez has pensado uno de estos, no estás solo. Pero queremos que salgas de aquí pensando distinto."_
 3. **`heading` (nivel 3)** — _"Mito 1 — 'Eso es trabajo de los comisionados, no mío'"_
-4. **`paragraph`** — Refutación: el comisionado coordina y orienta, pero quien aterriza el DI en la realidad del grupo son los adultos del consejo y todos los voluntarios. La PNDI explícita 3 niveles de aplicación (Nacional, Regional, **Grupo**).
+4. **`paragraph`** — Refutación: el comisionado coordina y orienta, pero quien aterriza el DI en la realidad del grupo son los adultos del consejo y todos los voluntarios. La PNDI explicita 3 niveles de aplicación (Nacional, Regional, **Grupo**).
 5. **`heading` (nivel 3)** — _"Mito 2 — 'DI es papeleo y burocracia'"_
 6. **`paragraph`** — Refutación: el documento existe para sostener la práctica, no al revés. Acta sin reunión = papel muerto. Reunión sin acta = recuerdo que se borra. Ambas se necesitan.
 7. **`heading` (nivel 3)** — _"Mito 3 — 'Si los chicos están bien, lo institucional puede esperar'"_
@@ -144,7 +144,7 @@ Este hook se enuncia explícitamente en la Lección 1 (Bienvenida) al abrir el c
 12. **`paragraph`** — Refutación: hay momentos para los expertos (un contador, un abogado, alguien que sepa de seguros). Pero la mayor parte del DI cotidiano se hace con sentido común, método y compromiso. Ningún jefe de grupo nació sabiendo; aprendió haciendo + acompañado.
 13. **`info-box`** — Cierre: _"Si hubo un mito que reconociste como tuyo: bienvenido al club. Ahora lo importante es que ya tienes con qué responderle a quien lo repita."_
 
-**Reflexión:** _"Piensa en una persona concreta de tu grupo o región (puedes usar solo su rol o iniciales) que alguna vez dijo o pensó algo parecido a uno de estos 5 mitos — y en qué momento fue (una reunión, una salida, una conversación de pasillo). Escribe qué dijo y qué le responderías hoy, con tus propias palabras."_
+**Reflexión:** _"Piensa en alguien de tu grupo o región (solo por su rol, sin nombre ni iniciales) que alguna vez dijo o pensó algo parecido a uno de estos 5 mitos. Escribe qué dijo y qué le responderías hoy, con tus propias palabras."_
 
 **Quiz (2 preguntas):**
 
@@ -171,11 +171,11 @@ Este hook se enuncia explícitamente en la Lección 1 (Bienvenida) al abrir el c
 **Secciones (en orden):**
 
 1. **`info-box`** — Idea central de la lección.
-2. **`paragraph`** — Apertura: _"En la próxima lección entras al detalle. Pero antes necesitas un mapa simple. La Asociación Scouts de Colombia, como cualquier institución sana, tiene tres tipos de órganos en cada nivel."_
+2. **`paragraph`** — Apertura: _"En la próxima lección entras al detalle. Pero antes necesitas un mapa simple. La Asociación Scouts de Colombia, como cualquier institución sana, tiene tres tipos de órganos: de gobierno, de operación y de control (así los nombra la PNDI). Las tres funciones están en cada nivel, pero no con los mismos órganos: en el grupo, por ejemplo, el control de las cuentas lo lleva una persona, el Contador."_
 3. **`method-grid`** — Tres tipos de órganos con icono distinto:
     - 🏛️ **Gobierno** — _Asambleas y Consejos. Deciden el rumbo._ → Color morado.
-    - ⚙️ **Operación** — _Equipos de Jefatura. Ejecutan las decisiones._ → Color verde.
-    - 👁️ **Control** — _La Corte de Honor Nacional y la Comisión Nacional de Vigilancia y Control. Velan por la legalidad y la ética — y en el país, no en cada grupo._ → Color amarillo.
+    - ⚙️ **Operación** — _Equipos de Jefatura (en el grupo, el Jefe de Grupo y sus dirigentes; en la región y en el país, el Jefe Scout y su equipo). Ejecutan las decisiones._ → Color verde.
+    - 👁️ **Control** — _Órganos y cargos de control. Velan por la legalidad, la ética y el cumplimiento. En el país son la Corte de Honor Nacional y la Comisión Nacional de Vigilancia y Control; en la región y en el grupo, el control de las cuentas lo lleva el Contador._ → Color amarillo.
 4. **`paragraph`** — Aplicación: _"En tu grupo: Asamblea de Grupo (aprueba el rumbo) → Consejo de Grupo (gobierna el día a día) → Equipo de Jefatura (ejecuta) → el Contador de Grupo, que ejerce el control de las cuentas (auditoría, seguimiento y control contable, fiscal y financiero). En tu región: Asamblea Regional → Consejo Regional → Jefatura Regional → el Contador Regional como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea). En el país: Asamblea Scout Nacional → Consejo Scout Nacional → Jefatura Scout Nacional → Comisión Nacional de Vigilancia y Control + Corte de Honor Nacional."_ (ADR-022, 02-ago-2026: el Fiscal/Revisor Fiscal de Grupo y Región no está vigente, reemplazado por el Contador.)
 5. **`heading` (nivel 3)** — _"La normatividad marco que rige todo"_
 6. **`list`** — Las 4 normas marco vigentes:
@@ -391,3 +391,5 @@ Este hook se enuncia explícitamente en la Lección 1 (Bienvenida) al abrir el c
 _Documento de diseño del Curso 1, versión inicial — 10 de mayo de 2026. Validado contra el marco metodológico de la plataforma y la biblioteca oficial de la ASC (scout.org.co/biblioteca, revisada el mismo día)._
 
 _**Privacidad del compromiso (02-oct-2026, ADR-116).** El registro promete que el compromiso del cierre se queda en el navegador, pero la reflexión lo pedía completo, y las reflexiones viajan a la hoja de la Asociación. Ahora la reflexión pide lo mínimo y sin nombres, y el compromiso completo va al recuadro «Compromiso Personal» (`commitmentBox`). Además se quitó la promesa de enviar el compromiso por correo, que el backend no cumple, y se declaró el `commitmentBox`. `contentVersion` 2026-10-02._
+
+_**Piloto del voluntario novato (08-dic-2026).** Del informe `docs/piloto-novato/2026-12-06-di/informe.md` (H-01, H-06, H-07, H-09, H-10, H-13, H-15): la bienvenida dice qué es cada cargo y que el curso sirve también a quien no tiene cargo; la L2 define administración (cuidar lo que el grupo tiene) y recursos económicos (fondos adicionales a la cuota, PNDI §8.2.2 p. 10 y §8.2.3 p. 11); la L3 corrige «explícita» por «explicita»; la L4 dice que los 3 niveles de la PNDI son los tres de los 5 que están en Colombia, que las tres funciones (gobierno, operación, control) están en cada nivel con órganos distintos (PNDI §7, p. 8), glosa «Equipos de Jefatura» y explica qué es la personería jurídica y que el grupo no la tiene (Reglamento de Grupos Art. 1.2, p. 1). De paso, la reflexión de la L3 ya no admite iniciales ni el momento (ADR-087). `contentVersion` 2026-12-08._

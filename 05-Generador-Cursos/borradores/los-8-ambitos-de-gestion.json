@@ -3,7 +3,7 @@
   "title": "Los 8 Ámbitos de Gestión",
   "subtitle": "Curso 4 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Recorrido panorámico de los 8 ámbitos de gestión que la PNDI 2017 identifica como el contenido operativo del Desarrollo Institucional. Una micro-historia por ámbito (no 8 definiciones). Al final, el adulto sabe ubicar cualquier decisión cotidiana del grupo en el ámbito que le corresponde.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🧭",
   "duration": "~35 min",
   "level": 1,
@@ -56,7 +56,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>Los 8 ámbitos cubren TODO el trabajo institucional del grupo, sin huecos ni dobles. Conocerlos es como tener el plano de tu casa."
+          "text": "<strong>⏱️ 5 minutos · 1 idea central:</strong><br>Los 8 ámbitos cubren TODO el trabajo institucional del grupo, y cada uno se distingue de los otros por los recursos que usa y lo que produce. Conocerlos es como tener el plano de tu casa."
         },
         {
           "type": "paragraph",
@@ -78,13 +78,13 @@
             },
             {
               "title": "🗂️ 2. Administración",
-              "description": "Activos, RR.HH. del grupo, obligaciones legales, servicios generales. La administración interna.",
+              "description": "Cuidar y controlar lo que el grupo ya tiene: la plata de la caja y del banco, los activos, los negocios del grupo, las obligaciones legales y los servicios generales.",
               "color": "#e3f2fd",
               "borderColor": "#1565c0"
             },
             {
               "title": "💰 3. Gestión de Recursos Económicos",
-              "description": "De dónde viene la plata, cómo se gestiona, qué proyectos se financian, márgenes y sostenibilidad.",
+              "description": "Conseguir fondos adicionales a la cuota con actividades y proyectos: rifas, eventos, aliados, convocatorias. Márgenes y sostenibilidad.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -122,7 +122,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>🧩 Sub-ámbitos:</strong> Cada uno de los 8 ámbitos tiene <strong>sub-ámbitos</strong> que lo desagregan. Por ejemplo, <strong>Administración</strong> incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio, obligaciones legales con el Estado, servicios generales de planta física. En este curso ves el panorama; los Cursos 9-14 del Nivel 2 entran al detalle de cada uno."
+          "text": "<strong>🧩 Sub-ámbitos:</strong> Cada uno de los 8 ámbitos tiene <strong>sub-ámbitos</strong> que lo desagregan. Por ejemplo, <strong>Administración</strong> incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio (en un grupo, sus negocios, como una cantina), obligaciones legales con el Estado, servicios generales de planta física. En este curso ves el panorama; los Cursos 9-14 del Nivel 2 entran al detalle de cada uno."
         },
         {
           "type": "policy-quote",
@@ -132,20 +132,20 @@
         }
       ],
       "reflection": {
-        "prompt": "Mira la lista de los 8 ámbitos. Sin pensar mucho: ¿cuáles dos son los que crees que tu grupo trabaja mejor? ¿Cuáles dos son los más descuidados? Tu intuición vale — vamos a contrastarla al final del curso."
+        "prompt": "Mira la lista de los 8 ámbitos. Sin pensar mucho: ¿cuáles dos son los que crees que tu grupo trabaja mejor? ¿Cuáles dos son los más descuidados? Tu intuición vale — vamos a contrastarla al final del curso. Si todavía no conoces el grupo por dentro, responde por lo que has visto como familia, o anota «no sé»."
       },
       "quiz": {
         "title": "Mini-quiz Lección 2",
         "questions": [
           {
-            "text": "El grupo abrió una cantina en la sede, que funciona como su unidad de negocio. En el consejo discuten en qué ámbito de la PNDI ubicarla. ¿Qué dice la lección?",
+            "text": "El grupo abrió una cantina en la sede, un negocio propio que vende a las familias en cada reunión. En el consejo discuten en qué ámbito de la PNDI ubicarla. ¿Qué dice la lección?",
             "options": [
               "Que la cantina es de Administración, que entre sus sub-ámbitos tiene las unidades de negocio.",
               "Que la cantina es de Gestión de Recursos Económicos, que entre sus sub-ámbitos tiene las unidades de negocio.",
               "Que la cantina es de Gestión del Riesgo, que entre sus sub-ámbitos tiene las unidades de negocio."
             ],
             "correctIndex": 0,
-            "evidencia": "Por ejemplo, Administración incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio, obligaciones legales con el Estado, servicios generales de planta física."
+            "evidencia": "Por ejemplo, Administración incluye 7 sub-ámbitos: recursos financieros, activos fijos y variables, RRHH del grupo, pasivos y obligaciones, unidades de negocio (en un grupo, sus negocios, como una cantina), obligaciones legales con el Estado, servicios generales de planta física."
           },
           {
             "text": "En un taller, el consejo ubica dos decisiones del año: la primera no entra en ninguno de los 8 ámbitos y la segunda entra en tres a la vez. Según la lección, ¿qué concluyen?",
@@ -209,7 +209,7 @@
         },
         {
           "type": "paragraph",
-          "text": "¿Qué hizo posible eso? El grupo Coraje tenía resuelta su <strong>Administración</strong>: sabe qué tiene, qué se dañó y quién respondió. La PNDI agrupa esto en 7 sub-ámbitos: <strong>recursos financieros</strong>, <strong>activos fijos y variables</strong> (sede, carpas, equipos), <strong>recursos humanos</strong> (el personal que presta servicios profesionales, si el grupo lo tiene), <strong>pasivos y obligaciones</strong>, <strong>unidades de negocio</strong> (si el grupo opera una cantina, una tienda scout), <strong>obligaciones legales con el Estado</strong> (laborales, tributarias y las demás que le toquen; en un grupo, casi siempre a través de la personería de su Región), y <strong>servicios generales de planta física</strong> (luz, agua, mantenimiento de la sede). El inventario semestral de Coraje es 'activos fijos y variables' hecho rutina."
+          "text": "¿Qué hizo posible eso? El grupo Coraje tenía resuelta su <strong>Administración</strong>: sabe qué tiene, qué se dañó y quién respondió. La PNDI agrupa esto en 7 sub-ámbitos: <strong>recursos financieros</strong>, <strong>activos fijos y variables</strong> (sede, carpas, equipos), <strong>recursos humanos</strong> (el personal que presta servicios profesionales, si el grupo lo tiene), <strong>pasivos y obligaciones</strong>, <strong>unidades de negocio</strong> (en la ASC, las formales son nacionales; en un grupo se habla de sus negocios, como una cantina o una tienda scout), <strong>obligaciones legales con el Estado</strong> (laborales, tributarias y las demás que le toquen; en un grupo, a través de la personería de su Región: el grupo no tiene personería jurídica propia —no es, ante el Estado, una persona jurídica por su cuenta— y actúa con la que le delega su Región o la Nación), y <strong>servicios generales de planta física</strong> (luz, agua, mantenimiento de la sede). El inventario semestral de Coraje es 'activos fijos y variables' hecho rutina."
         },
         {
           "type": "heading",
@@ -235,7 +235,7 @@
         }
       ],
       "reflection": {
-        "prompt": "De los 3 ámbitos de esta lección, escribe en una frase qué tan saludable está cada uno en tu grupo — usando una escala simple: 🟢 sano, 🟡 con observaciones, 🔴 frágil. Y la razón en pocas palabras."
+        "prompt": "De los 3 ámbitos de esta lección, escribe en una frase qué tan saludable está cada uno en tu grupo — usando una escala simple: 🟢 sano, 🟡 con observaciones, 🔴 frágil, o ⚪ no sé, si todavía no lo conoces por dentro. Y la razón en pocas palabras."
       },
       "quiz": {
         "title": "Mini-quiz Lección 3",
@@ -243,12 +243,12 @@
           {
             "text": "El tesorero pregunta cómo cumple el grupo sus obligaciones tributarias y laborales con el Estado, que la lección pone entre los sub-ámbitos de Administración. ¿Qué le respondes según la lección?",
             "options": [
-              "Que casi siempre las cumple a través de su propia personería jurídica, la del grupo.",
-              "Que casi siempre las cumple a través de la personería jurídica de su Región.",
-              "Que casi siempre las cumple a través de la personería del colegio que lo acoge."
+              "Que las cumple a través de su propia personería jurídica, la del grupo.",
+              "Que las cumple a través de la personería jurídica de su Región.",
+              "Que las cumple a través de la personería del colegio que lo acoge."
             ],
             "correctIndex": 1,
-            "evidencia": "obligaciones legales con el Estado (laborales, tributarias y las demás que le toquen; en un grupo, casi siempre a través de la personería de su Región)"
+            "evidencia": "obligaciones legales con el Estado (laborales, tributarias y las demás que le toquen; en un grupo, a través de la personería de su Región"
           },
           {
             "text": "Un grupo quiere postular, como Sumapaz, a un fondo municipal para financiar su huerta. ¿Qué herramienta de Gestión de Recursos Económicos le señala la lección para esa postulación?",
@@ -533,7 +533,7 @@
               "Que conviven: la PNDI fija el universo en 8 ámbitos y la DNDI ordena hoy 5 prioridades, entre ellas Proyectos."
             ],
             "correctIndex": 2,
-            "evidencia": "la Dirección Nacional de Desarrollo Institucional no organiza sus documentos en 8 ámbitos, sino en 5 subcategorías : A Salvo del Peligro, Calidad, Crecimiento, Gestión del Riesgo y Proyectos"
+            "evidencia": "la Dirección Nacional de Desarrollo Institucional no organiza sus documentos en 8 ámbitos, sino en 5 subcategorías: A Salvo del Peligro, Calidad, Crecimiento, Gestión del Riesgo y Proyectos"
           },
           {
             "text": "Camila es tesorera. En su grupo la Gestión de Recursos Económicos va bien y Comunicaciones está descuidada, y a ella le apasiona el diseño gráfico. Ya aplicó dos de los tres criterios de la lección. ¿Qué debe preguntarse con el tercero?",

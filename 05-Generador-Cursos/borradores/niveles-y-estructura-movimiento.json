@@ -3,7 +3,7 @@
   "title": "Niveles y Estructura del Movimiento",
   "subtitle": "Curso 3 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Aterriza la estructura completa del Movimiento Scout: 5 niveles (Mundial, Interamericano, Nacional, Regional, Local) con su arquitectura de órganos por nivel. Importante: la estructura es asimétrica — no se replica el mismo modelo de tres órganos uniformes en cada nivel.",
-  "contentVersion": "2026-11-25",
+  "contentVersion": "2026-12-08",
   "icon": "🏗️",
   "duration": "~35 min",
   "level": 1,
@@ -24,7 +24,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En una jefatura regional me contaron esta historia. Una mamá llegó al grupo a reclamar por una decisión que afectó a su hijo en una salida. Habló con el jefe. El jefe la mandó al consejo. El consejo le dijo <em>“eso lo decidió el comisionado regional”</em>. El comisionado le dijo <em>“eso lo regula la Jefatura Scout Nacional”</em>. La mamá se cansó, escribió a la Oficina Scout Mundial — y la queja terminó devuelta al grupo, al jefe, donde había empezado. <strong>Tres meses perdidos</strong>. Si alguien hubiera sabido el mapa institucional, la queja se atendía bien en el primer nivel."
+          "text": "En una jefatura regional me contaron esta historia. Una mamá llegó al grupo a reclamar por una decisión que afectó a su hijo en una salida. Habló con el jefe. El jefe la mandó al consejo. El consejo le dijo <em>“eso lo decidió el comisionado regional”</em>. El comisionado le dijo <em>“eso lo regula la Jefatura Scout Nacional”</em> (el equipo ejecutivo del país). La mamá se cansó, escribió a la Oficina Scout Mundial — y la queja terminó devuelta al grupo, al jefe, donde había empezado. <strong>Tres meses perdidos</strong>. Si alguien hubiera sabido el mapa institucional, la queja se atendía bien en el primer nivel."
         },
         {
           "type": "paragraph",
@@ -283,7 +283,7 @@
             },
             {
               "title": "🛠️ Técnico — Jefatura Scout Nacional",
-              "description": "Equipo ejecutivo. Encabezado por el Jefe Scout Nacional. Ejecuta las decisiones del CSN, coordina las Direcciones Nacionales (DNAM, DNDI, DNPJ) y atiende el día a día operativo.",
+              "description": "Equipo ejecutivo. Encabezado por el Jefe Scout Nacional. Ejecuta las decisiones del CSN, coordina las Direcciones Nacionales (de Adultos, de Desarrollo Institucional y de Programa de Jóvenes) y atiende el día a día operativo.",
               "color": "#e3f2fd",
               "borderColor": "#2196f3"
             },
@@ -493,13 +493,13 @@
             },
             {
               "title": "⚙️ Administración — Consejo de Grupo",
-              "description": "Es la administración del día a día. Sus cargos los define el Manual de Cargos, que en esta materia manda (Acuerdo CSN 558/2023): al Presidente, al Vicepresidente, al Secretario y al Intendente del Consejo los nombra la <strong>Asamblea Scout de Grupo</strong> (fichas 2.1.2–2.1.5). El <strong>Tesorero</strong> es distinto: lo nombra el Consejo, le rinde cuentas y <strong>no forma parte de él</strong> (ficha 2.1.7). El Reglamento de Grupos (Art. 5.7) dice otra cosa, pero lo que regula sobre cargos de adultos está suspendido.",
+              "description": "Es la administración del día a día. Sus cargos los define el Manual de Cargos, que en esta materia manda (Acuerdo CSN 558/2023): al Presidente, al Vicepresidente, al Secretario y al Intendente del Consejo los nombra la <strong>Asamblea Scout de Grupo</strong> (fichas 2.1.2–2.1.5). El <strong>Tesorero</strong> es distinto: lo nombra el Consejo, le rinde cuentas y <strong>no forma parte de él</strong> (ficha 2.1.7). El Reglamento de Grupos (Art. 5.7) dice otra cosa, pero esa parte, la de los cargos de adultos, está suspendida: si en el consejo alguien lo cita para un cargo, lo que vale es la ficha del Manual.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
             {
               "title": "🛠️ Técnico — Equipo de Jefatura del Grupo",
-              "description": "Encabezado por el Jefe de Grupo. Son los dirigentes que efectivamente trabajan con los chicos en cada rama (Familia, Manada, Tropa, Comunidad, Clan).",
+              "description": "Encabezado por el Jefe de Grupo. Son los dirigentes que efectivamente trabajan con los chicos en cada unidad (Familia, Manada, Tropa, Comunidad, Clan). A cargo de cada unidad está un Jefe de Rama, que nombra el Jefe de Grupo.",
               "color": "#e3f2fd",
               "borderColor": "#2196f3"
             },
@@ -591,7 +591,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En la siguiente hoja vas a anotar quién es la persona concreta —con nombre completo— que ocupa cada cargo en tu grupo y tu región hoy. Si no lo sabes, anótalo como “pendiente averiguar”. La hoja es para ti."
+          "text": "En la siguiente hoja vas a anotar quién es la persona concreta —con nombre completo— que ocupa cada cargo en tu grupo y tu región hoy. Si no lo sabes —es lo normal si llevas poco en el grupo o todavía no tienes cargo—, anótalo como “pendiente averiguar”: el Jefe de Grupo o el Presidente del Consejo te pueden decir quién es. La hoja es para ti."
         },
         {
           "type": "mission-box",

@@ -70,7 +70,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 **Secciones (en orden):**
 
 1. **`info-box`** — Tiempo estimado (~30 min) y promesa: _"Al final vas a salir con un **plan personal de aporte al DI firmado**, listo para llevar al consejo de tu grupo o región, o para guardarlo como tu compromiso personal. Sin abstracciones. Con metas, plazos y primer paso definido."_
-2. **`paragraph`** — Apertura: _"Llegaste al final del Nivel 1. Atravesaste seis cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente."_
+2. **`paragraph`** — Apertura: _"Llegaste al final del Nivel 1. Atravesaste cinco cursos. Aprendiste qué es DI, conociste el marco doctrinal, ubicaste los órganos, recorriste los 8 ámbitos y construiste el catálogo de buenas prácticas de tu grupo. Pero todo eso pierde sentido si no se traduce en algo concreto que vas a hacer. Este curso es ese puente."_
 3. **`paragraph`** — _"La buena noticia: **no vas a empezar de cero**. Este curso lee automáticamente tu **catálogo de buenas prácticas del Curso 5** (los 8 ámbitos con su estado: Sí completo, parcial, o sin desarrollar) y tu **brújula personal del Curso 2** (el principio que elegiste como criterio primero). A partir de ahí te propone metas concretas y tú las personalizas."_
 4. **`info-box`** (nuevo) — _"<strong>'El aprendizaje sin compromiso es solo entretenimiento.'</strong> Así lo resumía un dirigente en el taller que dio origen a esta línea. Los cinco cursos anteriores te dieron el mapa. Este te pide dar el paso: convertir lo que aprendiste en un plan firmado. Al final de este curso, esa frase se cierra."_
 5. **`heading` (nivel 3)** — _"Lo que vas a vivir en este curso"_
@@ -136,7 +136,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 **Secciones (en orden):**
 
 1. **`info-box`** — Idea central de la lección + _"Cada una de estas 24 metas-tipo es una forma concreta de convertir aprendizaje en compromiso — no en entretenimiento."_
-2. **`paragraph`** — _"En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con **tres tipologías de meta por ámbito**, una para cada estado posible del catálogo:"_
+2. **`paragraph`** — _"En la próxima lección vas a armar tu plan. Antes, conoce el catálogo de metas-tipo que tienes a disposición. Están organizadas por los 8 ámbitos del Curso 4, con **tres tipologías de meta por ámbito**, una para cada estado del catálogo en el que ya sabes cómo está tu grupo. Los ámbitos que marcaste «No sé» todavía no tienen meta-tipo: primero se averigua con el consejo o con el jefe de grupo, como viste en la Lección 2, y después se elige la meta que corresponda. Las tres tipologías son:"_
 3. **`method-grid`** — 3 tarjetas con las tipologías:
     - 🟢 **Documentar y compartir** → _"Cuando el ámbito está en SÍ con 4-5 atributos cumplidos. La práctica ya funciona — el siguiente paso es escribirla y hacerla replicable, para que sobreviva al equipo actual y sirva a otros grupos."_ (color verde)
     - 🟡 **Fortalecer atributos** → _"Cuando el ámbito está en PARCIAL o en SÍ con 1-3 atributos. Hay materia prima — falta completar los atributos faltantes (por ejemplo, escribir el procedimiento que solo vive en la cabeza de alguien)."_ (color amarillo)
@@ -181,7 +181,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 20. **`method-grid`** — 3 metas-tipo:
     - 🟢 **CT-doc (12 meses):** _"Escribir el sistema de control y reconocimientos del grupo: cómo se vigila el cumplimiento, cómo se premian los aportes, ciclo de Asambleas. Compartirlo con grupos en formación."_
     - 🟡 **CT-fort (6 meses):** _"Realizar Asamblea Anual de Grupo cumpliendo el Reglamento (convocatoria con tiempo, quórum, actas) + establecer reconocimiento anual de dirigentes. Subir atributo de Efectiva."_
-    - 🔴 **CT-crear (3 meses):** _"Verificar y poner al día la documentación legal del grupo (personería jurídica, RUT, declaraciones). Es el primer paso del control: existir formalmente."_
+    - 🔴 **CT-crear (3 meses):** _"Verificar con la Región la base legal sobre la que actúa el grupo: el grupo no tiene personería jurídica propia y actúa con la delegada de su Región o de la Nación. Confirmar a nombre de quién están las cuentas y quién firma los contratos. Es el primer paso del control: saber con qué respaldo legal se actúa."_
 
 **Reflexión:** _"Mira las 24 metas-tipo organizadas por los 8 ámbitos. Dado tu catálogo del Curso 5, ¿cuáles 2-3 sientes que son las primeras que deberías abordar? Anótalas — las vas a usar en la siguiente lección. Recuerda: la regla simple es atender primero los ámbitos en NO o PARCIAL, antes que documentar los SÍ."_
 
@@ -266,12 +266,12 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 3. **`paragraph`** — _"En el Curso 2 elegiste un principio del DI como tu brújula personal. Ahora ese principio toma rol de criterio: cuando tengas un dilema entre dos metas, o entre una meta y otra prioridad del grupo, ese principio decide."_
 4. **`brujula-action`** (componente que toma el principio guardado y muestra ejemplos aplicados):
     - Si la brújula es **Participación Juvenil**: _"Tu criterio será priorizar metas que involucren a los chicos en las decisiones. Por ejemplo: en CR-fort (Plan de Captación) involucrá al clan; en C-fort (comunicación con familias) usá un boletín hecho con los rovers."_
-    - Si es **Normatividad**: _"Tu criterio será cuidar el cumplimiento del marco legal y reglamentario. CT-crear (documentación legal) y GR-crear/GR-fort (protocolos de riesgo) saltan al primer lugar de tu lista."_
+    - Si es **Normatividad**: _"Tu criterio será cuidar el cumplimiento del marco legal y reglamentario. CT-crear (base legal del grupo con la Región) y GR-crear/GR-fort (protocolos de riesgo) saltan al primer lugar de tu lista."_
     - Si es **Coherencia**: _"Tu criterio será que lo que prometemos lo cumplamos. C-fort (comunicación mensual con familias) y CT-fort (Asamblea cumpliendo Reglamento) van al frente."_
     - Si es **Colectividad y Consenso**: _"Tu criterio será que las decisiones sean tomadas con todos los actores. G-crear/G-fort (gobernanza con actas y Contador) suben en prioridad."_
     - (Y así para los 7 principios.)
 5. **`heading` (nivel 3)** — _"🎒 Cursos del Nivel 2 sugeridos para ti"_
-6. **`paragraph`** — _"El Nivel 2 de esta línea tiene 8 cursos, uno por ámbito de gestión. Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar (cuando estén publicados):"_
+6. **`paragraph`** — _"El Nivel 2 de esta línea tiene 8 cursos que profundizan los ámbitos de gestión (el de Control y Reconocimiento se trabaja en el Curso 17, del Nivel 3). Según los ámbitos donde tu grupo tiene mayor brecha (NO) o mayor oportunidad de fortalecer (PARCIAL) en el catálogo del Curso 5, te recomiendo estos 2-3 para empezar:"_
 7. **`courses-suggestion`** (componente que lee `catalogo-buenas-practicas-grupo` y sugiere cursos):
     - Si **Gobernanza** en NO/PARCIAL → **Curso 7 — Gobernanza Práctica**.
     - Si **Administración** en NO/PARCIAL → **Curso 9 — Administración del Grupo**.
@@ -284,7 +284,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
     - Adicionalmente, sugerir siempre el **Curso 8 — Planeación: del Plan Estratégico al POA** porque la planeación articula todos los ámbitos.
 8. **`info-box`** — _"📅 Disclaimer: los Cursos 7-14 del Nivel 2 están actualmente en construcción. Esta sugerencia te orienta para cuando estén disponibles. Por ahora, los materiales fuente (PNDI 2017, Plan Regional 2022-2025, Manual de Estímulos, etc.) están en [scout.org.co/biblioteca](https://scout.org.co/biblioteca)."_
 
-**Reflexión:** _"Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero cuando estén disponibles? ¿Por qué?"_
+**Reflexión:** _"Mira las 1-3 sugerencias de cursos del Nivel 2 que te aparecieron. ¿Cuál tomarías primero? ¿Por qué?"_
 
 **Quiz (2 preguntas):**
 
@@ -311,7 +311,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 **Secciones (en orden):**
 
 1. **`info-box`** — Idea central de la lección.
-2. **`paragraph`** — _"Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: firmar."_
+2. **`paragraph`** — _"Llegaste al final del Nivel 1 de la Línea Desarrollo Institucional. Empezaste preguntándote qué tenía que ver el DI contigo. Sales con hasta 5 metas concretas, plazos, primeros pasos definidos, y un mapa de cursos para seguir aprendiendo. Falta una sola cosa: firmar."_
 3. **`heading` (nivel 3)** — _"📜 Generá tu PDF firmable"_
 4. **`pdf-generator`** (componente que arma el PDF del plan):
     - Encabezado: nombre del adulto + grupo o región + fecha.
@@ -326,7 +326,7 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 6. **`paragraph`** — _"Una buena práctica de muchos adultos del Movimiento: llevar este plan a una reunión del consejo de grupo o regional. No para que sea aprobado (es tu plan personal), sino para hacerlo público dentro del equipo. Cuando otros lo conocen, se vuelve más fácil de cumplir — porque te van a preguntar."_
 7. **`info-box`** — _"💡 Si tu Presidente del Consejo está de acuerdo, puedes pedirle que firme el plan como testigo. No te genera obligación contractual, pero sí compromiso público dentro del equipo. Es un gesto fuerte."_
 8. **`heading` (nivel 3)** — _"🎯 Cierre del Nivel 1"_
-9. **`paragraph`** — _"Estás cerrando 6 cursos en los que pasaste de 'el DI es asunto ajeno' a 'tengo un plan personal con metas claras'. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es profundizar por ámbito (8 cursos). En el Nivel 3 especializarte por cargo (6 cursos). En el Nivel 4 abordar los transversales (4 cursos). Es un camino — y acaba de empezar."_
+9. **`paragraph`** — _"Estás cerrando 6 cursos en los que pasaste de 'el DI es asunto ajeno' a 'tengo un plan personal con metas claras'. Ese es el viaje del Nivel 1. Lo que viene en el Nivel 2 es profundizar por ámbito (8 cursos). En el Nivel 3, especializarte por cargo (3 cursos). En el Nivel 4, abordar los transversales (3 cursos). Es un camino — y acaba de empezar."_
 10. **`blockquote`** — _"El aprendizaje sin compromiso es solo entretenimiento. Hoy tu aprendizaje se volvió compromiso firmado. Bienvenido al equipo de los que sostienen — con plan en mano."_
 11. **`info-box`** — _"🗓️ **Próximo paso natural:** poné en tu calendario una alerta dentro de 3 meses para revisar tu plan. ¿Cuáles metas avanzaron? ¿Cuáles se atrasaron y por qué? Eso es Desarrollo Institucional aplicado a ti mismo."_
 
@@ -462,3 +462,5 @@ Se enuncia en la Lección 1, se referencia al construir cada meta en las Leccion
 _Documento de diseño del Curso 6, versión inicial — 18 de mayo de 2026. **Actualizado el 18 de mayo de 2026** para alinear con la reescritura del Curso 5 al enfoque de Buenas Prácticas. Diseñado por Cowork siguiendo el patrón del Curso 1 y las pautas del documento `Recomendaciones-Cowork-Diseno-Cursos.md`. Este es el curso de cierre del Nivel 1; convierte el aprendizaje teórico de los Cursos 1-5 en compromiso firmado y plan ejecutable. Catálogo de 24 metas-tipo (8 ámbitos × 3 tipologías: Documentar/Fortalecer/Crear) con plazos y recursos, plan-builder que lee `catalogo-buenas-practicas-grupo` del Curso 5 y `brujula-personal` del Curso 2, PDF firmable como entregable final._
 
 _**Privacidad del compromiso (02-oct-2026, ADR-116).** El registro promete que el compromiso del cierre se queda en el navegador, pero la reflexión lo pedía completo, y las reflexiones viajan a la hoja de la Asociación. Ahora la reflexión pide lo mínimo y sin nombres, y el compromiso completo va al recuadro «Compromiso Personal» (`commitmentBox`). Además se quitó el «Yo, ___» (pedía el nombre) y la promesa de que la frase «queda guardada en tu certificado», y se declaró el `commitmentBox`. `contentVersion` 2026-10-02._
+
+_**Piloto del voluntario novato (08-dic-2026).** Del informe `docs/piloto-novato/2026-12-06-di/informe.md` (H-01, H-02, H-03, H-14): **CT-crear** ya no pide poner al día la personería jurídica, el RUT ni las declaraciones «del grupo», porque el grupo no tiene personería propia (Reglamento de Grupos Art. 1.2, p. 1; 10.20, p. 42; ADR-092 regla 1): ahora pide verificar con la Región la base legal con la que actúa el grupo. La decisión anterior queda superada. La L3 dice qué pasa con los ámbitos en «No sé»; la L5 ya no dice «uno por ámbito» ni «cuando estén publicados» (el Nivel 2 tiene 8 cursos y Control está en el 17); la L6 cuenta 3 cursos en el Nivel 3 y 3 en el Nivel 4 (Plan de la línea v1.1 y v1.2, ADR-111 y ADR-122; `cursos.json`) y «hasta 5 metas». ⚠️ Falta el mismo cambio en `05-Generador-Cursos/templates/engine.linea.js` (etiqueta de CT-crear, consejo de la brújula «Normatividad» y aviso «Cursos 7-14 en construcción»): es archivo compartido y queda devuelto al orquestador. `contentVersion` 2026-12-08._
