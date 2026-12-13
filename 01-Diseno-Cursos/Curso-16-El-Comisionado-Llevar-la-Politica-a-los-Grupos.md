@@ -51,3 +51,12 @@
 - `contentVersion` 2026-10-02.
 
 _**Fuga de apertura (12-oct-2026, deuda del ADR-102).** `checkOvejaNegra` pasó a medir hasta 4 palabras y marcó L2P2, L6P1, L6P2 y L7P1: los dos distractores compartían la apertura y la correcta no. Se reescribió un distractor por pregunta para que arranque como la correcta; las correctas no cambiaron, y `contentVersion` pasó a 2026-10-12. En L2P2, la primera reescritura («a través del Jefe Scout Regional») la marcó la re-auditoría como defendible con el RR 6.9, aunque ese artículo esté suspendido para cargos; quedó «solo al final del periodo». En L6P1 y L6P2 se comprobaron los RN Arts. 72 y 76: no hay dispensa ni excepción. Re-auditoría doctrinal acotada de los distractores nuevos: OK._
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+Cotejo del 13-dic-2026 contra el Manual de cargos CNC-028-1, que reemplazó en la biblioteca al manual único de 2020/2022 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`; registro en `docs/decisiones-2026-12/correcciones-DI-2026-12-13.md`).
+- **DI-02:** el «En corto» de la L3 decía que tres fichas regionales (DI, Comunicaciones y Crecimiento) ponen a los Jefes de Grupo entre quienes les responden; en CNC-028-1 la de Relaciones Institucionales y Comunicaciones ya no los trae (p. 1). Ahora dice «dos fichas… Desarrollo Institucional y Crecimiento». La evidencia de la pregunta de la L3 no cambió.
+- **DI-03:** la tarjeta «Proyectos» decía «un ejecutivo regional»; el cargo vigente es el Comisionado Regional de Proyectos (p. 1).
+- **DI-07:** «a él, al Jefe o a su par nacional» pasa a «según el cargo: al Consejo Regional, al Jefe, a él o a su par nacional» (Crecimiento y Relaciones Institucionales responden también al Consejo Scout Regional; Gestión del Riesgo, al Jefe).
+- **DI-05 y DI-08:** la policy-quote del nombramiento coincide palabra por palabra; su fuente y las citas «Manual 2.2.25, Función 1/3/4» pasan a «Manual de cargos – Comisionado Regional de Desarrollo Institucional, CNC-028-1» con p. 1, 2, 2–3 y 3.
+- Las referencias «ficha 2.x.y» de las secciones anteriores de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.

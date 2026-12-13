@@ -3,7 +3,7 @@
   "title": "El Comisionado: llevar la Política a los grupos",
   "subtitle": "Curso 16 de la Línea Desarrollo Institucional · Nivel 3 — Especialización por cargo",
   "description": "Un comisionado no manda en los grupos: hace que la Política llegue a ellos. En este curso vas a ver quién nombra a un comisionado de la Jefatura y a quién responde, cómo está armada la comisión de Desarrollo Institucional, cómo el comisionado lleva la Política a los grupos dentro del plan de la Región, qué pide la afiliación de su equipo, y qué límites tiene el cargo: el Consejo, los dos niveles y las cuentas.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "🗺️",
   "duration": "~37 min",
@@ -76,14 +76,14 @@
           "type": "policy-quote",
           "label": "📋 Ver quién nombra al Comisionado Regional de Desarrollo Institucional",
           "text": "Responsable de su nombramiento Jefe Scout Regional, previo aval de la dirección Nacional de Desarrollo Institucional. Responde de su Gestión a: Consejo Scout Regional Jefe Scout Regional",
-          "source": "Manual de cargos, perfiles y funciones por competencias (DNAM, 2020), ficha 2.2.25 Comisionado Regional de Desarrollo Institucional, p. 342"
+          "source": "Manual de cargos – Comisionado Regional de Desarrollo Institucional (CNC-028-1), Descripción General, p. 1"
         },
         {
           "type": "method-grid",
           "items": [
             {
               "title": "🏔️ En la Región",
-              "description": "Los comisionados de la Jefatura —Programa de Jóvenes, Adultos, Desarrollo Institucional y sus comisiones— los nombra el Jefe Scout Regional, con el aval de la dirección o comisión nacional que dice cada ficha. A quién responden también lo dice la ficha: el de Desarrollo Institucional, al Consejo Regional y al Jefe (y la ficha del Director Nacional de Desarrollo Institucional también lo cuenta entre quienes le responden); los de su comisión, a quien diga su ficha (a él, al Jefe o a su par nacional). El comisionado administrativo es otra cosa: lo nombra el Consejo, con el Jefe, porque es un cargo del Consejo, no de la Jefatura.",
+              "description": "Los comisionados de la Jefatura —Programa de Jóvenes, Adultos, Desarrollo Institucional y sus comisiones— los nombra el Jefe Scout Regional, con el aval de la dirección o comisión nacional que dice cada ficha. A quién responden también lo dice la ficha: el de Desarrollo Institucional, al Consejo Regional y al Jefe (y la ficha del Director Nacional de Desarrollo Institucional también lo cuenta entre quienes le responden); los de su comisión, a quien diga su ficha (según el cargo: al Consejo Regional, al Jefe, a él o a su par nacional). El comisionado administrativo es otra cosa: lo nombra el Consejo, con el Jefe, porque es un cargo del Consejo, no de la Jefatura.",
               "color": "#e3f2fd",
               "borderColor": "#1565c0"
             },
@@ -179,7 +179,7 @@
             },
             {
               "title": "📑 Proyectos",
-              "description": "Un ejecutivo regional coordina la gestión, elaboración y ejecución de proyectos (Curso 11).",
+              "description": "El comisionado regional de proyectos coordina y apoya la gestión, elaboración y ejecución de proyectos de la Región (Curso 11).",
               "color": "#ede7f6",
               "borderColor": "#5e35b1"
             }
@@ -191,7 +191,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 En corto:</strong> tres fichas regionales de esta comisión —Desarrollo Institucional, Comunicaciones y Crecimiento— ponen a los Jefes de Grupo entre quienes «le responden de su gestión». Léelo como a quiénes acompaña, no como una cadena de mando: el Jefe de Grupo rinde cuentas en su grupo y ante el Jefe Scout Regional (Estatuto, Art. 19)."
+          "text": "<strong>💡 En corto:</strong> dos fichas regionales de esta comisión —Desarrollo Institucional y Crecimiento— ponen a los Jefes de Grupo entre quienes «le responden de su gestión». Léelo como a quiénes acompaña, no como una cadena de mando: el Jefe de Grupo rinde cuentas en su grupo y ante el Jefe Scout Regional (Estatuto, Art. 19)."
         }
       ],
       "reflection": {
@@ -236,7 +236,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Camilo armó su plan aparte. Pero la primera función de su ficha es <em>«Participar de la elaboración y ejecución del plan operativo regional en lo relacionado a Desarrollo Institucional»</em> (Manual 2.2.25, Función 1): proponer al Jefe Scout Regional los proyectos que juzgue necesarios, planear lo suyo dentro del plan regional y hacerle seguimiento. Y ese plan regional, a su vez, se arma con el Jefe Scout Nacional para que aporte al plan nacional:"
+          "text": "Camilo armó su plan aparte. Pero la primera función de su ficha es <em>«Participar de la elaboración y ejecución del plan operativo regional en lo relacionado a Desarrollo Institucional»</em> (Manual de cargos – Comisionado Regional de Desarrollo Institucional, CNC-028-1, Función 1, p. 2): proponer al Jefe Scout Regional los proyectos que juzgue necesarios, planear lo suyo dentro del plan regional y hacerle seguimiento. Y ese plan regional, a su vez, se arma con el Jefe Scout Nacional para que aporte al plan nacional:"
         },
         {
           "type": "policy-quote",
@@ -263,7 +263,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Son tres de las tareas de la cuarta función de su ficha (Manual 2.2.25, Función 4). El oficio de la animación territorial —visitar, escuchar, repartir los grupos entre la comisión— lo trabaja a fondo el Curso 18 de Programa de Jóvenes; aquí el foco es qué se lleva: la Política, sus ámbitos y sus buenas prácticas (Cursos 4 y 5)."
+          "text": "Son tres de las tareas de la cuarta función de su ficha (Manual de cargos – Comisionado Regional de Desarrollo Institucional, CNC-028-1, Función 4, p. 3). El oficio de la animación territorial —visitar, escuchar, repartir los grupos entre la comisión— lo trabaja a fondo el Curso 18 de Programa de Jóvenes; aquí el foco es qué se lleva: la Política, sus ámbitos y sus buenas prácticas (Cursos 4 y 5)."
         },
         {
           "type": "info-box",
@@ -312,7 +312,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Para su comisión, Camilo sumó a una abogada que revisa convenios y a un ingeniero que ordena los datos de crecimiento. Ninguno es dirigente y ninguno se ha afiliado: «vienen a ayudar, no a ser scouts». En una comisión de gestión, este es el límite más fácil de pasar por alto. Su ficha le pide detectar los perfiles que le faltan a la comisión, crear los equipos de trabajo que necesite y acompañar a quienes los integran (Manual 2.2.25, Función 3). Y el Reglamento Nacional le pone una condición:"
+          "text": "Para su comisión, Camilo sumó a una abogada que revisa convenios y a un ingeniero que ordena los datos de crecimiento. Ninguno es dirigente y ninguno se ha afiliado: «vienen a ayudar, no a ser scouts». En una comisión de gestión, este es el límite más fácil de pasar por alto. Su ficha le pide detectar los perfiles que le faltan a la comisión, crear los equipos de trabajo que necesite y acompañar a quienes los integran (Manual de cargos – Comisionado Regional de Desarrollo Institucional, CNC-028-1, Función 3, pp. 2–3). Y el Reglamento Nacional le pone una condición:"
         },
         {
           "type": "policy-quote",

@@ -43,3 +43,9 @@
 **Segunda y tercera vuelta.** Doctrinal: 3 mayores nuevos, **los tres distractores reescritos defendibles con otra norma** (el Art. 47 probablemente también exceptúa a los *colaboradores* —RG 4.2.3—, así que «ayudar sin cargo no exige afiliación» se defendía; «voz sin voto hasta renovar» existe en el RG 4.2 para un caso parecido; «lo aprueba el Jefe de Grupo» lo dice el RG 6.6.27 para la admisión al grupo) → reemplazados → verificación acotada **APTO**. Pedagógica: APTO CON MEJORAS MENORES (polaridad «elige la más exigente» → dos distractores que se pasan de estrictos; anclas solo en correctas; L5 P1 con datos nuevos) → aplicadas. ⚠️ Además el «crecimiento ≥2 %» estaba en la meta-tipo CR-fort del motor **y** en el Curso 6 publicado: quitado de los dos. Suite local 181 (178 + 3).
 
 _**Privacidad del compromiso (02-oct-2026, ADR-116).** El registro promete que el compromiso del cierre se queda en el navegador, pero la reflexión lo pedía completo, y las reflexiones viajan a la hoja de la Asociación. Ahora la reflexión pide lo mínimo y sin nombres, y el compromiso completo va al recuadro «Compromiso Personal» (`commitmentBox`). `contentVersion` 2026-10-02._
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+Cotejo del 13-dic-2026 contra el Manual de cargos CNC-028-1, que reemplazó en la biblioteca al manual único de 2020/2022 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`; registro en `docs/decisiones-2026-12/correcciones-DI-2026-12-13.md`).
+- **DI-08:** ficha 2.1.10 (p. 67) y 2.2.28 pasan a Jefe de Grupo (Descripción General, p. 1; Función 1, p. 2) y Comisionado Regional de Crecimiento (p. 1). La evidencia de la pregunta del Jefe de Grupo cambió solo en la cita, que sigue literal.
+- Las referencias «ficha 2.x.y» de las secciones anteriores de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.

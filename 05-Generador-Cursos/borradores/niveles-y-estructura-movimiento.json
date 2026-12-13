@@ -3,7 +3,7 @@
   "title": "Niveles y Estructura del Movimiento",
   "subtitle": "Curso 3 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Aterriza la estructura completa del Movimiento Scout: 5 niveles (Mundial, Interamericano, Nacional, Regional, Local) con su arquitectura de órganos por nivel. Importante: la estructura es asimétrica — no se replica el mismo modelo de tres órganos uniformes en cada nivel.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "🏗️",
   "duration": "~35 min",
   "level": 1,
@@ -408,7 +408,7 @@
             },
             {
               "title": "👁️ Control — Contador Regional",
-              "description": "Ejerce el control fiscal-contable de la región: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de Cargos y Perfiles). ⚠️ Ojo: si la región tiene <strong>personería jurídica propia</strong>, tiene <strong>además</strong> un <strong>Revisor Fiscal, que elige la Asamblea Regional</strong> (Reglamento Nacional, Art. 130; Reglamento de Regiones, 4.3.7) — verifica si tu región está en ese caso.",
+              "description": "Ejerce el control fiscal-contable de la región: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de cargos – Contador Regional, CNC-028-1, Función 1, p. 1). ⚠️ Ojo: si la región tiene <strong>personería jurídica propia</strong>, tiene <strong>además</strong> un <strong>Revisor Fiscal, que elige la Asamblea Regional</strong> (Reglamento Nacional, Art. 130; Reglamento de Regiones, 4.3.7) — verifica si tu región está en ese caso.",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }
@@ -416,7 +416,7 @@
         },
         {
           "type": "info-box",
-          "text": "⚠️ <strong>Sobre el Revisor Fiscal Regional:</strong> el Reglamento Nacional de Regiones Scout (Art. 1.20.5) y el Estatuto (Art. 22) lo mencionan, pero el cargo no aparece en el Manual de Cargos y Perfiles vigente; por eso, en el día a día, el control lo lleva el Contador Regional. Una región con personería jurídica propia sí tiene Revisor Fiscal, además del Contador: el Reglamento Nacional (Art. 130) le pide registrarlo."
+          "text": "⚠️ <strong>Sobre el Revisor Fiscal Regional:</strong> el Reglamento Nacional de Regiones Scout (Art. 1.20.5) y el Estatuto (Art. 22) lo mencionan, pero el cargo no aparece en el Manual de cargos vigente (CNC-028-1); por eso, en el día a día, el control lo lleva el Contador Regional. Una región con personería jurídica propia sí tiene Revisor Fiscal, además del Contador: el Reglamento Nacional (Art. 130) le pide registrarlo."
         },
         {
           "type": "heading",
@@ -493,7 +493,7 @@
             },
             {
               "title": "⚙️ Administración — Consejo de Grupo",
-              "description": "Es la administración del día a día. Sus cargos los define el Manual de Cargos, que en esta materia manda (Acuerdo CSN 558/2023): al Presidente, al Vicepresidente, al Secretario y al Intendente del Consejo los nombra la <strong>Asamblea Scout de Grupo</strong> (fichas 2.1.2–2.1.5). El <strong>Tesorero</strong> es distinto: lo nombra el Consejo, le rinde cuentas y <strong>no forma parte de él</strong> (ficha 2.1.7). El Reglamento de Grupos (Art. 5.7) dice otra cosa, pero esa parte, la de los cargos de adultos, está suspendida: si en el consejo alguien lo cita para un cargo, lo que vale es la ficha del Manual.",
+              "description": "Es la administración del día a día. Sus cargos los define el Manual de Cargos, que en esta materia manda (Acuerdo CSN 558/2023): al Presidente, al Vicepresidente, al Secretario y al Intendente del Consejo los nombra la <strong>Asamblea Scout de Grupo</strong> (Manual de cargos CNC-028-1, ficha de cada cargo, p. 1). El <strong>Tesorero</strong> es distinto: lo nombra el Consejo, le rinde cuentas y <strong>no forma parte de él</strong> (Manual de cargos – Tesorero de Grupo, CNC-028-1, p. 1). El Reglamento de Grupos (Art. 5.7) dice otra cosa, pero esa parte, la de los cargos de adultos, está suspendida: si en el consejo alguien lo cita para un cargo, lo que vale es la ficha del Manual.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
@@ -511,7 +511,7 @@
             },
             {
               "title": "👁️ Control — Contador de Grupo",
-              "description": "Ejerce el control fiscal-contable del grupo: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de Cargos y Perfiles). El cargo de Fiscal/Revisor Fiscal que menciona el Reglamento de 2013 (Art. 1.19.5) no está vigente/operativo — confirmado por la Jefatura Scout Nacional.",
+              "description": "Ejerce el control fiscal-contable del grupo: auditoría, seguimiento y control de los asuntos contables, fiscales y financieros (Manual de cargos – Contador de Grupo, CNC-028-1, Función 1, p. 1). El cargo de Fiscal/Revisor Fiscal que menciona el Reglamento de 2013 (Art. 1.19.5) no está vigente/operativo — confirmado por la Jefatura Scout Nacional.",
               "color": "#fff9c4",
               "borderColor": "#fbc02d"
             }

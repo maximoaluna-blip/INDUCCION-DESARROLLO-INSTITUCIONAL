@@ -3,7 +3,7 @@
   "title": "Finanzas Sanas: Presupuesto y Tesorería",
   "subtitle": "Curso 10 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "La plata del grupo no es de nadie: por eso todos tienen que poder verla. En este curso vas a recorrer las reglas que cuidan el dinero de un grupo scout: de quién es, quién decide, quién la maneja y quién la vigila; cómo se fijan las cuotas y el presupuesto; cómo puede entrar la plata y cómo no; y cómo se rinden cuentas y qué pasa cuando no se rinden.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "💰",
   "duration": "~32 min",
@@ -161,13 +161,13 @@
             },
             {
               "title": "💵 Tesorero de Grupo — maneja y rinde cuentas",
-              "description": "Recauda y custodia los dineros, maneja la caja menor, hace los pagos autorizados y rinde cuentas al Consejo del saldo, los movimientos y la ejecución del presupuesto (Manual de Cargos, 2.1.7).",
+              "description": "Recauda y custodia los dineros, maneja la caja menor, hace los pagos autorizados y rinde cuentas al Consejo del saldo, los movimientos y la ejecución del presupuesto (Manual de cargos – Tesorero de Grupo, CNC-028-1, pp. 1–2).",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
             {
               "title": "🔍 Contador de Grupo — vigila y alerta",
-              "description": "Audita los asuntos contables y financieros, revisa que los libros estén al día y que cada movimiento tenga soporte, y avisa a tiempo de lo irregular (Manual de Cargos, 2.1.8).",
+              "description": "Audita los asuntos contables y financieros, revisa que los libros estén al día y que cada movimiento tenga soporte, y avisa a tiempo de lo irregular (Manual de cargos – Contador de Grupo, CNC-028-1, Función 1, pp. 1–2).",
               "color": "#fff3e0",
               "borderColor": "#ff9800"
             }
@@ -177,7 +177,7 @@
           "type": "policy-quote",
           "label": "📋 Ver cómo define el Manual al Tesorero",
           "text": "Es el responsable de recaudar, custodiar y supervisar el manejo de los fondos y el uso de los recursos del Grupo Scout, en coordinación con el presidente del consejo de grupo.",
-          "source": "Manual de cargos, perfiles y funciones por competencias (DNAM, ago-2020), ficha 2.1.7 «Tesorero de Grupo», p. 50. Lo nombra el Consejo Scout de Grupo y le responde de su gestión"
+          "source": "Manual de cargos – Tesorero de Grupo (CNC-028-1), Descripción General, p. 1. Lo nombra el Consejo Scout de Grupo y le responde de su gestión"
         },
         {
           "type": "info-box",
@@ -253,20 +253,20 @@
         },
         {
           "type": "paragraph",
-          "text": "Ya viste en el Curso 8 que el presupuesto sale del Plan de Grupo y lo aprueba la Asamblea, y en el Curso 7 que el Consejo lo revisa cada mes. Lo que se agrega aquí es <strong>qué mirar</strong>: el Tesorero no solo informa cuánto hay en la cuenta, sino cómo va el gasto frente a lo presupuestado (Manual de Cargos, 2.1.7). Y al cerrar el año, el Consejo lleva a la Asamblea un <strong>informe detallado del origen y la aplicación de los fondos</strong>, con el balance general (10.18)."
+          "text": "Ya viste en el Curso 8 que el presupuesto sale del Plan de Grupo y lo aprueba la Asamblea, y en el Curso 7 que el Consejo lo revisa cada mes. Lo que se agrega aquí es <strong>qué mirar</strong>: el Tesorero no solo informa cuánto hay en la cuenta, sino cómo va el gasto frente a lo presupuestado (Manual de cargos – Tesorero de Grupo, CNC-028-1, p. 2). Y al cerrar el año, el Consejo lleva a la Asamblea un <strong>informe detallado del origen y la aplicación de los fondos</strong>, con el balance general (10.18)."
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
             "<strong>En la Asamblea:</strong> se aprueba el presupuesto, con base en el Plan de Grupo (lo viste en el Curso 8).",
-            "<strong>Cada mes:</strong> el Consejo aprueba o imprueba las cuentas del mes (5.6.8), y para eso el Tesorero le rinde cuentas del saldo, los movimientos y cómo va la ejecución frente al presupuesto (Manual de Cargos, 2.1.7).",
+            "<strong>Cada mes:</strong> el Consejo aprueba o imprueba las cuentas del mes (5.6.8), y para eso el Tesorero le rinde cuentas del saldo, los movimientos y cómo va la ejecución frente al presupuesto (Manual de cargos – Tesorero de Grupo, CNC-028-1, p. 2).",
             "<strong>Al cerrar el año:</strong> el Consejo lleva a la Asamblea el informe de dónde salió la plata y en qué se aplicó (10.18)."
           ]
         },
         {
           "type": "info-box",
-          "text": "<strong>⚠️ Dato para no confundirse:</strong> el Reglamento de Grupos de 2013 pide que ese balance lo refrende el <strong>Fiscal</strong> del grupo, un cargo que ya no opera (lo viste en el Curso 7). Hoy el control contable del grupo le corresponde al <strong>Contador de Grupo</strong> (Manual de Cargos, 2.1.8)."
+          "text": "<strong>⚠️ Dato para no confundirse:</strong> el Reglamento de Grupos de 2013 pide que ese balance lo refrende el <strong>Fiscal</strong> del grupo, un cargo que ya no opera (lo viste en el Curso 7). Hoy el control contable del grupo le corresponde al <strong>Contador de Grupo</strong> (Manual de cargos – Contador de Grupo, CNC-028-1, Función 1, p. 1)."
         },
         {
           "type": "policy-quote",

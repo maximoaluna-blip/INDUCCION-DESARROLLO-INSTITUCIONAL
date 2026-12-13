@@ -3,7 +3,7 @@
   "title": "Presidente y Vicepresidente: conducir el Consejo",
   "subtitle": "Curso 15 de la Línea Desarrollo Institucional · Nivel 3 — Especialización por cargo",
   "description": "Presidir es servir al órgano, no reemplazarlo. En este curso vas a ver qué le toca al Presidente y al Vicepresidente del Consejo y dónde terminan sus facultades, cómo se prepara una reunión del Consejo y una Asamblea, cómo se vota y qué pasa con un empate, y cómo se manejan el conflicto de interés, los vínculos familiares y los choques entre el Consejo y el Jefe de Grupo.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "🪑",
   "duration": "~39 min",
@@ -70,7 +70,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La Presidenta de marzo firmó el arriendo de la finca convencida de que podía: el Manual dice que el Presidente suscribe a nombre del grupo. Tenía razón a medias. A los dos cargos los nombra la Asamblea y a ella le responden (Manual de Cargos, fichas 2.1.2 y 2.1.3; el Reglamento de Grupos decía que los elegía el Consejo, pero en cargos manda el Manual desde el Acuerdo C.S.N. 558 de 2023). Esta es la función propia de cada uno:"
+          "text": "La Presidenta de marzo firmó el arriendo de la finca convencida de que podía: el Manual dice que el Presidente suscribe a nombre del grupo. Tenía razón a medias. A los dos cargos los nombra la Asamblea y a ella le responden (Manual de cargos CNC-028-1, fichas del Presidente y del Vicepresidente del Consejo Scout de Grupo, p. 1; el Reglamento de Grupos decía que los elegía el Consejo, pero en cargos manda el Manual desde el Acuerdo C.S.N. 558 de 2023). Esta es la función propia de cada uno:"
         },
         {
           "type": "method-grid",
@@ -92,8 +92,8 @@
         {
           "type": "policy-quote",
           "label": "📋 Ver la Función 4 del Presidente",
-          "text": "Representar al Grupo ante entidades de todo tipo. Coordina la administración del Grupo. Suscribir, legalizar y ejecutar a nombre del Grupo todas las transacciones comerciales, jurídicas y de cualquiera otra índole. Autorizar los gastos necesarios para el normal funcionamiento del Grupo de acuerdo a las cuantías autorizadas por el consejo",
-          "source": "Manual de cargos, perfiles y funciones por competencias (DNAM, 2020), ficha 2.1.2 Presidente del Consejo Scout de Grupo, Función 4, p. 13"
+          "text": "Representar al Grupo ante entidades de todo tipo. Coordina la administración del Grupo. Suscribir, legalizar y ejecutar a nombre del Grupo todas las transacciones comerciales, jurídicas y de cualquier otra índole. Autorizar los gastos necesarios para el normal funcionamiento del Grupo de acuerdo a las cuantías autorizadas por el consejo",
+          "source": "Manual de cargos – Presidente del Consejo Scout de Grupo (CNC-028-1), Función 4, p. 3"
         },
         {
           "type": "heading",
@@ -104,7 +104,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "<strong>La máxima autoridad es la Asamblea,</strong> no el Presidente. La ficha abre con «es la máxima autoridad del grupo Scout», pero el Estatuto dice que lo es la Asamblea Scout de Grupo, y que la administración es del Consejo (Estatuto 2025, Art. 18). Manda el Estatuto.",
+            "<strong>La máxima autoridad es la Asamblea,</strong> no el Presidente. La ficha del Presidente en el Manual de cargos (CNC-028-1, p. 1) abre con «es la máxima autoridad del grupo Scout», pero el Estatuto dice que lo es la Asamblea Scout de Grupo, y que la administración es del Consejo (Estatuto 2025, Art. 18). Manda el Estatuto.",
             "<strong>Gasta dentro de lo que el Consejo fijó.</strong> Dentro de esa cuantía decide solo; lo que la supera vuelve al Consejo.",
             "<strong>No contrata con terceros por su cuenta.</strong> El grupo actúa con la personería de su Región, y sus contratos con terceros pasan por el representante legal de la Región (Reglamento Nacional, Art. 231), como viste en el Curso 9."
           ]
@@ -115,7 +115,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>🏛️ Si presides un Consejo Regional:</strong> tu ficha es la 2.2.2 del Manual. Y el Presidente del Consejo Scout Nacional puede delegarte la representación legal para firmar convenios, acuerdos o contratos hasta por cincuenta salarios mínimos y por un máximo de dos años, informando de todo el proceso al Consejo Nacional (Reglamento Nacional, Art. 94)."
+          "text": "<strong>🏛️ Si presides un Consejo Regional:</strong> tu ficha es la del Presidente del Consejo Scout Regional, en el Manual de cargos (CNC-028-1). Y el Presidente del Consejo Scout Nacional puede delegarte la representación legal para firmar convenios, acuerdos o contratos hasta por cincuenta salarios mínimos y por un máximo de dos años, informando de todo el proceso al Consejo Nacional (Reglamento Nacional, Art. 94)."
         },
         {
           "type": "info-box",
@@ -445,7 +445,7 @@
             },
             {
               "title": "🔀 El Consejo y el Jefe de Grupo",
-              "description": "En lo legal, administrativo y financiero, la autoridad es del Consejo; en lo técnico —cómo se aplica el Método Scout, el Programa de Jóvenes, la captación y formación de adultos, el crecimiento— es del Jefe de Grupo, la máxima autoridad técnica del grupo. Si chocan y no llegan a un acuerdo, lo legal, administrativo o financiero lo define el Consejo del nivel superior, y lo técnico, el Jefe Scout del nivel superior; en los dos casos, su decisión obliga (Reglamento de Grupos, 12.5; Manual de Cargos, 2.1.10).",
+              "description": "En lo legal, administrativo y financiero, la autoridad es del Consejo; en lo técnico —cómo se aplica el Método Scout, el Programa de Jóvenes, la captación y formación de adultos, el crecimiento— es del Jefe de Grupo, la máxima autoridad técnica del grupo. Si chocan y no llegan a un acuerdo, lo legal, administrativo o financiero lo define el Consejo del nivel superior, y lo técnico, el Jefe Scout del nivel superior; en los dos casos, su decisión obliga (Reglamento de Grupos, 12.5; Manual de cargos – Jefe de Grupo, CNC-028-1, p. 1).",
               "color": "#fff8e1",
               "borderColor": "#f9a825"
             }

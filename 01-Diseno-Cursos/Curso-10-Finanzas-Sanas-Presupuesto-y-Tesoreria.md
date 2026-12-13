@@ -48,3 +48,9 @@ Caso: la tesorera que recibía las cuotas en su cuenta personal; se enferma y na
 _**Privacidad del compromiso (02-oct-2026, ADR-116).** El registro promete que el compromiso del cierre se queda en el navegador, pero la reflexión lo pedía completo, y las reflexiones viajan a la hoja de la Asociación. Ahora la reflexión pide lo mínimo y sin nombres, y el compromiso completo va al recuadro «Compromiso Personal» (`commitmentBox`). `contentVersion` 2026-10-02._
 
 _**Molde compartido con el Curso 9 (12-oct-2026, deuda del ADR-102).** La L7 P2 tenía la correcta como la única con el molde «Consejo de noviembre… revisar en diciembre». El distractor del Contador tomó el mismo molde: «…que el Contador maneje también la caja, y revisar en diciembre si se hizo» (Manual 2.1.7, p. 50: la caja menor es del Tesorero; 2.1.8, p. 56: el Contador vigila). `contentVersion` 2026-10-12. Re-auditoría doctrinal acotada: OK._
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+Cotejo del 13-dic-2026 contra el Manual de cargos CNC-028-1, que reemplazó en la biblioteca al manual único de 2020/2022 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`; registro en `docs/decisiones-2026-12/correcciones-DI-2026-12-13.md`).
+- **DI-05 y DI-08:** la policy-quote del Tesorero coincide palabra por palabra con el texto nuevo; su fuente pasa a «Manual de cargos – Tesorero de Grupo (CNC-028-1), Descripción General, p. 1». Las citas 2.1.7 y 2.1.8 pasan a Tesorero de Grupo (pp. 1–2) y Contador de Grupo (Función 1, pp. 1–2).
+- Las referencias «ficha 2.x.y» de las secciones anteriores de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.

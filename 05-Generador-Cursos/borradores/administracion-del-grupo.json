@@ -3,7 +3,7 @@
   "title": "Administración del Grupo",
   "subtitle": "Curso 9 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Lo que no está escrito, el grupo no lo tiene. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Administración: los bienes y equipos del grupo, las personas que le sirven, sus obligaciones legales y sus datos, y el lugar donde se reúne. Con casos del día a día y las reglas que los ordenan.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "🗂️",
   "duration": "~30 min",
@@ -179,7 +179,7 @@
           "items": [
             {
               "title": "📋 Saber qué hay — el inventario",
-              "description": "El Manual de Cargos le asigna al Intendente del Consejo de Grupo llevar el registro actualizado del inventario de todos los elementos, herramientas, materiales y útiles del grupo, entregarlos a quien los necesite para las actividades y procurar su arreglo o reposición (ficha 2.1.5)."
+              "description": "El Manual de Cargos le asigna al Intendente del Consejo de Grupo llevar el registro actualizado del inventario de todos los elementos, herramientas, materiales y útiles del grupo, entregarlos a quien los necesite para las actividades y procurar su arreglo o reposición (Manual de cargos – Intendente del Consejo Scout de Grupo, CNC-028-1, p. 3)."
             },
             {
               "title": "✍️ Prestar por escrito — la custodia",
@@ -271,7 +271,7 @@
         },
         {
           "type": "paragraph",
-          "text": "¿Y el trabajo de oficina? Las actas y el registro de los miembros son tarea del <strong>Secretario del Consejo</strong> (Manual de Cargos, ficha 2.1.4). Para ayudar al Consejo y a la Jefatura con los documentos, los listados y bases de datos, las citaciones y las inscripciones, el Manual prevé el cargo de <strong>Auxiliar administrativo de Grupo</strong>, que nombra el Consejo y para el que el Manual pide formación técnica o profesional en temas administrativos (ficha 2.1.9)."
+          "text": "¿Y el trabajo de oficina? Las actas y el registro de los miembros son tarea del <strong>Secretario del Consejo</strong> (Manual de cargos – Secretario del Consejo Scout de Grupo, CNC-028-1, p. 3). Para ayudar al Consejo y a la Jefatura con los documentos, los listados y bases de datos, las citaciones y las inscripciones, el Manual prevé el cargo de <strong>Auxiliar administrativo de Grupo</strong>, que nombra el Consejo y para el que el Manual pide formación técnica o profesional en temas administrativos (Manual de cargos – Auxiliar Administrativo de Grupo, CNC-028-1, pp. 1–2)."
         },
         {
           "type": "info-box",

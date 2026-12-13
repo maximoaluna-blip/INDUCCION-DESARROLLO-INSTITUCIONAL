@@ -3,7 +3,7 @@
   "title": "Comunicaciones y Relaciones Interinstitucionales",
   "subtitle": "Curso 12 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Lo que el grupo dice en público, lo dice en nombre de los Scouts. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Comunicaciones y Relaciones Interinstitucionales, y su ámbito internacional: cómo se informa el grupo hacia adentro y hacia afuera, qué se publica y qué no, quién habla por el grupo, y cómo se cuidan sus alianzas aquí y en el mundo.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "📣",
   "duration": "~34 min",
@@ -176,7 +176,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Manual de Cargos, ficha 2.1.1 Consejero Scout de Grupo, Función 3, p. 6.) El conducto regular quiere decir que cada asunto va por el camino que le corresponde. Si el Consejo tiene algo que decir sobre el programa de una rama, se lo dice al Jefe de Grupo, que es quien conduce el programa y hace de puente con los dirigentes de las ramas (ficha 2.1.10). Y si una familia tiene una queja, sabe a quién llevarla y recibe respuesta."
+          "text": "(Manual de cargos – Consejero Scout de Grupo, CNC-028-1, Función 3, p. 3.) El conducto regular quiere decir que cada asunto va por el camino que le corresponde. Si el Consejo tiene algo que decir sobre el programa de una rama, se lo dice al Jefe de Grupo, que es quien conduce el programa y hace de puente con los dirigentes de las ramas (Manual de cargos – Jefe de Grupo, CNC-028-1, pp. 1 y 4). Y si una familia tiene una queja, sabe a quién llevarla y recibe respuesta."
         },
         {
           "type": "method-grid",
@@ -189,7 +189,7 @@
             },
             {
               "title": "👪 Espacios con las familias",
-              "description": "Las familias necesitan un lugar fijo donde enterarse y preguntar: una reunión, un canal, un responsable. El Reglamento de Grupos pone entre los propósitos del grupo fomentar su participación (1.3.12). El Jefe de Grupo, por su lado, cuida los canales entre las ramas y las familias (ficha 2.1.10).",
+              "description": "Las familias necesitan un lugar fijo donde enterarse y preguntar: una reunión, un canal, un responsable. El Reglamento de Grupos pone entre los propósitos del grupo fomentar su participación (1.3.12). El Jefe de Grupo, por su lado, cuida los canales entre las ramas y las familias (Manual de cargos – Jefe de Grupo, CNC-028-1, Función 5, p. 3).",
               "color": "#e8f5e9",
               "borderColor": "#2e7d32"
             }
@@ -257,11 +257,11 @@
             },
             {
               "title": "⚜️ El nombre y los emblemas",
-              "description": "Los nombres, emblemas, insignias y marcas de la Asociación están protegidos por la ley (Reglamento Nacional, Art. 232). No se «mejoran»: se usan como los fijan el Reglamento de Uniformes, Insignias y Distintivos y el Manual de Imagen Corporativa que aprueba el Consejo Scout Nacional (Art. 235). Si tu grupo no los tiene, pídeselos a tu Región: allí el Comisionado Regional de Relaciones Institucionales y Comunicaciones vela por el uso correcto de la marca (Manual de Cargos, ficha 2.2.26)."
+              "description": "Los nombres, emblemas, insignias y marcas de la Asociación están protegidos por la ley (Reglamento Nacional, Art. 232). No se «mejoran»: se usan como los fijan el Reglamento de Uniformes, Insignias y Distintivos y el Manual de Imagen Corporativa que aprueba el Consejo Scout Nacional (Art. 235). Si tu grupo no los tiene, pídeselos a tu Región: allí el Comisionado Regional de Relaciones Institucionales y Comunicaciones vela por el uso correcto de la marca (Manual de cargos – Comisionado Regional de Relaciones Institucionales y Comunicaciones, CNC-028-1, p. 2)."
             },
             {
               "title": "🎙️ Quién habla por el grupo",
-              "description": "Ante las entidades de todo tipo representa al grupo el Presidente del Consejo (Reglamento de Grupos, 5.8.2; Manual de Cargos, ficha 2.1.2), y el Jefe de Grupo es el vocero de las decisiones del grupo (ficha 2.1.10) y quien lo representa en las instancias scouts, como la Región. Quien alza el teléfono sin ser ninguno de los dos toma el mensaje y lo pasa."
+              "description": "Ante las entidades de todo tipo representa al grupo el Presidente del Consejo (Reglamento de Grupos, 5.8.2; Manual de cargos – Presidente del Consejo Scout de Grupo, CNC-028-1, Función 4, p. 3), y el Jefe de Grupo es el vocero de las decisiones del grupo (Manual de cargos – Jefe de Grupo, CNC-028-1, Función 3, p. 2) y quien lo representa en las instancias scouts, como la Región. Quien alza el teléfono sin ser ninguno de los dos toma el mensaje y lo pasa."
             }
           ]
         },
@@ -300,7 +300,7 @@
               "Tomar el mensaje y pasarlo al Secretario del Consejo, que representa al grupo ante las entidades, o al Tesorero de Grupo, vocero de sus decisiones."
             ],
             "correctIndex": 0,
-            "evidencia": "Ante las entidades de todo tipo representa al grupo el Presidente del Consejo (Reglamento de Grupos, 5.8.2; Manual de Cargos, ficha 2.1.2), y el Jefe de Grupo es el vocero de las decisiones del grupo"
+            "evidencia": "representa al grupo el Presidente del Consejo (Reglamento de Grupos, 5.8.2; Manual de cargos – Presidente del Consejo Scout de Grupo, CNC-028-1, Función 4, p. 3), y el Jefe de Grupo es el vocero de las decisiones del grupo"
           }
         ]
       },
@@ -413,7 +413,7 @@
             },
             {
               "title": "🧭 El Comisionado Internacional la conduce",
-              "description": "Dirige y coordina las acciones de la Asociación en materia internacional, y promueve que los miembros participen en las actividades, seminarios y convocatorias de la OMMS y de otras organizaciones scouts (Manual de Cargos, ficha 2.3.32)."
+              "description": "Dirige y representa a la Asociación en lo internacional, promueve que los miembros participen en las actividades, seminarios y convocatorias de la OMMS y de otras organizaciones scouts, y asesora a grupos y regiones sobre esas oportunidades (Manual de cargos – Comisionado Internacional, CNC-028-1, pp. 1, 3 y 4)."
             }
           ]
         },

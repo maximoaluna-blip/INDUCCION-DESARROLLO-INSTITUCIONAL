@@ -3,7 +3,7 @@
   "title": "Bienvenida al Desarrollo Institucional",
   "subtitle": "Curso 1 de la Línea Desarrollo Institucional · Nivel 1 — Fundamentación",
   "description": "Si crees que el Desarrollo Institucional es asunto de comisionados nacionales, este curso es para ti. En 25 minutos vas a entender por qué te aplica, vas a desarmar los 5 mitos más comunes, vas a ubicar los órganos de la ASC y, sobre todo, vas a salir con un primer compromiso chico, concreto y tuyo. Sin tecnicismos. Sin papeleo. Solo claridad sobre lo que ya estás haciendo y lo que sigue.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "🏛️",
   "duration": "25 minutos",
   "level": 1,
@@ -327,7 +327,7 @@
           "ordered": false,
           "items": [
             "🏠 <strong>En tu grupo:</strong> Asamblea de Grupo (aprueba el rumbo) → Consejo de Grupo (gobierna el día a día) → Equipo de Jefatura (ejecuta) → el <strong>Contador de Grupo</strong>, que ejerce el control de las cuentas (auditoría, seguimiento y control contable, fiscal y financiero).",
-            "🏘️ <strong>En tu región:</strong> Asamblea Regional → Consejo Regional → Jefatura Regional → el <strong>Contador Regional</strong> como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea). Tener personería jurídica es existir ante el Estado como persona jurídica: firmar contratos, tener cuentas y responder por impuestos a nombre propio. El grupo no la tiene: actúa con la de su Región o la de la Nación.",
+            "🏘️ <strong>En tu región:</strong> Asamblea Regional → Consejo Regional → Jefatura Regional → el <strong>Contador Regional</strong>, que ejerce el control fiscal-contable. Si la región tiene personería jurídica propia, tiene además un Revisor Fiscal, que elige la Asamblea Regional: no reemplaza al Contador. Tener personería jurídica es existir ante el Estado como persona jurídica: firmar contratos, tener cuentas y responder por impuestos a nombre propio. El grupo no la tiene: actúa con la de su Región o la de la Nación.",
             "🏛️ <strong>En el país:</strong> Asamblea Scout Nacional → Consejo Scout Nacional → Jefatura Scout Nacional → <strong>Comisión Nacional de Vigilancia y Control</strong> + <strong>Corte de Honor Nacional</strong> (estos sí existen como órganos formales del nivel nacional)."
           ]
         },
@@ -364,14 +364,14 @@
         "title": "Mini-quiz Lección 4",
         "questions": [
           {
-            "text": "Tu región acaba de obtener personería jurídica propia. Mientras no la tenía, el control fiscal-contable lo ejercía el Contador Regional. Según la lección, ¿quién ejerce ahora ese control y quién lo elige?",
+            "text": "Tu región acaba de obtener personería jurídica propia. Hasta ahora, el control fiscal-contable lo ejercía el Contador Regional. Según la lección, ¿qué cambia en ese control?",
             "options": [
-              "El Revisor Fiscal, que para ese control elige la asamblea de la región.",
-              "El Contador Regional, que para ese control elige la asamblea de la región.",
-              "El Contador Regional, que para ese control designa el Consejo Regional."
+              "Sigue el Contador Regional y se suma un Revisor Fiscal, que elige la Asamblea Regional.",
+              "Sigue el Contador Regional y se suma un Revisor Fiscal, que nombra el Consejo Regional.",
+              "Sale el Contador Regional y lo reemplaza un Revisor Fiscal, que elige la Asamblea Regional."
             ],
             "correctIndex": 0,
-            "evidencia": "el Contador Regional como control fiscal-contable (salvo que la región tenga personería jurídica propia, caso en el que la ley exige un Revisor Fiscal elegido por la asamblea)"
+            "evidencia": "Si la región tiene personería jurídica propia, tiene además un Revisor Fiscal, que elige la Asamblea Regional: no reemplaza al Contador."
           },
           {
             "text": "En el consejo, un dirigente asegura que la Política Nacional de Desarrollo Institucional de 2017 reemplazó al Estatuto y que por eso hoy manda ella. ¿Qué le aclaras según la lección?",

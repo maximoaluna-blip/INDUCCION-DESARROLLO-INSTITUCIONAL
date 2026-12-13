@@ -3,7 +3,7 @@
   "title": "Control y disciplina: quién vigila y quién juzga",
   "subtitle": "Curso 17 de la Línea Desarrollo Institucional · Nivel 3 — Especialización por cargo",
   "description": "Vigilar no es juzgar, y juzgar no le toca a cualquiera. En este curso vas a distinguir los órganos de control de los de disciplina, ubicarlos en la Nación, la Región y el grupo, saber quién decide sobre la falta de un adulto y la de un joven, reconocer las garantías de un proceso disciplinario y saber qué hacer cuando conoces una falta.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "icon": "⚖️",
   "duration": "~36 min",
   "level": 3,
@@ -96,7 +96,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Por eso el Contador de Grupo, según su ficha, revisa los libros, verifica que cada movimiento tenga soporte y genera <em>«las alertas de manera oportuna de las situaciones irregulares que pudieran presentarse»</em> (Manual de Cargos, ficha 2.1.8, Función 1). Su trabajo termina en la alerta y el informe: lo que se haga con una conducta irregular lo decide otro órgano."
+          "text": "Por eso el Contador de Grupo, según su ficha, revisa los libros, verifica que cada movimiento tenga soporte y genera <em>«las alertas de manera oportuna de las situaciones irregulares que pudieran presentarse»</em> (Manual de cargos – Contador de Grupo, CNC-028-1, Función 1, p. 2). Su trabajo termina en la alerta y el informe: lo que se haga con una conducta irregular lo decide otro órgano."
         },
         {
           "type": "info-box",
@@ -168,13 +168,13 @@
             },
             {
               "title": "🏘️ Región",
-              "description": "Control fiscal-contable: el Contador Regional, que nombra el Consejo Regional y que le responde (Manual 2.2.7). Si la Región tiene personería jurídica propia, tiene además Revisor Fiscal (Reglamento Nacional, Art. 130). Disciplina: la sala auxiliar de la Corte de Honor.",
+              "description": "Control fiscal-contable: el Contador Regional, que nombra el Consejo Regional y que le responde (Manual de cargos – Contador Regional, CNC-028-1, p. 1). Si la Región tiene personería jurídica propia, tiene además Revisor Fiscal (Reglamento Nacional, Art. 130). Disciplina: la sala auxiliar de la Corte de Honor.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             },
             {
               "title": "🏠 Grupo",
-              "description": "Control fiscal-contable: el Contador de Grupo, que nombra el Consejo de Grupo y que le responde (Manual 2.1.8). Disciplina: la Comisión Disciplinaria Ad-hoc, que no es permanente.",
+              "description": "Control fiscal-contable: el Contador de Grupo, que nombra el Consejo de Grupo y que le responde (Manual de cargos – Contador de Grupo, CNC-028-1, p. 1). Disciplina: la Comisión Disciplinaria Ad-hoc, que no es permanente.",
               "color": "#e3f2fd",
               "borderColor": "#2196f3"
             }
@@ -182,7 +182,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En la Región cambió el nombre del órgano disciplinario. El Reglamento de Regiones (Art. 1.20.4), el Manual de Cargos (fichas 2.2.11 y 2.2.12) y el Código de Honor hablan del <em>«Capítulo Regional de la Corte de Honor»</em>, cuyos miembros escoge la Corte de una terna del Consejo Regional. El Reglamento Nacional de 2026, que está por encima de todos ellos (Art. 19) y deja sin efectos lo que lo contraríe (Art. 246), lo organiza de otra forma:"
+          "text": "En la Región cambió el nombre del órgano disciplinario. El Reglamento de Regiones (Art. 1.20.4), el Manual de cargos —también el nuevo, CNC-028-1, fichas del Miembro del Capítulo Regional y del Coordinador Regional de la Corte de Honor, p. 1— y el Código de Honor hablan del <em>«Capítulo Regional de la Corte de Honor»</em>, cuyos miembros escoge la Corte de una terna del Consejo Regional. El Reglamento Nacional de 2026, que está por encima de todos ellos (Art. 19) y deja sin efectos lo que lo contraríe (Art. 246), lo organiza de otra forma:"
         },
         {
           "type": "policy-quote",
@@ -192,7 +192,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 En corto:</strong> en ningún nivel el que maneja el dinero se revisa a sí mismo, y en ningún nivel hay una «Corte de Honor de Grupo». Si en tu Región todavía se habla de «capítulo», es el nombre anterior: el Reglamento Nacional dio un año para poner al día los manuales."
+          "text": "<strong>💡 En corto:</strong> en ningún nivel el que maneja el dinero se revisa a sí mismo, y en ningún nivel hay una «Corte de Honor de Grupo». Si en tu Región todavía se habla de «capítulo», es el nombre que traen el Reglamento de Regiones y el Manual de cargos: el Reglamento Nacional dio un año para poner al día los manuales."
         }
       ],
       "reflection": {
@@ -219,7 +219,7 @@
               "Un Contador de Grupo que nombra el Jefe de Grupo, y una Comisión Disciplinaria Ad-hoc que sí es permanente."
             ],
             "correctIndex": 0,
-            "evidencia": "Control fiscal-contable: el Contador de Grupo, que nombra el Consejo de Grupo y que le responde (Manual 2.1.8). Disciplina: la Comisión Disciplinaria Ad-hoc, que no es permanente."
+            "evidencia": "el Contador de Grupo, que nombra el Consejo de Grupo y que le responde (Manual de cargos – Contador de Grupo, CNC-028-1, p. 1). Disciplina: la Comisión Disciplinaria Ad-hoc, que no es permanente."
           }
         ]
       },

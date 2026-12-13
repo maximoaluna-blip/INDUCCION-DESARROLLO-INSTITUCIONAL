@@ -68,3 +68,10 @@ Todo aplicado; el motor se corrigió y se reconstruyó la línea.
 _**Canal de quejas (03-oct-2026, con el Nivel 4).** La L6 suma el canal oficial de la Corte (su página y corte.honor@scout.org.co) y que el formato oficial de queja (versión 2024, descargado al corpus) admite quejas anónimas y a nombre de un tercero. El Art. 23 del Código sigue citado tal cual; la Corte también actúa de oficio._
 
 _**Fuga de apertura (12-oct-2026, deuda del ADR-102).** `checkOvejaNegra` pasó a medir hasta 4 palabras y marcó L3P2 y L7P1: los dos distractores compartían la apertura y la correcta no. Se reescribió un distractor por pregunta para que arranque como la correcta; las correctas no cambiaron, y `contentVersion` pasó a 2026-10-12. En L3P2, el distractor anterior (la terna del Consejo Regional) era el procedimiento del antiguo Capítulo Regional y tenía respaldo en el Manual (2.2.11–12); el nuevo (terna de la Asamblea) no lo tiene en ninguna norma. Re-auditoría doctrinal acotada de los distractores nuevos: OK._
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+Cotejo del 13-dic-2026 contra el Manual de cargos CNC-028-1, que reemplazó en la biblioteca al manual único de 2020/2022 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`; registro en `docs/decisiones-2026-12/correcciones-DI-2026-12-13.md`).
+- **DI-09 (contradicción entre fuentes):** el manual nuevo (Miembro del Capítulo Regional y Coordinador Regional de la Corte de Honor, p. 1) mantiene el capítulo y la terna del Consejo Regional a la Corte; el RN 2026 (Art. 187) habla de sala auxiliar elegida por la asamblea regional. La L3 cita ahora el manual nuevo y el «En corto» ya no llama «nombre anterior» al capítulo: dice que es el nombre que traen el Reglamento de Regiones y el Manual. Consulta abierta al dueño.
+- **DI-08:** fichas 2.1.8 y 2.2.7 pasan a Contador de Grupo (Función 1, pp. 1–2) y Contador Regional (p. 1). La evidencia de la pregunta del grupo (L3) cambió solo en la cita y se recortó su arranque.
+- Las referencias «ficha 2.x.y» de las secciones anteriores de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.

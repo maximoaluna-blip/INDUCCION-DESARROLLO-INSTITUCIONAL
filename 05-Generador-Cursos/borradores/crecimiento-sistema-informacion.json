@@ -3,7 +3,7 @@
   "title": "Crecimiento y Sistema de Información",
   "subtitle": "Curso 13 de la Línea Desarrollo Institucional · Nivel 2 — Profundización por ámbito de gestión",
   "description": "Un grupo que no se cuenta, no sabe si está creciendo. En este curso vas a recorrer lo que la Política Nacional de Desarrollo Institucional llama Crecimiento y sistema de información y registro: cuándo alguien es de verdad miembro, por qué nadie participa sin afiliación vigente, qué números dicen si el grupo crece, y qué necesita un grupo para seguir existiendo.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "status": "active",
   "icon": "📈",
   "duration": "~31 min",
@@ -247,7 +247,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tres cosas salen de ahí. La regla vale para <strong>todos</strong>: niños, jóvenes y adultos, dirigentes y consejeros. La excepción es para dos clases de miembro que define el Estatuto: los <strong>patrocinadores</strong>, que apoyan con aportes, y los <strong>honorarios</strong>, que el Consejo Scout Nacional nombra por sus servicios. Y alguien tiene que <strong>verificarlo</strong>: la norma pone esa tarea en quienes presiden o dirigen, sobre todo en el nivel nacional —el presidente del estamento, el Jefe Nacional, directores y comisionados—, y en el grupo el Manual de Cargos le pide al <strong>Jefe de Grupo</strong> velar porque cada integrante tenga su documentación al día para las actividades (ficha 2.1.10). Quien no está al día deja de participar hasta regularizarse."
+          "text": "Tres cosas salen de ahí. La regla vale para <strong>todos</strong>: niños, jóvenes y adultos, dirigentes y consejeros. La excepción es para dos clases de miembro que define el Estatuto: los <strong>patrocinadores</strong>, que apoyan con aportes, y los <strong>honorarios</strong>, que el Consejo Scout Nacional nombra por sus servicios. Y alguien tiene que <strong>verificarlo</strong>: la norma pone esa tarea en quienes presiden o dirigen, sobre todo en el nivel nacional —el presidente del estamento, el Jefe Nacional, directores y comisionados—, y en el grupo el Manual de Cargos le pide al <strong>Jefe de Grupo</strong> velar porque cada integrante tenga su documentación al día para las actividades (Manual de cargos – Jefe de Grupo, CNC-028-1, Función 1, p. 2). Quien no está al día deja de participar hasta regularizarse."
         },
         {
           "type": "paragraph",
@@ -272,7 +272,7 @@
               "Al Jefe de Grupo, como se lo pide el Manual de Cargos en su ficha."
             ],
             "correctIndex": 2,
-            "evidencia": "en el grupo el Manual de Cargos le pide al Jefe de Grupo velar porque cada integrante tenga su documentación al día para las actividades (ficha 2.1.10)"
+            "evidencia": "en el grupo el Manual de Cargos le pide al Jefe de Grupo velar porque cada integrante tenga su documentación al día para las actividades (Manual de cargos – Jefe de Grupo, CNC-028-1, Función 1, p. 2)"
           },
           {
             "text": "A la Asamblea de Grupo llegan, sin afiliación vigente, el dueño de la panadería del barrio, que es miembro patrocinador porque dona el refrigerio, y una antigua dirigente que el Consejo Scout Nacional nombró miembro honoraria. Según el Art. 47, ¿a quién debe pedirle el grupo la afiliación vigente?",
@@ -380,7 +380,7 @@
         },
         {
           "type": "paragraph",
-          "text": "El Reglamento de Grupos le da al Consejo la función de <em>«promover la realización de Acciones para el Crecimiento del Grupo y de sus Ramas»</em> (5.6.23), y el Manual de Cargos hace al Jefe de Grupo responsable, entre otras cosas, de <em>«las acciones para el crecimiento»</em> del grupo (ficha 2.1.10, p. 67). Crecer no es una campaña de un fin de semana: es decidir, con los números de la Lección 5, dónde hacen falta jóvenes, dirigentes o las dos cosas."
+          "text": "El Reglamento de Grupos le da al Consejo la función de <em>«promover la realización de Acciones para el Crecimiento del Grupo y de sus Ramas»</em> (5.6.23), y el Manual de Cargos hace al Jefe de Grupo responsable, entre otras cosas, de <em>«las acciones para el crecimiento»</em> del grupo (Manual de cargos – Jefe de Grupo, CNC-028-1, Descripción General, p. 1). Crecer no es una campaña de un fin de semana: es decidir, con los números de la Lección 5, dónde hacen falta jóvenes, dirigentes o las dos cosas."
         },
         {
           "type": "method-grid",
@@ -393,7 +393,7 @@
             },
             {
               "title": "🤝 Con quién crecer",
-              "description": "La Región acompaña: el Comisionado Regional de Crecimiento coordina y apoya las estrategias de crecimiento y analiza los datos de membresía de la Región (Manual de Cargos, ficha 2.2.28).",
+              "description": "La Región acompaña: el Comisionado Regional de Crecimiento coordina y apoya las estrategias de crecimiento y analiza los datos de membresía de la Región (Manual de cargos – Comisionado Regional de Crecimiento, CNC-028-1, p. 1).",
               "color": "#e8f5e9",
               "borderColor": "#2e7d32"
             },

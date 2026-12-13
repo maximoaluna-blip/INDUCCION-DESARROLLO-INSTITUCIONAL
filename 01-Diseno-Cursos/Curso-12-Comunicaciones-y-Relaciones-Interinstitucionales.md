@@ -44,3 +44,10 @@
 _**Privacidad del compromiso (02-oct-2026, ADR-116).** El registro promete que el compromiso del cierre se queda en el navegador, pero la reflexión lo pedía completo, y las reflexiones viajan a la hoja de la Asociación. Ahora la reflexión pide lo mínimo y sin nombres, y el compromiso completo va al recuadro «Compromiso Personal» (`commitmentBox`). `contentVersion` 2026-10-02._
 
 _**Fuga de apertura (12-oct-2026, deuda del ADR-102).** `checkOvejaNegra` pasó a medir hasta 4 palabras y marcó L5P1: los dos distractores compartían la apertura y la correcta no. Se reescribió un distractor por pregunta para que arranque como la correcta; las correctas no cambiaron, y `contentVersion` pasó a 2026-10-12. Re-auditoría doctrinal acotada de los distractores nuevos: OK._
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+Cotejo del 13-dic-2026 contra el Manual de cargos CNC-028-1, que reemplazó en la biblioteca al manual único de 2020/2022 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`; registro en `docs/decisiones-2026-12/correcciones-DI-2026-12-13.md`).
+- **DI-06:** la tarjeta del Comisionado Internacional dice ahora que dirige y representa a la Asociación en lo internacional, promueve la participación en actividades de la OMMS y asesora a grupos y regiones (CNC-028-1, pp. 1, 3 y 4).
+- **DI-08:** fichas 2.1.1, 2.1.2, 2.1.10 y 2.2.26 pasan a Consejero Scout de Grupo (Función 3, p. 3), Presidente del Consejo Scout de Grupo (Función 4, p. 3), Jefe de Grupo (pp. 1–4) y Comisionado Regional de Relaciones Institucionales y Comunicaciones (p. 2). La evidencia de la pregunta de la emisora (L4) se acortó para seguir literal y dentro de 40 palabras.
+- Las referencias «ficha 2.x.y» de las secciones anteriores de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.

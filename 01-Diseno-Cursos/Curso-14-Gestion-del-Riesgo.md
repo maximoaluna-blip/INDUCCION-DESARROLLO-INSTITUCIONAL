@@ -54,3 +54,9 @@ Decisión del dueño. La L4 decía «pregunta en tu Región por los protocolos v
 - aviso de accidentes de la póliza, CNGR-093.
 
 Remite al Curso 09 de PT (`actividades-seguras-y-datos`), que los enseña. La pregunta 3 de la revisión pasa a «los nacionales que le aplican». No se dice quién arma el plan A Salvo del Peligro de un evento: lo arma la Comisión Nacional ASP para los nacionales y regionales (Política 2025, p. 33), y es de PT. `contentVersion` 2026-10-04.
+
+## Adenda (13-dic-2026): Manual de cargos CNC-028-1
+
+La biblioteca retiró el manual único de 2020/2022 y lo reemplazó por un manual por cargo (CNC-028-1). Cotejo del 13-dic-2026 (`docs/decisiones-2026-12/cotejo-biblioteca-2026-12-13.md`, DI-01 y DI-08):
+- **DI-01:** el manual nuevo del Comisionado Nacional de Gestión del Riesgo ya no trae «elabora y propone el manual de actividades seguras». La L4 dice ahora que administra el sistema de riesgos y acompaña y asesora al programa de jóvenes para actividades «sanas, seguras y limpias» (Función 3, p. 3). El mapa de riesgos sigue en la Función 3 (p. 3); los seguros, en la Función 5 (p. 4).
+- **DI-08:** las citas por ficha (2.1.1, 2.1.10, 2.2.29, 2.3.33) pasan a «Manual de cargos – <Cargo>, CNC-028-1, p. n»: Competencia 10 del Consejero, p. 8; Jefe de Grupo, pp. 1–2; Comisionado Regional de Gestión del Riesgo, p. 1. Las referencias «Manual 2.x.y» de las secciones 0 a 4 de este diseño quedan como registro histórico. `contentVersion` 2026-12-13.
